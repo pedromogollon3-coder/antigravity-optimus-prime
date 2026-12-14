@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULO}}</title>
+<meta name="description" content="{{DESCRIPCION}}">
+<style>/*RESET*/</style>
+<style>/*REVEALCSS*/</style>
+<style>
+/* ===== Paleta y fuentes: vienen de config.json ===== */
+:root{
+  --fondo:{{fondo}}; --fondo-2:{{fondo_2}}; --fondo-3:{{fondo_3}};
+  --texto:{{texto}}; --tenue:{{tenue}};
+  --acento:{{acento}}; --alerta:{{alerta}}; --positivo:{{positivo}}; --peligro:{{peligro}}; --info:{{info}};
+  --cierre-1:{{cierre_1}}; --cierre-2:{{cierre_2}}; --cierre-texto:{{cierre_texto}};
+  --tarjeta:rgba(255,255,255,.05); --linea:rgba(184,196,220,.25);
+  --font:{{fuente}}; --black:{{fuente_titulos}};
+}
+html,body{background:var(--fondo-2);}
+.reveal{font-family:var(--font);color:var(--texto);font-size:24px;z-index:1;}
+.reveal .slides{text-align:left;}
+.reveal .slides section{height:100%;padding:0;box-sizing:border-box;}
+.reveal .slides>section.deck{padding:64px 84px 0;}
+.reveal .backgrounds{display:none;}
+.reveal h1,.reveal h2,.reveal h3{font-family:var(--black);font-weight:800;text-transform:none;letter-spacing:0;margin:0;color:var(--texto);}
+/* las cifras usan la fuente de titulos: con fuentes sin variante "Black" hace falta el peso explicito */
+.reveal output,.reveal data,.reveal .big,.reveal .num-c,.reveal .cierre .org{font-weight:800;}
+.reveal h2{font-size:38px;margin:6px 0 34px;}
+.kicker{font-size:14px;letter-spacing:.18em;font-weight:700;color:var(--acento);}
+.reveal footer.pie{position:absolute;left:84px;right:84px;bottom:28px;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--tenue);}
+.pie img{width:28px;height:28px;border-radius:50%;margin:0;}
+.pie .num{margin-left:auto;color:var(--acento);font-weight:700;}
+.card{background:var(--tarjeta);border:1px solid var(--linea);border-radius:12px;padding:16px 20px;}
+.acento{color:var(--acento)} .alerta{color:var(--alerta)} .positivo{color:var(--positivo)} .peligro{color:var(--peligro)} .info{color:var(--info)} .tenue{color:var(--tenue)}
+.b-acento{border-color:var(--acento)!important} .b-alerta{border-color:var(--alerta)!important} .b-positivo{border-color:var(--positivo)!important} .b-peligro{border-color:var(--peligro)!important} .b-info{border-color:var(--info)!important}
+.center{text-align:center}
+#fondo{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+
+/* ===== Portada y cierre (contenido centrado) ===== */
+.centro{height:{{ALTO}}px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.escudo{width:190px;height:190px;border-radius:50%;box-shadow:0 0 0 10px color-mix(in srgb,var(--acento) 18%,transparent),0 0 60px color-mix(in srgb,var(--acento) 35%,transparent);animation:latido 3.2s ease-in-out infinite;}
+@keyframes latido{50%{box-shadow:0 0 0 18px color-mix(in srgb,var(--acento) 8%,transparent),0 0 90px color-mix(in srgb,var(--acento) 50%,transparent);}}
+.portada h1{font-size:76px;color:var(--acento);margin-top:30px;}
+.portada .sub{font-size:34px;font-weight:700;margin-top:6px;}
+.pill{display:inline-block;margin-top:28px;padding:8px 26px;border:2px solid var(--peligro);border-radius:30px;font-size:20px;}
+.portada .firma{margin-top:42px;font-size:15px;letter-spacing:.2em;color:var(--acento);font-weight:700;}
+.cierre,.cierre h2{color:var(--cierre-texto);}
+.cierre .a{font-size:32px;font-weight:700;opacity:.75;}
+.cierre h2{font-size:52px;margin:6px 0 30px;}
+.cierre img{width:160px;height:160px;border-radius:50%;}
+.cierre .org{margin-top:24px;font-family:var(--black);font-size:26px;letter-spacing:.12em;}
+.cierre .fuentes{margin-top:34px;font-size:13px;opacity:.7;}
+
+/* ===== Flujo con flechas que se dibujan (A → B → C) ===== */
+.flujo{display:grid;align-items:center;margin-top:40px;}
+.flujo .card{text-align:center;padding:24px 10px;}
+.flujo .card small{display:block;font-size:13px;letter-spacing:.1em;color:var(--tenue);}
+.flujo .card output{display:block;font-family:var(--black);font-size:34px;margin-top:6px;}
+.flujo .card.destacada{border:2px solid var(--acento);background:color-mix(in srgb,var(--acento) 8%,transparent);}
+.flecha{display:flex;flex-direction:column;align-items:center;font-weight:800;color:var(--acento);font-size:20px;}
+.flecha svg{width:90px;height:30px;overflow:visible;}
+.flecha path{stroke:var(--acento);stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:120;stroke-dashoffset:120;}
+.flecha.visible path{animation:trazo .8s ease-out forwards;}
+@keyframes trazo{to{stroke-dashoffset:0}}
+.lema{margin-top:56px;text-align:center;font-size:24px;color:var(--tenue);}
+.lema strong{color:var(--texto)}
+.remate{text-align:center;font-size:28px;font-weight:800;color:var(--alerta);margin-top:14px;}
+
+/* ===== Rejilla de tarjetas con medidor <meter> ===== */
+.rejilla{display:grid;gap:20px;margin-top:20px;}
+.rejilla figure{margin:0;text-align:center;padding:18px 10px;}
+.rejilla time{display:block;font-weight:800;font-size:20px;}
+.rejilla .det{font-size:14px;color:var(--tenue);}
+.rejilla data{display:block;font-family:var(--black);font-size:30px;color:var(--positivo);margin:6px 0 10px;}
+.rejilla figure.critica{border:2px solid var(--peligro);background:color-mix(in srgb,var(--peligro) 10%,transparent);}
+.rejilla figure.critica data{color:var(--peligro);}
+meter{width:100%;height:10px;}
+.nota{text-align:center;color:var(--tenue);font-size:18px;margin-top:26px;}
+.banner{display:block;width:fit-content;margin:30px auto 0;padding:12px 34px;border:2px solid var(--peligro);border-radius:10px;background:color-mix(in srgb,var(--peligro) 15%,transparent);font-weight:800;font-size:22px;}
+.banner.visible{animation:alerta 1.4s ease-in-out .7s 3;}
+@keyframes alerta{50%{transform:scale(1.05);box-shadow:0 0 30px color-mix(in srgb,var(--peligro) 60%,transparent);}}
+
+/* ===== Grafico de barras SVG (lo dibuja el JS desde data-grafico) ===== */
+.graf{display:grid;grid-template-columns:1fr 250px;gap:30px;align-items:center;}
+.leyenda{display:flex;gap:30px;font-size:15px;color:var(--tenue);margin:-18px 0 6px;}
+.leyenda i{display:inline-block;width:12px;height:12px;margin-right:8px;vertical-align:middle;}
+svg.barras{width:100%;height:440px;overflow:visible;}
+svg.barras .barra{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.9,.3,1.15);}
+svg.barras.crecer .barra{transform:scaleY(1);}
+svg.barras text{font-family:var(--font);font-size:14px;fill:var(--texto);}
+svg.barras text.val{font-weight:800;opacity:0;transition:opacity .4s;}
+svg.barras.crecer text.val{opacity:1;}
+svg.barras text.eje{fill:var(--tenue);font-weight:700;}
+svg.barras line.ref{stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 1s ease-out;}
+svg.barras.crecer line.ref{stroke-dashoffset:0;}
+.caida{border:2px solid var(--peligro);background:color-mix(in srgb,var(--peligro) 12%,transparent);text-align:center;padding:22px 14px;}
+.caida .big{font-family:var(--black);font-size:52px;color:var(--peligro);display:flex;align-items:center;justify-content:center;gap:8px;}
+.caida svg{width:34px;height:46px;} .caida svg path{fill:var(--peligro);}
+.caida.visible svg{animation:baja 1.1s ease-in-out infinite;}
+.caida.sube svg{transform:rotate(180deg);} .caida.sube.visible svg{animation:sube 1.1s ease-in-out infinite;}
+@keyframes baja{50%{transform:translateY(8px);}} @keyframes sube{0%,100%{transform:rotate(180deg)}50%{transform:rotate(180deg) translateY(8px);}}
+.caida small{display:block;font-size:15px;color:var(--tenue);}
+
+/* ===== Comparacion de columnas grandes ===== */
+.dos{display:grid;grid-template-columns:1fr 400px;gap:40px;align-items:end;height:470px;}
+.columnas{display:flex;justify-content:center;gap:90px;align-items:flex-end;height:100%;border-bottom:2px solid var(--linea);}
+.col{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;width:170px;}
+.col output{font-family:var(--black);font-size:30px;margin-bottom:8px;white-space:nowrap;}
+.col .b{width:100%;border-radius:10px 10px 0 0;transform:scaleY(0);transform-origin:bottom;transition:transform 1.3s cubic-bezier(.2,.9,.3,1.1);}
+.col.visible .b{transform:scaleY(1);}
+.col span{position:absolute;bottom:-34px;white-space:nowrap;font-size:14px;font-weight:800;letter-spacing:.05em;}
+.dif{align-self:center;border:2px solid var(--peligro);background:color-mix(in srgb,var(--peligro) 12%,transparent);text-align:center;padding:30px 20px;}
+.dif output{display:block;font-family:var(--black);font-size:54px;color:var(--peligro);margin:10px 0;}
+
+/* ===== Dos columnas con lista que se tacha ===== */
+.par{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+.par .card{padding:22px 28px;}
+.par h3{font-size:26px;}
+.par ul{list-style:none;margin:14px 0 0;padding:0;}
+.par li{padding:9px 0;border-top:1px solid var(--linea);font-size:20px;transition:opacity .6s,text-decoration-color .6s;}
+.tachado li{opacity:.35;text-decoration:line-through;text-decoration-color:var(--peligro);}
+.tachado li:nth-child(2){transition-delay:.3s}.tachado li:nth-child(3){transition-delay:.6s}.tachado li:nth-child(4){transition-delay:.9s}.tachado li:nth-child(5){transition-delay:1.2s}
+.cierre-linea{margin-top:30px;text-align:center;font-size:21px;}
+
+/* ===== Cadena con flechas en movimiento ===== */
+.cadena{display:grid;align-items:center;margin-top:40px;}
+.cadena .card{text-align:center;padding:26px 14px;min-height:150px;}
+.cadena small{font-size:14px;letter-spacing:.12em;font-weight:800;}
+.cadena strong{display:block;font-size:26px;margin:6px 0;}
+.cadena p{margin:0;font-size:16px;color:var(--tenue);}
+.mueve svg{width:100px;height:40px;overflow:visible;}
+.mueve line{stroke:var(--tenue);stroke-width:6;stroke-dasharray:12 10;}
+.mueve polygon{fill:var(--tenue);}
+.mueve.visible line{animation:cinta .7s linear infinite;}
+.mueve.visible svg{animation:empuje 1.2s ease-in-out infinite;}
+@keyframes cinta{to{stroke-dashoffset:-22}}
+@keyframes empuje{50%{transform:translateX(8px)}}
+
+/* ===== Filas (normas, propuestas, listas numeradas) ===== */
+.filas{display:flex;flex-direction:column;gap:16px;list-style:none;margin:0;padding:0;}
+.fila{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;}
+.etq{border-radius:8px;padding:10px;text-align:center;font-weight:800;color:var(--fondo-2);}
+.fila p{margin:0;font-size:21px;}
+.num-c{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:var(--black);font-size:22px;color:var(--fondo-2);}
+.prop{display:grid;grid-template-columns:60px 1fr;gap:18px;align-items:center;}
+.prop strong{font-size:22px;} .prop p{margin:2px 0 0;font-size:17px;color:var(--tenue);}
+.llamado{margin-top:26px;text-align:center;font-weight:800;color:var(--acento);font-size:22px;}
+.bg-acento{background:var(--acento)} .bg-alerta{background:var(--alerta)} .bg-positivo{background:var(--positivo)} .bg-peligro{background:var(--peligro);color:#fff!important} .bg-info{background:var(--info);color:#fff!important}
+
+/* ===== Fragmentos (apariciones al clic) ===== */
+.reveal .fragment.subir{opacity:0;transform:translateY(40px);}
+.reveal .fragment.subir.visible{opacity:1;transform:none;}
+.reveal .fragment.zoom{opacity:0;transform:scale(.6);}
+.reveal .fragment.zoom.visible{opacity:1;transform:none;transition:all .6s cubic-bezier(.2,.9,.3,1.3);}
+.reveal .fragment.izq{opacity:0;transform:translateX(-80px);}
+.reveal .fragment.der{opacity:0;transform:translateX(80px);}
+.reveal .fragment.izq.visible,.reveal .fragment.der.visible{opacity:1;transform:none;}
+/* barrido: revela de izquierda a derecha (capas de un grafico, lineas, flechas en imagen). Duracion con --d */
+.reveal .fragment.barrido{opacity:1;visibility:visible;clip-path:inset(0 100% 0 0);transition:clip-path var(--d,1.3s) ease-in-out;}
+.reveal .fragment.barrido.visible{clip-path:inset(0 0 0 0);}
+.abs{position:absolute;}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}svg.barras .barra,.col .b{transform:none!important;}}
+/*CSS_EXTRA*/
+</style>
+</head>
+<body>
+<canvas id="fondo" aria-hidden="true"></canvas>
+<div class="reveal">
+<div class="slides">
+{{DIAPOSITIVAS}}
+</div>
+</div>
+<script>const LOGO="{{LOGO}}";document.querySelectorAll("img[data-logo]").forEach(i=>i.src=LOGO);</script>
+<script>//REVEALJS</script>
+<script>//NOTESJS</script>
+<script>
+(function(){
+  const LOCALE = '{{LOCALE}}';
+  const fmt = (v, dec) => v.toLocaleString(LOCALE, {minimumFractionDigits: dec, maximumFractionDigits: dec});
+  const SVGNS = 'http://www.w3.org/2000/svg';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const color = c => !c ? 'var(--acento)' : (c[0] === '#' ? c : `var(--${c})`);
+
+  // <output|data data-count="1234.5" data-dec="1" data-pre="$" data-post="%"> : contador animado
+  function contar(el, ms = 1200){
+    const fin = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0);
+    const pre = el.dataset.pre || '', post = el.dataset.post || '';
+    if (reduce) { el.textContent = pre + fmt(fin, dec) + post; return; }
+    const t0 = performance.now();
+    (function paso(t){
+      const k = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = pre + fmt(fin * e, dec) + post;
+      if (k < 1) requestAnimationFrame(paso);
+    })(t0);
+  }
+
+  // <svg class="barras fragment" data-grafico='{"categorias":[..],"series":[{"color":"alerta","valores":[..]}],
+  //      "prefijo":"$","sufijo":"k","decimales":1,"max":190}'> : barras agrupadas que crecen
+  document.querySelectorAll('svg[data-grafico]').forEach(g => {
+    const d = JSON.parse(g.dataset.grafico), W = 860, base = 400, H = 380;
+    g.setAttribute('viewBox', '0 0 860 440');
+    const max = d.max || Math.max(...d.series.flatMap(s => s.valores)) * 1.08;
+    const n = d.categorias.length, ns = d.series.length, grupo = W / n;
+    const w = Math.min(60, (grupo - 30) / ns - 8);
+    const el = (t, a) => { const e = document.createElementNS(SVGNS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+    g.appendChild(el('line', {x1: 0, x2: W, y1: base, y2: base, stroke: 'currentColor', 'stroke-opacity': .35, 'stroke-width': 2}));
+    d.categorias.forEach((cat, i) => {
+      const x0 = i * grupo + (grupo - ns * (w + 8)) / 2;
+      d.series.forEach((s, j) => {
+        const v = s.valores[i], h = v / max * H, x = x0 + j * (w + 8), c = color((s.colores && s.colores[i]) || s.color);
+        const r = el('rect', {x, y: base - h, width: w, height: h, rx: 4, class: 'barra'});
+        r.style.fill = c; r.style.transitionDelay = (i * 0.18 + j * 0.09) + 's';
+        g.appendChild(r);
+        const t = el('text', {x: x + w / 2, y: base - h - 8, 'text-anchor': 'middle', class: 'val'});
+        t.style.fill = c; t.style.transitionDelay = (i * 0.18 + j * 0.09 + .7) + 's';
+        t.textContent = (d.prefijo || '') + fmt(v, d.decimales || 0) + (d.sufijo || '');
+        g.appendChild(t);
+      });
+      const e = el('text', {x: x0 + ns * (w + 8) / 2 - 4, y: base + 26, 'text-anchor': 'middle', class: 'eje'});
+      e.textContent = cat; g.appendChild(e);
+    });
+    // "lineas":[{"valor":1250,"color":"peligro","texto":"Proyecto: 1.250"}] : referencias que se trazan despues de las barras
+    (d.lineas || []).forEach((l, k) => {
+      const y = base - l.valor / max * H, c = color(l.color), dl = (n * 0.18 + 0.9 + k * 0.5) + 's';
+      const ln = el('line', {x1: 0, x2: W, y1: y, y2: y, class: 'ref', 'stroke-width': 3});
+      ln.style.stroke = c; ln.style.transitionDelay = dl; g.appendChild(ln);
+      if (l.texto) { const t = el('text', {x: 6, y: y - 8, class: 'val'}); t.style.fill = c; t.style.transitionDelay = dl; t.textContent = l.texto; g.appendChild(t); }
+    });
+  });
+
+  // Que hacer cuando un fragmento aparece o desaparece
+  function activar(f){
+    if (f.matches('[data-count]')) contar(f);
+    f.querySelectorAll('[data-count]').forEach(o => contar(o));
+    if (f.matches('svg[data-grafico]')) f.classList.add('crecer');
+    f.querySelectorAll('meter[data-v]').forEach(m => {
+      const fin = +m.dataset.v, t0 = performance.now();
+      (function paso(t){ const k = Math.min(1, (t - t0) / 900); m.value = fin * k; if (k < 1) requestAnimationFrame(paso); })(t0);
+    });
+    // data-tachar="#id" : tacha la lista del elemento indicado
+    if (f.dataset.tachar) document.querySelector(f.dataset.tachar)?.classList.add('tachado');
+  }
+  function desactivar(f){
+    if (f.matches('svg[data-grafico]')) f.classList.remove('crecer');
+    if (f.dataset.tachar) document.querySelector(f.dataset.tachar)?.classList.remove('tachado');
+  }
+
+  Reveal.initialize({
+    width: {{ANCHO}}, height: {{ALTO}}, margin: 0.04, hash: true, controls: true, progress: true, center: false,
+    transitionSpeed: 'default', plugins: [RevealNotes]
+  });
+  // <section data-fondo="cierre"> pinta el lienzo con los colores de cierre
+  let cierre = false;
+  const fondoDe = s => s && s.dataset.fondo === 'cierre';
+  Reveal.on('ready', e => { cierre = fondoDe(e.currentSlide); });
+  Reveal.on('slidechanged', e => { cierre = fondoDe(e.currentSlide); });
+  Reveal.on('fragmentshown', e => e.fragments.forEach(activar));
+  Reveal.on('fragmenthidden', e => e.fragments.forEach(desactivar));
+
+  // Fondo <canvas>: degradado y particulas que caen
+  const cv = document.getElementById('fondo'), cx = cv.getContext('2d'), css = getComputedStyle(document.documentElement);
+  const v = n => css.getPropertyValue(n).trim();
+  const C = {f3: v('--fondo-3'), f2: v('--fondo-2'), c1: v('--cierre-1'), c2: v('--cierre-2'), ac: v('--acento'), ct: v('--cierre-texto')};
+  let pts = [];
+  function medir(){ cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio;
+    pts = Array.from({length: 60}, () => ({x: Math.random() * cv.width, y: Math.random() * cv.height, r: (Math.random() * 2 + .6) * devicePixelRatio, v: (Math.random() * .4 + .15) * devicePixelRatio, a: Math.random() * .5 + .1})); }
+  medir(); addEventListener('resize', medir);
+  (function dibujar(){
+    const grd = cx.createRadialGradient(cv.width * .5, cv.height * .3, 0, cv.width * .5, cv.height * .5, cv.width * .8);
+    grd.addColorStop(0, cierre ? C.c1 : C.f3); grd.addColorStop(1, cierre ? C.c2 : C.f2);
+    cx.fillStyle = grd; cx.fillRect(0, 0, cv.width, cv.height);
+    cx.fillStyle = cierre ? C.ct : C.ac;
+    pts.forEach(p => { if (!reduce) { p.y += p.v; if (p.y > cv.height) { p.y = -5; p.x = Math.random() * cv.width; } }
+      cx.globalAlpha = cierre ? p.a * .4 : p.a; cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 7); cx.fill(); });
+    cx.globalAlpha = 1;
+    requestAnimationFrame(dibujar);
+  })();
+})();
+</script>
+</body>
+</html>

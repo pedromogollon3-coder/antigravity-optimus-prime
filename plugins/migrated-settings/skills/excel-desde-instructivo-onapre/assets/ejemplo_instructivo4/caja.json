@@ -1,0 +1,394 @@
+[
+[
+"",
+"SALDO INICIAL (CAJA Y BANCOS)"
+],
+[
+"",
+"INGRESOS CORRIENTES"
+],
+[
+"3.01.03.00.00",
+"Ingresos por tasas"
+],
+[
+"3.01.04.00.00",
+"Contribuciones especiales"
+],
+[
+"3.01.05.00.00",
+"Ingresos por aporte y contribuciones a la seguridad social"
+],
+[
+"3.01.09.00.00",
+"Ingresos por la venta de bienes y servicios de la administración"
+],
+[
+"4.08.07.00.00",
+"Menos: descuentos, bonificaciones y devoluciones"
+],
+[
+"",
+"Venta neta de bienes y servicios de la administración pública"
+],
+[
+"3.01.10.00.00",
+"Ingresos de la propiedad"
+],
+[
+"3.01.11.00.00",
+"Diversos ingresos"
+],
+[
+"3.01.99.00.00",
+"Otros ingresos ordinarios"
+],
+[
+"3.02.99.00.00",
+"Otros ingresos extraordinarios"
+],
+[
+"3.03.00.00.00",
+"Ingresos de operación"
+],
+[
+"3.03.04.00.00",
+"Ingresos de instituciones financieras no bancarias"
+],
+[
+"3.03.99.00.00",
+"Otros ingresos de operación"
+],
+[
+"3.04.00.00.00",
+"Ingresos ajenos a la operación"
+],
+[
+"3.05.01.00.00",
+"Transferencias y donaciones corrientes"
+],
+[
+"",
+"INGRESOS DE CAPITAL"
+],
+[
+"3.05.02.00.00",
+"Transferencias y donaciones de capital"
+],
+[
+"3.06.01.00.00",
+"Venta y/o desincorporación de activos fijos"
+],
+[
+"3.06.02.00.00",
+"Venta de activos intangibles"
+],
+[
+"",
+"INGRESOS FINANCIEROS"
+],
+[
+"3.07.00.00.00",
+"Venta de titulos y valores que no otorgan propiedad"
+],
+[
+"3.08.00.00.00",
+"Venta de acciones y participaciones de capital"
+],
+[
+"3.09.00.00.00",
+"Recuperación de préstamos de corto plazo"
+],
+[
+"3.10.00.00.00",
+"Recuperación de préstamos de largo plazo"
+],
+[
+"",
+"DISMINUCIÓN DE ACTIVOS"
+],
+[
+"3.11.01.03.00",
+"Disminución de inversiones temporales"
+],
+[
+"3.11.02.00.00",
+"Disminución de cuentas por cobrar a corto plazo"
+],
+[
+"3.11.02.04.00",
+"Disminución de cuentas por cobrar depósitos por enteramiento de fondos públicos"
+],
+[
+"3.11.03.00.00",
+"Disminución de efectos por cobrar a corto plazo"
+],
+[
+"3.11.04.00.00",
+"Disminución de cuentas por cobrar a mediano y largo plazo"
+],
+[
+"3.11.05.00.00",
+"Disminución de efectos por cobrar a mediano y largo plazo"
+],
+[
+"3.11.06.03.00",
+"Disminución de fondos en fideicomiso"
+],
+[
+"3.11.07.02.00",
+"Disminución de depósitos en garantia a corto plazo"
+],
+[
+"3.11.08.02.00",
+"Disminución de depósitos en garantia a mediano y largo plazo"
+],
+[
+"3.11.99.00.00",
+"Disminución de otros activos financieros"
+],
+[
+"",
+"INCREMENTO DE PASIVOS"
+],
+[
+"3.12.07.01.01",
+"Incremento de rentas diferidas por recaudar a corto plazo"
+],
+[
+"3.12.09.01.00",
+"Incremento de depósitos recibidos en garantía"
+],
+[
+"3.12.09.99.00",
+"Incremento de otros fondos de terceros"
+],
+[
+"3.12.99.00.00",
+"Incremento de otros pasivos"
+],
+[
+"",
+"INCREMENTO DE PATRIMONIO"
+],
+[
+"3.13.00.00.00",
+"Incremento de patrimonio"
+],
+[
+"3.13.04.01.00",
+"Incremento de resultados acumulados"
+],
+[
+"",
+"SALDO INICIAL + INGRESOS + FUENTES"
+],
+[
+"",
+"GASTOS CORRIENTES"
+],
+[
+"",
+"GASTOS DE CONSUMO/OPERACIÓN"
+],
+[
+"4.01.00.00.00",
+"Gastos de personal"
+],
+[
+"4.02.00.00.00",
+"Materiales, suministros y mercancías"
+],
+[
+"4.03.00.00.00",
+"Servicios no personales"
+],
+[
+"",
+"OTROS GASTOS CORRIENTES"
+],
+[
+"4.06.01.00.00",
+"Gastos de defensa y seguridad del Estado"
+],
+[
+"4.07.01.00.00",
+"Transferencias y donaciones corrientes internas (al sector privado y"
+],
+[
+"4.07.02.00.00",
+"Transferencias y donaciones corrientes al exterior"
+],
+[
+"4.07.12.01.00",
+"Transferencias y donaciones corrientes a consejos comunales"
+],
+[
+"4.08.05.00.00",
+"Obligaciones en el ejercicio vigente"
+],
+[
+"4.08.06.07.00",
+"Impuestos directos"
+],
+[
+"4.08.06.08.00",
+"Intereses de mora"
+],
+[
+"4.08.08.00.00",
+"Indemnizaciones y sanciones pecuniarias"
+],
+[
+"4.08.99.00.00",
+"Otros gastos"
+],
+[
+"",
+"GASTOS DE CAPITAL"
+],
+[
+"4.04.00.00.00",
+"Activos reales"
+],
+[
+"4.07.03.00.00",
+"Transferencias y donaciones de capital internas (al sector privado y"
+],
+[
+"4.07.04.00.00",
+"Transferencias y donaciones de capital al exterior"
+],
+[
+"4.07.12.02.00",
+"Transferencias y donaciones de capital a consejos comunales"
+],
+[
+"",
+"GASTOS FINANCIEROS"
+],
+[
+"4.05.00.00.00",
+"Activos financieros"
+],
+[
+"4.05.02.00.00",
+"Adquisición de títulos y valores que no otorgan propiedad"
+],
+[
+"4.05.03.00.00",
+"Concesión de préstamos a corto plazo"
+],
+[
+"4.05.04.00.00",
+"Concesión de préstamos a largo plazo"
+],
+[
+"4.05.99.00.00",
+"Otros activos financieros"
+],
+[
+"4.08.02.00.00",
+"Intereses por operaciones financieras"
+],
+[
+"",
+"INCREMENTO DE ACTIVOS"
+],
+[
+"4.05.05.03.00",
+"Incremento de inversiones temporales"
+],
+[
+"4.05.06.04.00",
+"Incremento de cuentas por cobrar depósitospor enteramiento de"
+],
+[
+"4.05.10.00.00",
+"Incremento de fondo en anticipo y en fideicomiso"
+],
+[
+"4.05.11.00.00",
+"Incremento de activos diferidos a corto plazo"
+],
+[
+"4.05.12.00.00",
+"Incremento de Activos Diferidos a Mediano y Largo Plazo"
+],
+[
+"4.05.20.00.00",
+"Incremento de otros activos financieros circulantes"
+],
+[
+"4.05.21.00.00",
+"Incremento de otros activos financieros no circulantes"
+],
+[
+"",
+"DISMINUCIÓN DE PASIVOS"
+],
+[
+"4.11.01.00.00",
+"Disminución de gastos de personal por pagar"
+],
+[
+"4.11.02.00.00",
+"Disminución de aportes patronales y retenciones laborales por pagar"
+],
+[
+"4.11.03.00.00",
+"Disminución de cuentas y efectos por pagar a proveedores"
+],
+[
+"4.11.04.00.00",
+"Disminución de cuentas y efectos por pagar a contratistas"
+],
+[
+"4.11.05.00.00",
+"Disminución de intereses por pagar"
+],
+[
+"4.11.06.00.00",
+"Disminución de otras cuentas y efectos por pagar a corto plazo"
+],
+[
+"4.11.07.01.01",
+"Disminución de rentas diferidas por recaudar a corto plazo"
+],
+[
+"4.11.09.00.00",
+"Disminución de fondos de terceros"
+],
+[
+"4.11.09.99.00",
+"Disminución de otros fondos de terceros"
+],
+[
+"4.11.09.01.00",
+"Disminución de depósitos recibidos en garantía"
+],
+[
+"4.11.99.00.00",
+"Disminución de otros pasivos a mediano y largo plazo"
+],
+[
+"4.11.98.00.00",
+"Disminución de otros pasivos a corto plazo"
+],
+[
+"",
+"DISMINUCIÓN DE PATRIMONIO"
+],
+[
+"4.12.00.00.00",
+"Disminución de patrimonio"
+],
+[
+"",
+"TOTAL GASTOS"
+],
+[
+"",
+"SALDO FINAL (CAJA Y BANCO)"
+]
+]

@@ -1,0 +1,310 @@
+[
+[
+"",
+"INGRESOS CORRIENTES"
+],
+[
+"5.1.1.03",
+"Tasas"
+],
+[
+"5.1.1.04",
+"Contribuciones Especiales"
+],
+[
+"5.1.2",
+"Aportes y Contribuciones  a la Seguridad Social"
+],
+[
+"5.1.2.01",
+"Aportes a la Seguridad Social"
+],
+[
+"5.1.2.02",
+"Contribuciones a la Seguridad Social"
+],
+[
+"5.1.4",
+"Venta de Bienes y Servicios"
+],
+[
+"5.1.4.01",
+"Venta de Bienes y Servicios de la Administración Pública"
+],
+[
+"6.4.3.01",
+"MENOS    Descuentos, Bonificaciones y Devoluciones"
+],
+[
+"",
+"Venta de Bienes y Servicios de la Administración"
+],
+[
+"5.1.4.05",
+"Ingresos Financieros de Instituciones Financieras No Bancarias"
+],
+[
+"5.1.4.99",
+"Otros ingresos de operación"
+],
+[
+"5.1.5",
+"Ingresos de la Propiedad"
+],
+[
+"5.1.5.01",
+"Intereses por Prestamos Concedidos"
+],
+[
+"5.1.5.02",
+"Intereses por Depositos en Instituciones Financieras"
+],
+[
+"5.1.5.03",
+"Intereses de Títulos y Valores"
+],
+[
+"5.1.5.06",
+"Alquileres de Bienes"
+],
+[
+"5.1.5.07",
+"Derechos Sobre Bienes Intangibles"
+],
+[
+"5.1.5.09",
+"Renta por Concesiones de Bienes y Servicios"
+],
+[
+"5.1.6",
+"Ingresos Ajenos a la Operación"
+],
+[
+"5.1.6.01",
+"Subsidios para Precios y Tarifas"
+],
+[
+"5.1.6.02",
+"Incentivos a la Exportación"
+],
+[
+"5.1.6.99",
+"Otros Ingresos Ajenos a la Operación"
+],
+[
+"5.1.7",
+"Transferencias y Donaciones corrientes"
+],
+[
+"5.1.7.01",
+"Transferencias y Donaciones corrientes"
+],
+[
+"5.1.8",
+"Otros Ingresos Ordinarios"
+],
+[
+"5.1.8.04",
+"Juicios y Costas Procesales"
+],
+[
+"5.1.8.05",
+"Beneficios en Operaciones Cambiarias"
+],
+[
+"5.1.8.06",
+"Utilidades por Venta de Activos"
+],
+[
+"5.1.8.99",
+"Otros Ingresos Ordinarios"
+],
+[
+"5.2.1.09",
+"Utilidades de acciones y participaciones de Capital"
+],
+[
+"5.2.9.99",
+"Otros Ingresos Extraordinarios"
+],
+[
+"",
+"GASTOS CORRIENTES"
+],
+[
+"6.1",
+"Gastos de Consumo"
+],
+[
+"6.1.1",
+"Gastos de Personal"
+],
+[
+"6.1.2",
+"Materiales, Suministros y Mercancias"
+],
+[
+"6.1.3",
+"Servicios No Personales"
+],
+[
+"1.1.3",
+"Activo Realizable"
+],
+[
+"1.1.3.01",
+"Inventario de Materia Prima"
+],
+[
+"1.1.3.0.1.2.02.01.0",
+"Disminución de materias primas"
+],
+[
+"2.1.2.0.1.2.02.01.0",
+"Incremento de materias primas"
+],
+[
+"1.1.3.02",
+"Inventario de Productos Terminados"
+],
+[
+"1.1.3.0.1.2.01.01.0",
+"Disminución de productos terminados"
+],
+[
+"2.1.2.0.1.2.01.01.0",
+"Incremento de productos terminados"
+],
+[
+"1.1.3.03",
+"Inventario de Productos en Proceso"
+],
+[
+"1.1.3.0.1.2.03.00.0",
+"Disminución de productos en proceso"
+],
+[
+"2.1.2.0.1.2.03.00.0",
+"Incremento de productos en proceso"
+],
+[
+"1.1.3.04",
+"Inventario de Mercancías"
+],
+[
+"1.1.3.0.1.2.01.02.0",
+"Disminución de existencias"
+],
+[
+"2.1.2.0.1.2.01.02.0",
+"Incremento de existencias"
+],
+[
+"1.1.3.05",
+"Inventario de Materiales y Suministros"
+],
+[
+"1.1.3.0.1.2.02.02.0",
+"Disminución de materiales y suministros"
+],
+[
+"2.1.2.0.1.2.02.02.0",
+"Incremento de materiales y suministros"
+],
+[
+"6.1.4",
+"Depreciación  y Amortización"
+],
+[
+"6.2",
+"Rentas de la Propiedad"
+],
+[
+"6.2.1",
+"Intereses"
+],
+[
+"6.2.1.01",
+"Intereses Internos"
+],
+[
+"6.3",
+"Transferencias"
+],
+[
+"6.3.1",
+"Transferencias y Donaciones Corrientes"
+],
+[
+"6.3.2.07",
+"Transferencias y Donaciones a Consejos"
+],
+[
+"6.4",
+"Pérdidas y Gastos Diversos"
+],
+[
+"6.4.1",
+"Perdidas en Operaciones"
+],
+[
+"6.4.1.01",
+"Gastos Originados en Obligaciones del Ejercicio"
+],
+[
+"6.4.2",
+"Pérdidas Ajenas a la Operación"
+],
+[
+"6.4.2.01",
+"Pérdidas en Inventarios"
+],
+[
+"6.4.2.02",
+"Pérdidas en Operaciones Cambiarias"
+],
+[
+"6.4.2.03",
+"Pérdidas en Ventas de Activos"
+],
+[
+"6.4.2.04",
+"Pérdidas Por Cuentas incobrables"
+],
+[
+"6.4.2.05",
+"Participación en Pérdidas de Otras Empresas"
+],
+[
+"6.4.2.07",
+"Impuestos Directos"
+],
+[
+"6.4.2.08",
+"Intereses por Mora"
+],
+[
+"6.4.2.09",
+"Reservas Técnicas"
+],
+[
+"6.4.3",
+"Gastos Diversos"
+],
+[
+"6.4.3.02",
+"Indemnizaciones y Sanciones Pecuniarias"
+],
+[
+"6.4.3.99",
+"Otros Gastos"
+],
+[
+"6.5.1",
+"Gastos de Defensa y Seguridad del Estado"
+],
+[
+"3.2.5.02",
+"(7) Resultado del Ejercicio  (ingreso -  gasto)"
+]
+]

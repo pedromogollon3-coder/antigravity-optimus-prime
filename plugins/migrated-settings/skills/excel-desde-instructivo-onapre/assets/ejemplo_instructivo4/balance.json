@@ -1,0 +1,722 @@
+[
+[
+"1",
+"ACTIVO"
+],
+[
+"1.1",
+"ACTIVO CORRIENTE"
+],
+[
+"1.1.1",
+"Activo Disponible"
+],
+[
+"1.1.1.01",
+"Caja y Bancos"
+],
+[
+"1.1.1.01.01",
+"Caja"
+],
+[
+"1.1.1.01.02",
+"Bancos"
+],
+[
+"1.1.1.01.02.01",
+"Bancos públicos"
+],
+[
+"1.1.1.01.02.02",
+"Bancos privados"
+],
+[
+"1.1.1.01.02.03",
+"Bancos del exterior"
+],
+[
+"1.1.1.02",
+"Inversiones temporales"
+],
+[
+"1.1.2",
+"Activo Exigible"
+],
+[
+"1.1.2.01",
+"Inversiones financieras en títulos y valores a corto plazo"
+],
+[
+"1.1.2.01.01",
+"Inversiones en títulos y valores privados a corto plazo"
+],
+[
+"1.1.2.01.02",
+"Inversiones en títulos y valores públicos a corto plazo"
+],
+[
+"1.1.2.01.03",
+"Inversiones en títulos y valores externos a corto plazo"
+],
+[
+"1.1.2.02",
+"Prestamos por cobrar a corto plazo (cartera de créditos)"
+],
+[
+"1.1.2.02.01",
+"Préstamos por cobrar a corto plazo al sector privado"
+],
+[
+"1.1.2.02.02",
+"Préstamos por cobrar a corto plazo al sector público"
+],
+[
+"1.1.2.03.01",
+"Cuentas comerciales por cobrar a corto plazo"
+],
+[
+"1.1.2.03.04",
+"Cuentas por cobrar depósitos por enteramiento de fondos públicos"
+],
+[
+"1.1.2.03.99",
+"Otras cuentas por cobrar a corto plazo"
+],
+[
+"2.2.4.01.01",
+"Menos: Provisión para cuentas incobrables (y de cartera de créditos)"
+],
+[
+"1.1.2.04.01",
+"Efectos comerciales por cobrar a corto Plazo"
+],
+[
+"1.1.2.04.99",
+"Otros efectos por cobrar a corto plazo"
+],
+[
+"1.1.2.07",
+"Fondos y bienes en fideicomiso"
+],
+[
+"1.1.2.09",
+"Anticipos a proveedores a corto plazo"
+],
+[
+"1.1.2.10",
+"Anticipos a contratistas por contratos de corto plazo"
+],
+[
+"1.1.3",
+"Activo Realizable"
+],
+[
+"1.1.3.01",
+"Inventario de materia prima"
+],
+[
+"1.1.3.02",
+"Inventario de productos Terminados"
+],
+[
+"1.1.3.03",
+"Inventario de productos en proceso"
+],
+[
+"1.1.3.04",
+"Inventario de mercancias"
+],
+[
+"1.1.3.05",
+"Inventario de materiales y suministros"
+],
+[
+"2.2.4.01.03",
+"Menos: Provisión para pérdidas en el inventario"
+],
+[
+"1.1.4",
+"Activos Diferidos a Corto Plazo"
+],
+[
+"1.1.4.01",
+"Gastos pagados por anticipado a corto plazo"
+],
+[
+"1.1.4.01.03",
+"Otros intereses a corto plazo pagados por anticipado"
+],
+[
+"1.1.4.01.04",
+"Débitos por apertura de cartas de crédito a corto plazo"
+],
+[
+"1.1.4.01.99",
+"Otros gastos a corto plazo pagados por anticipado"
+],
+[
+"1.1.4.99",
+"Otros activos diferidos a corto plazo"
+],
+[
+"1.1.9",
+"Otros Activos Corrientes"
+],
+[
+"",
+"TOTAL ACTIVO CORRIENTE"
+],
+[
+"1.2",
+"ACTIVO NO CORRIENTE"
+],
+[
+"1.2.1",
+"Inversiones Financieras a Largo Plazo"
+],
+[
+"1.2.1.01",
+"Inversiones financieras en acciones y participaciones de capital a largo Plazo"
+],
+[
+"1.2.1.01.01",
+"Inversiones en acciones y participaciones de capital a largo plazo al sector privado"
+],
+[
+"1.2.1.01.02",
+"Inversiones en acciones y participaciones de capital a largo plazo al sector público"
+],
+[
+"1.2.1.01.03",
+"Inversiones en acciones y participaciones de capital a largo plazo al sector externo"
+],
+[
+"1.2.1.02",
+"Inversiones financieras en títulos y valores a largo plazo"
+],
+[
+"1.2.1.02.01",
+"Inversiones en títulos y valores privados a largo plazo"
+],
+[
+"1.2.1.02.02",
+"Inversiones en títulos y valores públicos a largo plazo"
+],
+[
+"1.2.1.02.03",
+"Inversiones en títulos y valores externos a largo plazo"
+],
+[
+"1.2.1.03",
+"Préstamos por cobrar a largo plazo (cartera de créditos)"
+],
+[
+"1.2.1.03.01",
+"Préstamos por cobrar a largo plazo al sector privado"
+],
+[
+"1.2.1.03.02",
+"Préstamos por cobrar a largo plazo al sector público"
+],
+[
+"1.2.2",
+"Cuentas y Efectos por Cobrar a Mediano y Largo Plazo"
+],
+[
+"1.2.2.01.01",
+"Cuentas comerciales por cobrar a mediano y largo plazo"
+],
+[
+"1.2.2.01.99",
+"Otras Cuentas por cobrar a mediano y largo plazo"
+],
+[
+"1.2.2.02.01",
+"Efectos Comerciales por cobrar a mediano y largo plazo"
+],
+[
+"1.2.2.02.99",
+"Otros Efectos  por cobrar a mediano y largo plazo"
+],
+[
+"1.2.2.03",
+"Anticipos a contratistas por contratos a mediano y largo plazo"
+],
+[
+"1.2.3",
+"Propiedad, Planta y Equipo"
+],
+[
+"1.2.3.01",
+"Bienes de uso"
+],
+[
+"1.2.3.01.01",
+"Edificios e instalaciones"
+],
+[
+"2.2.5.01.01",
+"Menos: Depreciación acumulada de edificios e instalaciones"
+],
+[
+"",
+"Edificios e instalaciones - Neto"
+],
+[
+"1.2.3.01.02",
+"Maquinaria y demás equipos de construcción, campo, industria y taller"
+],
+[
+"2.2.5.01.02",
+"Menos: Depreciación acumulada de maquinaria y demás equipos de construcción, campo, industria y taller"
+],
+[
+"",
+"Maquinaria y demás equipos de construcción, campo, industria y taller - Neto"
+],
+[
+"1.2.3.01.03",
+"Equipos de transporte, tracción y elevación"
+],
+[
+"2.2.5.01.03",
+"Menos: Depreciación acumulada de equipos de transporte, tracción y elevación"
+],
+[
+"",
+"Equipos de transporte, tracción y elevación - Neto"
+],
+[
+"1.2.3.01.04",
+"Equipos de comunicaciones y señalamiento"
+],
+[
+"2.2.5.01.04",
+"Menos: Depreciación acumulada de equipos de comunicaciones y señalamiento"
+],
+[
+"",
+"Equipos de comunicaciones y señalamiento - Neto"
+],
+[
+"1.2.3.01.05",
+"Equipos médicos-quirúrgicos, dentales y veterinarios"
+],
+[
+"2.2.5.01.05",
+"Menos: Depreciación acumulada de equipos médicos-quirúrgicos, dentales y veterinarios"
+],
+[
+"",
+"Equipos médicos-quirúrgicos, dentales y veterinarios - Neto"
+],
+[
+"1.2.3.01.06",
+"Equipos científicos, religiosos, de enseñanza y recreación"
+],
+[
+"2.2.5.01.06",
+"Menos: Depreciación acumulada de equipos científicos, religiosos, de enseñanza   y recreación"
+],
+[
+"",
+"Equipos científicos, religiosos, de enseñanza y recreación - Neto"
+],
+[
+"1.2.3.01.08",
+"Máquinas, muebles y demás equipos de oficina y de alojamiento"
+],
+[
+"2.2.5.01.08",
+"Menos: Depreciación acumulada de máquinas, muebles y demás equipos de oficina y de alojamiento"
+],
+[
+"",
+"Máquinas, muebles y demás equipos de oficina - Neto"
+],
+[
+"1.2.3.01.09",
+"Semovientes"
+],
+[
+"2.2.5.01.09",
+"Menos: Depreciación acumulada de semovientes"
+],
+[
+"",
+"Semovientes - Neto"
+],
+[
+"1.2.3.01.99",
+"Otros bienes de uso"
+],
+[
+"2.2.5.01.99",
+"Menos: Depreciación acumulada de otros bienes de uso"
+],
+[
+"",
+"Otros bienes de uso - Neto"
+],
+[
+"1.2.3.02",
+"Tierras y terrenos"
+],
+[
+"1.2.3.03",
+"Tierras y terrenos expropiados"
+],
+[
+"1.2.3.04",
+"Edificios e instalaciones expropiados"
+],
+[
+"2.2.5.01.01",
+"Menos: Depreciación acumulada de edificios e instalaciones"
+],
+[
+"",
+"Edificios e instalaciones expropiados neto"
+],
+[
+"1.2.3.05",
+"Construcciones en proceso"
+],
+[
+"1.2.3.05.01",
+"Construcciones en proceso de bienes del dominio privado"
+],
+[
+"1.2.3.05.02",
+"Construcciones en proceso de bienes del dominio público"
+],
+[
+"1.2.4",
+"Activo Intangible"
+],
+[
+"1.2.4.01",
+"Marcas de fábrica y patentes de Invención"
+],
+[
+"2.2.5.02.01",
+"Menos: Amortización acumulada de marcas de fábrica y patentes de invención"
+],
+[
+"",
+"Marcas de fábrica y patentes de invención - neto"
+],
+[
+"1.2.4.02",
+"Derechos de autor"
+],
+[
+"2.2.5.02.02",
+"Menos:Amortización acumulada de derechos de autor"
+],
+[
+"",
+"Derechos de autor- neto"
+],
+[
+"1.2.4.03",
+"Gastos de organización"
+],
+[
+"2.2.5.02.03",
+"Menos: Amortización acumulada de gastos de organización"
+],
+[
+"",
+"Gastos de organización - neto"
+],
+[
+"1.2.4.04",
+"Paquetes y programas de computación"
+],
+[
+"2.2.5.02.04",
+"Menos: Amortización acumulada de paquetes y programas de computación"
+],
+[
+"",
+"Paquetes y programas de computación - neto"
+],
+[
+"1.2.4.05",
+"Estudios y proyectos"
+],
+[
+"2.2.5.02.05",
+"Menos: Amortización acumulada de estudios y proyectos"
+],
+[
+"",
+"Estudios y proyectos - netos"
+],
+[
+"1.2.4.99",
+"Otros Activos intangibles"
+],
+[
+"2.2.5.02.99",
+"Menos: Amortización acumulada de otros activos intangibles"
+],
+[
+"",
+"Otros Activos intangibles - neto"
+],
+[
+"",
+"Gastos Capitalizables aplicables a los activos"
+],
+[
+"",
+"Imputación en activo fijo"
+],
+[
+"",
+"Imputación en activo intangible"
+],
+[
+"1.2.5",
+"ACTIVOS DIFERIDOS A MEDIANO Y LARGO PLAZO"
+],
+[
+"1.2.5.01",
+"Gastos pagados por anticipado a largo plazo"
+],
+[
+"1.2.5.01.06",
+"Otros intereses a mediano y largo plazo pagados por anticipado"
+],
+[
+"1.2.5.01.99",
+"Otros gastos a mediano y largo plazo pagados por anticipado"
+],
+[
+"1.2.5.99",
+"Otros activos diferidos a mediano y largo plazo"
+],
+[
+"1.2.9",
+"OTROS ACTIVOS NO CORRIENTES"
+],
+[
+"1.2.9.01",
+"Activos en proceso judicial"
+],
+[
+"1.2.9.01.01",
+"Activos en gestión judicial a mediano y largo plazo"
+],
+[
+"1.2.9.99",
+"Activos no corrientes diversos a mediano y largo plazo"
+],
+[
+"",
+"TOTAL ACTIVO NO CORRIENTE"
+],
+[
+"",
+"TOTAL ACTIVO"
+],
+[
+"2",
+"PASIVO"
+],
+[
+"2.1",
+"PASIVO CORRIENTE"
+],
+[
+"2.1.1",
+"Cuentas y efectos por pagar a Corto Plazo"
+],
+[
+"2.1.1.01",
+"Gastos de personal por pagar"
+],
+[
+"2.1.1.02",
+"Aportes patronales por pagar"
+],
+[
+"2.1.1.03",
+"Retenciones laborales por pagar"
+],
+[
+"2.1.1.04",
+"Cuentas por pagar a corto plazo"
+],
+[
+"2.1.1.05",
+"Efectos por pagar a corto plazo"
+],
+[
+"2.1.1.06",
+"Intereses por pagar a corto plazo"
+],
+[
+"2.1.4",
+"FONDOS DE TERCEROS"
+],
+[
+"2.1.4.01",
+"Depósitos recibidos en garantía"
+],
+[
+"2.1.4.99",
+"Otros fondos de terceros"
+],
+[
+"2.1.9",
+"OTROS PASIVOS CORRIENTES"
+],
+[
+"2.1.9.99",
+"Otros pasivos corrientes"
+],
+[
+"",
+"TOTAL PASIVO CORRIENTE"
+],
+[
+"2.2",
+"PASIVO NO CORRIENTE"
+],
+[
+"2.2.1",
+"Cuentas y efectos por pagar a Mediano y Largo Plazo"
+],
+[
+"2.2.1.01",
+"Cuentas por pagar a mediano y largo plazo"
+],
+[
+"2.2.1.02",
+"Efectos por pagar a mediano y largo plazo"
+],
+[
+"2.2.4",
+"PROVISIONES Y RESERVAS TECNICAS"
+],
+[
+"2.2.4.01",
+"Provisiones"
+],
+[
+"2.2.4.01.02",
+"Provisión para despidos"
+],
+[
+"2.2.4.01.04",
+"Provisión para beneficios sociales"
+],
+[
+"2.2.4.01.99",
+"Otras provisiones"
+],
+[
+"2.2.4.02",
+"Reservas técnicas"
+],
+[
+"2.2.9",
+"OTROS PASIVOS NO CORRIENTES"
+],
+[
+"2.2.9.99",
+"Otros pasivos no corrientes"
+],
+[
+"",
+"TOTAL PASIVO NO CORRIENTE"
+],
+[
+"",
+"TOTAL PASIVO"
+],
+[
+"3",
+"PATRIMONIO"
+],
+[
+"3.2",
+"PATRIMONIO INSTITUCIONAL"
+],
+[
+"3.2.1",
+"CAPITAL INSTITUCIONAL"
+],
+[
+"3.2.1.01",
+"Capital institucional"
+],
+[
+"3.2.2",
+"TRANSFERENCIAS, DONACIONES DE CAPITAL Y APORTES POR CAPITALIZAR RECIBIDOS"
+],
+[
+"3.2.2.01",
+"Transferencias de capital recibidas"
+],
+[
+"3.2.2.01.01",
+"Transferencias de capital internas recibidas del sector privado"
+],
+[
+"3.2.2.01.02",
+"Transferencias de capital internas recibidas del sector público"
+],
+[
+"3.2.2.01.03",
+"Transferencias de capital recibidas del exterior"
+],
+[
+"3.2.2.02",
+"Donaciones de capital recibidas"
+],
+[
+"3.2.2.02.01",
+"Donaciones de capital internas recibidas"
+],
+[
+"3.2.2.02.02",
+"Donaciones de capital externas recibidas"
+],
+[
+"3.2.3",
+"RESERVAS"
+],
+[
+"3.2.3.01",
+"Reservas legales y estatutarias"
+],
+[
+"3.2.4",
+"AJUSTE POR INFLACIÓN"
+],
+[
+"3.2.4.01",
+"Ajuste por inflación"
+],
+[
+"3.2.5",
+"RESULTADOS"
+],
+[
+"3.2.5.01",
+"Resultados acumulados"
+],
+[
+"3.2.5.02",
+"Resultado del ejercicio económico financiero"
+],
+[
+"",
+"TOTAL PATRIMONIO INSTITUCIONAL"
+]
+]

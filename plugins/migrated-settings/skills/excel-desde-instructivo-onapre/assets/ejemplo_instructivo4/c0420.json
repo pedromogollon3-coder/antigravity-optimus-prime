@@ -1,0 +1,2470 @@
+[
+[
+"1.1.0.0.0.0.00.00.0",
+"1.1 INGRESOS CORRIENTES"
+],
+[
+"1.1.1.0.0.0.00.00.0",
+"INGRESOS CORRIENTES ORDINARIO"
+],
+[
+"1.1.1.2.2.0.00.00.0",
+"INGRESOS NO TRIBUTARIOS"
+],
+[
+"1.1.1.2.2.1.00.00.0",
+"Tasas"
+],
+[
+"1.1.1.2.2.2.00.00.0",
+"Ingresos por contribuciones especiales"
+],
+[
+"1.1.1.2.2.3.00.00.0",
+"Ingresos por aportes y contribuciones a la seguridad social"
+],
+[
+"1.1.1.2.3.0.00.00.0",
+"INGRESOS POR LA VENTA DE BIENES Y SERVICIOS DE LA ADMINISTRACIÓN PÚBLICA"
+],
+[
+"1.1.1.2.3.1.00.00.0",
+"Venta de bienes"
+],
+[
+"1.1.1.2.3.1.02.00.0",
+"Ingresos por la venta de publicaciones oficiales y formularios"
+],
+[
+"1.1.1.2.3.9.00.00.0",
+"Venta de otros bienes y servicios"
+],
+[
+"2.1.1.0.1.7.00.00.0",
+"Descuentos, bonificaciones y devoluciones"
+],
+[
+"2.1.1.0.1.7.01.00.0",
+"Descuentos sobre ventas"
+],
+[
+"2.1.1.0.1.7.02.00.0",
+"Bonificaciones por ventas"
+],
+[
+"2.1.1.0.1.7.03.00.0",
+"Devoluciones por ventas"
+],
+[
+"1.1.1.2.4.0.00.00.0",
+"INGRESOS DE OPERACIÓN"
+],
+[
+"1.1.1.2.4.3.00.00.0",
+"Ingresos financieros de instituciones financieras"
+],
+[
+"1.1.1.2.4.9.00.00.0",
+"Otros ingresos de operación"
+],
+[
+"1.1.1.2.5.0.00.00.0",
+"INGRESOS DE LA PROPIEDAD"
+],
+[
+"1.1.1.2.5.1.00.00.0",
+"Intereses"
+],
+[
+"1.1.1.2.5.1.01.00.0",
+"Intereses internos"
+],
+[
+"1.1.1.2.5.1.01.01.0",
+"Intereses por préstamos"
+],
+[
+"1.1.1.2.5.1.01.02.0",
+"Intereses por títulos-valores"
+],
+[
+"1.1.1.2.5.1.01.03.0",
+"Intereses por depósitos"
+],
+[
+"1.1.1.2.5.1.02.00.0",
+"Intereses del exterior"
+],
+[
+"1.1.1.2.5.1.02.02.0",
+"Intereses por títulos-valores"
+],
+[
+"1.1.1.2.5.2.00.00.0",
+"Utilidades, alquileres y otros ingresos de la propiedad"
+],
+[
+"1.1.1.2.5.2.02.00.0",
+"Alquileres"
+],
+[
+"1.1.1.2.5.2.03.00.0",
+"Concesiones de bienes y servicios"
+],
+[
+"1.1.1.2.5.2.04.00.0",
+"Alquileres de tierras y terrenos"
+],
+[
+"1.1.1.2.5.2.05.00.0",
+"Derechos sobre bienes intangibles"
+],
+[
+"1.1.1.2.6.0.00.00.0",
+"TRANSFERENCIAS CORRIENTES"
+],
+[
+"1.1.1.2.6.1.00.00.0",
+"Transferencias corrientes internas recibidas del sector privado"
+],
+[
+"1.1.1.2.6.1.01.00.0",
+"De personas"
+],
+[
+"1.1.1.2.6.1.02.00.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.1.2.6.1.03.00.0",
+"De empresas privadas"
+],
+[
+"1.1.1.2.6.2.00.00.0",
+"Transferencias corrientes  del sector público"
+],
+[
+"1.1.1.2.6.2.01.00.0",
+"Transferencias corrientes internas recibidas del sector público"
+],
+[
+"1.1.1.2.6.2.01.01.0",
+"De la República"
+],
+[
+"1.1.1.2.6.2.01.02.0",
+"De los entes descentralizados sin fines empresariales"
+],
+[
+"1.1.1.2.6.2.01.03.0",
+"De las instituciones de protección social"
+],
+[
+"1.1.1.2.6.2.01.04.0",
+"De los entes descentralizados con fines empresariales petroleros"
+],
+[
+"1.1.1.2.6.2.01.05.0",
+"De los entes descentralizados con fines empresariales no petroleros"
+],
+[
+"1.1.1.2.6.2.01.06.0",
+"De los entes descentralizados financieros bancarios"
+],
+[
+"1.1.1.2.6.2.01.07.0",
+"De los entes descentralizados financieros no bancarios"
+],
+[
+"1.1.1.2.6.2.01.08.0",
+"Del Poder Estadal"
+],
+[
+"1.1.1.2.6.2.01.09.0",
+"Del Poder Municipal"
+],
+[
+"1.1.1.2.6.2.01.99.0",
+"Otras"
+],
+[
+"1.1.1.2.6.2.04.00.0",
+"Subsidios e incentivos otorgados por políticas de Estado"
+],
+[
+"1.1.1.2.6.2.04.01.0",
+"Subsidios para precios y tarifas"
+],
+[
+"1.1.1.2.6.2.04.02.0",
+"Incentivos a la exportación"
+],
+[
+"1.1.1.2.7.0.00.00.0",
+"OTROS INGRESOS"
+],
+[
+"1.1.1.2.7.1.00.00.0",
+"Otros ingresos ajenos a la operación"
+],
+[
+"1.1.1.2.7.2.00.00.0",
+"Diversos Ingresos"
+],
+[
+"1.1.1.2.7.2.01.00.0",
+"Multas por varios ramos"
+],
+[
+"1.1.1.2.7.2.05.00.0",
+"Utilidad por venta de activos"
+],
+[
+"1.1.1.2.7.9.00.00.0",
+"Otros ingresos ordinarios"
+],
+[
+"1.1.2.0.0.0.00.00.0",
+"INGRESOS CORRIENTES EXTRAORDINARIOS"
+],
+[
+"1.1.2.0.2.2.00.00.0",
+"NO PETROLEROS"
+],
+[
+"1.1.2.0.2.2.01.00.0",
+"Utilidades de acciones y participaciones de capital del sector privado empresarial"
+],
+[
+"1.1.2.0.2.2.02.00.0",
+"Utilidades de acciones y participaciones de capital de entes descentralizados con fines empresariales no  petroleros"
+],
+[
+"1.1.2.0.2.2.03.00.0",
+"Utilidades de acciones y participaciones de capital de entes descentralizados financieros bancarios"
+],
+[
+"1.1.2.0.2.2.04.00.0",
+"Utilidades de acciones y participaciones de capital de entes descentralizados financieros no bancarios"
+],
+[
+"1.1.2.0.2.2.05.00.0",
+"Utilidades de acciones y participaciones de capital de organismos internacionales"
+],
+[
+"1.1.2.0.2.2.06.00.0",
+"Utilidades de acciones y participaciones de capital de otros entes del sector externo"
+],
+[
+"1.1.2.0.3.0.00.00.0",
+"INGRESOS POR OPERACIONES DIVERSAS"
+],
+[
+"1.1.2.0.3.5.00.00.0",
+"Beneficios en operaciones cambiarias"
+],
+[
+"1.1.2.0.3.9.00.00.0",
+"Otros ingresos extraordinarios"
+],
+[
+"1.1.2.0.4.0.00.00.0",
+"TRANSFERENCIAS Y DONACIONES CORRIENTES"
+],
+[
+"1.1.2.0.4.1.00.00.0",
+"Donaciones corrientes internas recibidas del sector privado"
+],
+[
+"1.1.2.0.4.1.01.00.0",
+"De personas"
+],
+[
+"1.1.2.0.4.1.02.00.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.2.0.4.1.03.00.0",
+"De empresas privadas"
+],
+[
+"1.1.2.0.4.2.00.00.0",
+"Donaciones corrientes internas recibidas del sector público"
+],
+[
+"1.1.2.0.4.2.01.00.0",
+"De la República"
+],
+[
+"1.1.2.0.4.2.02.00.0",
+"De los entes descentralizados sin fines empresariales"
+],
+[
+"1.1.2.0.4.2.03.00.0",
+"De las instituciones de protección social"
+],
+[
+"1.1.2.0.4.2.04.00.0",
+"De los entes descentralizados con fines empresariales petroleros"
+],
+[
+"1.1.2.0.4.2.05.00.0",
+"De los entes descentralizados con fines empresariales no petroleros"
+],
+[
+"1.1.2.0.4.2.06.00.0",
+"De los entes descentralizados financieros bancarios"
+],
+[
+"1.1.2.0.4.2.07.00.0",
+"De los entes descentralizados financieros no bancarios"
+],
+[
+"1.1.2.0.4.2.08.00.0",
+"Del Poder Estadal"
+],
+[
+"1.1.2.0.4.2.09.00.0",
+"Del Poder Municipal"
+],
+[
+"1.1.2.0.4.3.00.00.0",
+"Transferencias y donaciones corrientes recibidas del sector externo"
+],
+[
+"1.1.2.0.4.3.01.00.0",
+"Transferencias corrientes recibidas del exterior"
+],
+[
+"1.1.2.0.4.3.01.01.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.2.0.4.3.01.02.0",
+"De gobiernos extranjeros"
+],
+[
+"1.1.2.0.4.3.01.03.0",
+"De organismos internacionales"
+],
+[
+"1.1.2.0.4.3.02.00.0",
+"Donaciones corrientes recibidas del exterior"
+],
+[
+"1.1.2.0.4.3.02.01.0",
+"De personas"
+],
+[
+"1.1.2.0.4.3.02.02.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.2.0.4.3.02.03.0",
+"De gobiernos extranjeros"
+],
+[
+"1.1.2.0.4.3.02.04.0",
+"De organismos internacionales"
+],
+[
+"2.1.1.0.0.0.00.00.0",
+"1.2 GASTOS CORRIENTES"
+],
+[
+"2.1.1.0.1.0.00.00.0",
+"GASTOS DE CONSUMO"
+],
+[
+"2.1.1.0.1.1.00.00.0",
+"Remuneraciones"
+],
+[
+"2.1.1.0.1.1.01.00.0",
+"Sueldos, salarios y otras retribuciones"
+],
+[
+"2.1.1.0.1.1.03.00.0",
+"Beneficios y complementos de sueldos y salarios"
+],
+[
+"2.1.1.0.1.1.04.00.0",
+"Aportes patronales"
+],
+[
+"2.1.1.0.1.1.05.00.0",
+"Prestaciones sociales y otras indemnizaciones"
+],
+[
+"2.1.1.0.1.1.06.00.0",
+"Asistencia socioeconómica"
+],
+[
+"2.1.1.0.1.1.07.00.0",
+"Otros gastos de personal"
+],
+[
+"2.1.1.0.1.2.00.00.0",
+"Compra de bienes y servicios"
+],
+[
+"2.1.1.0.1.2.01.00.0",
+"Bienes de consumo"
+],
+[
+"2.1.1.0.1.2.02.00.0",
+"Servicios no personales"
+],
+[
+"2.1.1.0.1.3.00.00.0",
+"Impuestos indirectos"
+],
+[
+"2.1.1.0.1.4.00.00.0",
+"Depreciación y amortización"
+],
+[
+"2.1.1.0.1.5.00.00.0",
+"Provisiones y otros gastos"
+],
+[
+"2.1.1.0.1.5.01.00.0",
+"Cuentas incobrables"
+],
+[
+"2.1.1.0.1.5.02.00.0",
+"Pérdidas de inventario"
+],
+[
+"2.1.1.0.1.5.04.00.0",
+"Reservas técnicas"
+],
+[
+"2.1.1.0.1.6.00.00.0",
+"Variación de existencias"
+],
+[
+"2.1.1.0.1.6.01.00.0",
+"De productos terminados y existencias"
+],
+[
+"2.1.1.0.1.6.01.01.0",
+"De productos terminados"
+],
+[
+"2.1.1.0.1.6.01.02.0",
+"De existencias"
+],
+[
+"2.1.1.0.1.6.02.00.0",
+"De materias primas y materiales y suministros"
+],
+[
+"2.1.1.0.1.6.02.01.0",
+"De materias primas"
+],
+[
+"2.1.1.0.1.6.02.02.0",
+"De  materiales y suministros"
+],
+[
+"2.1.1.0.1.6.03.00.0",
+"De productos en proceso"
+],
+[
+"2.1.1.0.3.0.00.00.0",
+"GASTOS DE LA PROPIEDAD"
+],
+[
+"2.1.1.0.3.1.00.00.0",
+"Intereses"
+],
+[
+"2.1.1.0.3.1.01.00.0",
+"Intereses internos"
+],
+[
+"2.1.1.0.3.1.01.05.0",
+"Intereses por otros financiamientos"
+],
+[
+"2.1.1.0.3.2.00.00.0",
+"Alquileres de tierras y terrenos"
+],
+[
+"2.1.1.0.3.3.00.00.0",
+"Derechos sobre bienes intangibles"
+],
+[
+"2.1.1.0.4.0.00.00.0",
+"IMPUESTOS DIRECTOS"
+],
+[
+"2.1.1.0.5.0.00.00.0",
+"TRANSFERENCIAS Y DONACIONES CORRIENTES"
+],
+[
+"2.1.1.0.5.1.00.00.0",
+"Al sector privado"
+],
+[
+"2.1.1.0.5.1.01.00.0",
+"Transferencias corrientes al sector privado"
+],
+[
+"2.1.1.0.5.1.01.01.0",
+"Directas a personas"
+],
+[
+"2.1.1.0.5.1.01.01.1",
+"Pensiones y otros beneficios asociados"
+],
+[
+"2.1.1.0.5.1.01.01.2",
+"Jubilaciones y otros beneficios asociados"
+],
+[
+"2.1.1.0.5.1.01.01.3",
+"Otras transferencias directas a personas"
+],
+[
+"2.1.1.0.5.1.01.02.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.1.0.5.1.01.03.0",
+"A empresas privadas"
+],
+[
+"2.1.1.0.5.1.01.05.0",
+"Otras transferencias corrientes internas al sector privado"
+],
+[
+"2.1.1.0.5.1.02.00.0",
+"Donaciones corrientes al sector privado"
+],
+[
+"2.1.1.0.5.1.02.01.0",
+"Donaciones a personas"
+],
+[
+"2.1.1.0.5.1.02.02.0",
+"Donaciones a instituciones sin fines de lucro"
+],
+[
+"2.1.1.0.5.2.00.00.0",
+"Al sector público"
+],
+[
+"2.1.1.0.5.2.01.00.0",
+"Transferencias corrientes al sector público"
+],
+[
+"2.1.1.0.5.2.01.01.0",
+"A la República"
+],
+[
+"2.1.1.0.5.2.01.02.0",
+"A los entes descentralizados sin fines empresariales para sus  gastos"
+],
+[
+"2.1.1.0.5.2.01.03.0",
+"A los entes descentralizados sin fines empresariales para atender beneficios de la seguridad social"
+],
+[
+"2.1.1.0.5.2.01.04.0",
+"A instituciones de protección social"
+],
+[
+"2.1.1.0.5.2.01.05.0",
+"A instituciones de protección social para atender beneficios de la seguridad social"
+],
+[
+"2.1.1.0.5.2.01.06.0",
+"A entes descentralizados con fines empresariales petroleros"
+],
+[
+"2.1.1.0.5.2.01.07.0",
+"A entes descentralizados con fines empresariales no petroleros"
+],
+[
+"2.1.1.0.5.2.01.08.0",
+"A entes descentralizados financieros bancarios"
+],
+[
+"2.1.1.0.5.2.01.09.0",
+"A entes descentralizados financieros no bancarios"
+],
+[
+"2.1.1.0.5.2.01.10.0",
+"Al Poder Estadal"
+],
+[
+"2.1.1.0.5.2.01.11.0",
+"Al Poder Municipal"
+],
+[
+"2.1.1.0.5.2.01.12.0",
+"Subsidios e incentivos otorgados por normas externas"
+],
+[
+"2.1.1.0.5.2.01.15.0",
+"A Consejos Comunales, Comunas y demás organizaciones de base del poder popular"
+],
+[
+"2.1.1.0.5.2.03.00.0",
+"Donaciones corrientes al sector público"
+],
+[
+"2.1.1.0.5.2.03.01.0",
+"A la República"
+],
+[
+"2.1.1.0.5.2.03.02.0",
+"A los entes descentralizados sin fines empresariales"
+],
+[
+"2.1.1.0.5.2.03.03.0",
+"A instituciones de protección social"
+],
+[
+"2.1.1.0.5.2.03.04.0",
+"A entes descentralizados con fines empresariales petroleros"
+],
+[
+"2.1.1.0.5.2.03.05.0",
+"A entes descentralizados con fines empresariales no petroleros"
+],
+[
+"2.1.1.0.5.2.03.06.0",
+"A entes descentralizados financieros bancarios"
+],
+[
+"2.1.1.0.5.2.03.07.0",
+"A entes descentralizados financieros no bancarios"
+],
+[
+"2.1.1.0.5.2.03.08.0",
+"Al Poder Estadal"
+],
+[
+"2.1.1.0.5.2.03.09.0",
+"Al Poder Municipal"
+],
+[
+"2.1.1.0.5.2.03.10.0",
+"A Consejos Comunales, Comunas y demás organizaciones de base del poder popular"
+],
+[
+"2.1.1.0.5.3.00.00.0",
+"Al sector externo"
+],
+[
+"2.1.1.0.5.3.01.00.0",
+"Transferencias corrientes al exterior"
+],
+[
+"2.1.1.0.5.3.01.01.0",
+"Becas de capacitación e investigación en el exterior"
+],
+[
+"2.1.1.0.5.3.01.02.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.1.0.5.3.01.03.0",
+"A gobiernos extranjeros"
+],
+[
+"2.1.1.0.5.3.01.04.0",
+"A organismos internacionales"
+],
+[
+"2.1.1.0.5.3.02.00.0",
+"Donaciones corrientes al exterior"
+],
+[
+"2.1.1.0.5.3.02.01.0",
+"A personas"
+],
+[
+"2.1.1.0.5.3.02.02.0",
+"A organismos a instituciones sin fines de lucro"
+],
+[
+"2.1.1.0.5.3.02.03.0",
+"A gobiernos extranjeros"
+],
+[
+"2.1.1.0.5.3.02.04.0",
+"A organismos internacionales"
+],
+[
+"2.1.1.0.6.0.00.00.0",
+"OTROS GASTOS CORRIENTES"
+],
+[
+"2.1.1.0.6.3.00.00.0",
+"Pérdidas en operaciones cambiarias"
+],
+[
+"2.1.1.0.6.4.00.00.0",
+"Pérdidas por ventas de activos"
+],
+[
+"2.1.1.0.6.5.00.00.0",
+"Participación en pérdidas de otras empresas"
+],
+[
+"2.1.1.0.6.6.00.00.0",
+"Obligaciones del ejercicio vigente"
+],
+[
+"2.1.1.0.6.6.01.00.0",
+"Devoluciones de cobros indebidos"
+],
+[
+"2.1.1.0.6.6.02.00.0",
+"Devoluciones y reintegros diversos"
+],
+[
+"2.1.1.0.6.6.03.00.0",
+"Indemnizaciones diversas"
+],
+[
+"2.1.1.0.6.7.00.00.0",
+"Intereses por mora"
+],
+[
+"2.1.1.0.6.8.00.00.0",
+"Indemnizaciones y sanciones pecuniarias"
+],
+[
+"2.1.1.0.6.8.02.00.0",
+"Indemnizaciones por daños y perjuicios ocasionados por entes descentralizados sin fines empresariales"
+],
+[
+"2.1.1.0.6.8.04.00.0",
+"Sanciones pecuniarias ocasionadas por entes descentralizados sin fines empresariales"
+],
+[
+"2.1.1.0.6.9.00.00.0",
+"Otros gastos corrientes"
+],
+[
+"2.1.1.0.6.9.01.00.0",
+"Bienes y servicios para la venta"
+],
+[
+"2.1.1.0.6.9.02.00.0",
+"Otros Gastos"
+],
+[
+"2.1.1.0.6.9.03.00.0",
+"Gastos de Defensa y Seguridad del  Estado"
+],
+[
+"1.1.3.0.0.0.00.00.0",
+"2.1  INGRESOS DE CAPITAL"
+],
+[
+"1.1.3.0.1.0.00.00.0",
+"RECURSOS PROPIOS DE CAPITAL"
+],
+[
+"",
+"Ahorro/ desahorro en cuenta corriente"
+],
+[
+"1.1.3.0.1.1.00.00.0",
+"Venta y/o desincorporación de activos fijos"
+],
+[
+"1.1.3.0.1.1.01.00.0",
+"De activos fijos"
+],
+[
+"1.1.3.0.1.1.02.00.0",
+"De tierras y terrenos"
+],
+[
+"1.1.3.0.1.1.03.00.0",
+"De activos intangibles"
+],
+[
+"1.1.3.0.1.2.00.00.0",
+"Disminución de existencia"
+],
+[
+"1.1.3.0.1.2.01.00.0",
+"De productos terminados y existencias"
+],
+[
+"1.1.3.0.1.2.01.01.0",
+"De productos terminados"
+],
+[
+"1.1.3.0.1.2.01.02.0",
+"De existencias"
+],
+[
+"1.1.3.0.1.2.02.00.0",
+"De materias primas, materiales y suministros"
+],
+[
+"1.1.3.0.1.2.02.01.0",
+"De materias primas"
+],
+[
+"1.1.3.0.1.2.02.02.0",
+"De materiales y suministros"
+],
+[
+"1.1.3.0.1.2.03.00.0",
+"De productos en proceso"
+],
+[
+"1.1.3.0.1.3.00.00.0",
+"Incremento e la depreciación y amortización acumuladas"
+],
+[
+"1.1.3.0.2.0.00.00.0",
+"TRANSFERENCIAS Y DONACIONES DE CAPITAL"
+],
+[
+"1.1.3.0.2.1.00.00.0",
+"Transferencias y donaciones de capital del sector privado"
+],
+[
+"1.1.3.0.2.1.01.00.0",
+"Transferencias de capital recibidas del sector privado"
+],
+[
+"1.1.3.0.2.1.01.01.0",
+"De personas"
+],
+[
+"1.1.3.0.2.1.01.02.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.3.0.2.1.01.03.0",
+"De empresas privadas"
+],
+[
+"1.1.3.0.2.1.02.00.0",
+"Donaciones de capital internas recibidas del sector privado"
+],
+[
+"1.1.3.0.2.1.02.01.0",
+"De personas"
+],
+[
+"1.1.3.0.2.1.02.02.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.3.0.2.1.02.03.0",
+"De empresas privadas"
+],
+[
+"1.1.3.0.2.2.00.00.0",
+"Transferencias y donaciones de capital del sector público"
+],
+[
+"1.1.3.0.2.2.01.00.0",
+"Transferencias de capital recibidas del sector público"
+],
+[
+"1.1.3.0.2.2.01.01.0",
+"De la República"
+],
+[
+"1.1.3.0.2.2.01.02.0",
+"De los entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.2.2.01.03.0",
+"De las instituciones de protección social"
+],
+[
+"1.1.3.0.2.2.01.04.0",
+"De los entes descentralizados con fines empresariales petroleros"
+],
+[
+"1.1.3.0.2.2.01.05.0",
+"De los entes descentralizados con fines empresariales no petroleros"
+],
+[
+"1.1.3.0.2.2.01.06.0",
+"De los entes descentralizados financieros bancarios"
+],
+[
+"1.1.3.0.2.2.01.07.0",
+"De los entes descentralizados financieros no bancarios"
+],
+[
+"1.1.3.0.2.2.01.08.0",
+"Del Poder Estadal"
+],
+[
+"1.1.3.0.2.2.01.09.0",
+"Del Poder Municipal"
+],
+[
+"1.1.3.0.2.2.01.99.0",
+"Otras"
+],
+[
+"1.1.3.0.2.2.03.00.0",
+"Donaciones de capital internas recibidas del sector público"
+],
+[
+"1.1.3.0.2.2.03.01.0",
+"De la República"
+],
+[
+"1.1.3.0.2.2.03.02.0",
+"De los entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.2.2.03.03.0",
+"De las instituciones de protección social"
+],
+[
+"1.1.3.0.2.2.03.04.0",
+"De los entes descentralizados con fines empresariales petroleros"
+],
+[
+"1.1.3.0.2.2.03.05.0",
+"De los entes descentralizados con fines empresariales no petroleros"
+],
+[
+"1.1.3.0.2.2.03.06.0",
+"De los entes descentralizados financieros bancarios"
+],
+[
+"1.1.3.0.2.2.03.07.0",
+"De los entes descentralizados financieros no bancarios"
+],
+[
+"1.1.3.0.2.2.03.08.0",
+"Del Poder Estadal"
+],
+[
+"1.1.3.0.2.2.03.09.0",
+"Del Poder Municipal"
+],
+[
+"1.1.3.0.2.3.00.00.0",
+"Transferencias y donaciones de capital del sector externo"
+],
+[
+"1.1.3.0.2.3.01.00.0",
+"Transferencias de capital recibidas del exterior"
+],
+[
+"1.1.3.0.2.3.01.01.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.3.0.2.3.01.02.0",
+"De gobiernos extranjeros"
+],
+[
+"1.1.3.0.2.3.01.03.0",
+"De organismos internacionales"
+],
+[
+"1.1.3.0.2.3.02.00.0",
+"Donaciones de capital recibidas del exterior"
+],
+[
+"1.1.3.0.2.3.02.01.0",
+"De personas"
+],
+[
+"1.1.3.0.2.3.02.02.0",
+"De instituciones sin fines de lucro"
+],
+[
+"1.1.3.0.2.3.02.03.0",
+"De gobiernos extranjeros"
+],
+[
+"1.1.3.0.2.3.02.04.0",
+"De organismos internacionales"
+],
+[
+"1.1.3.0.3.0.00.00.0",
+"DISMINUCIÓN DE LA INVERSIÓN FINANCIERA"
+],
+[
+"1.1.3.0.3.1.00.00.0",
+"Venta de acciones y participaciones de capital por la República y entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.3.1.01.00.0",
+"Del sector privado"
+],
+[
+"1.1.3.0.3.1.02.00.0",
+"Del sector público"
+],
+[
+"1.1.3.0.3.1.02.01.0",
+"De entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.3.1.02.02.0",
+"De instituciones de protección social"
+],
+[
+"1.1.3.0.3.1.02.03.0",
+"De entes descentralizados con fines empresariales petroleros"
+],
+[
+"1.1.3.0.3.1.02.04.0",
+"De entes descentralizados con fines empresariales no petroleros"
+],
+[
+"1.1.3.0.3.1.02.05.0",
+"De entes descentralizados financieros bancarios"
+],
+[
+"1.1.3.0.3.1.02.06.0",
+"De entes descentralizados financieros no bancarios"
+],
+[
+"1.1.3.0.3.1.03.00.0",
+"Del sector externo"
+],
+[
+"1.1.3.0.3.1.03.01.0",
+"De organismos internacionales"
+],
+[
+"1.1.3.0.3.1.03.09.0",
+"De otros entes del sector externo"
+],
+[
+"1.1.3.0.3.2.00.00.0",
+"Recuperación de préstamos de corto plazo de la República y entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.3.2.01.00.0",
+"Al sector privado"
+],
+[
+"1.1.3.0.3.2.02.00.0",
+"Al sector público"
+],
+[
+"1.1.3.0.3.2.02.01.0",
+"A la República"
+],
+[
+"1.1.3.0.3.2.02.02.0",
+"A los entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.3.2.02.03.0",
+"A las instituciones de protección social"
+],
+[
+"1.1.3.0.3.2.02.04.0",
+"A los entes descentralizados con fines empresariales petroleros"
+],
+[
+"1.1.3.0.3.2.02.05.0",
+"A los entes descentralizados con fines empresariales no petroleros"
+],
+[
+"1.1.3.0.3.2.02.06.0",
+"A los entes descentralizados financieros bancarios"
+],
+[
+"1.1.3.0.3.2.02.07.0",
+"A los entes descentralizados financieros no bancarios"
+],
+[
+"1.1.3.0.3.2.02.08.0",
+"Al Poder Estadal"
+],
+[
+"1.1.3.0.3.2.02.09.0",
+"Al Poder Municipal"
+],
+[
+"1.1.3.0.3.3.00.00.0",
+"Recuperación de préstamos de largo plazo de la República y entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.3.3.01.00.0",
+"Al sector privado"
+],
+[
+"1.1.3.0.3.3.02.00.0",
+"Al sector público"
+],
+[
+"1.1.3.0.3.3.02.01.0",
+"A la República"
+],
+[
+"1.1.3.0.3.3.02.02.0",
+"A los entes descentralizados sin fines empresariales"
+],
+[
+"1.1.3.0.3.3.02.03.0",
+"A las instituciones de protección social"
+],
+[
+"1.1.3.0.3.3.02.04.0",
+"A los entes descentralizados con fines empresariales petroleros"
+],
+[
+"1.1.3.0.3.3.02.05.0",
+"A los entes descentralizados con fines empresariales no petroleros"
+],
+[
+"1.1.3.0.3.3.02.06.0",
+"A los entes descentralizados financieros bancarios"
+],
+[
+"1.1.3.0.3.3.02.07.0",
+"A los entes descentralizados financieros no bancarios"
+],
+[
+"1.1.3.0.3.3.02.08.0",
+"Al Poder Estadal"
+],
+[
+"1.1.3.0.3.3.02.09.0",
+"Al Poder Municipal"
+],
+[
+"2.1.2.0.0.0.00.00.0",
+"2.2 GASTOS DE CAPITAL"
+],
+[
+"2.1.2.0.1.0.00.00.0",
+"INVERSIÓN REAL DIRECTA"
+],
+[
+"2.1.2.0.1.1.00.00.0",
+"Formación bruta de capital fijo"
+],
+[
+"2.1.2.0.1.1.01.00.0",
+"Edificios e instalaciones"
+],
+[
+"2.1.2.0.1.1.02.00.0",
+"Maquinaria, equipos y otros bienes muebles"
+],
+[
+"2.1.2.0.1.1.03.00.0",
+"Bienes preexistentes"
+],
+[
+"2.1.2.0.1.1.04.00.0",
+"Construcciones de bienes de dominio privado"
+],
+[
+"2.1.2.0.1.1.05.00.0",
+"Construcciones de bienes de dominio público"
+],
+[
+"2.1.2.0.1.1.07.00.0",
+"Producción propia  (gastos capitalizables)"
+],
+[
+"2.1.2.0.1.1.07.01.0",
+"Remuneraciones"
+],
+[
+"2.1.2.0.1.1.07.01.1",
+"Sueldos, salarios y otras retribuciones"
+],
+[
+"2.1.2.0.1.1.07.01.2",
+"Beneficios y complementos de sueldos y salarios"
+],
+[
+"2.1.2.0.1.1.07.01.3",
+"Aportes patronales"
+],
+[
+"2.1.2.0.1.1.07.01.4",
+"Prestaciones sociales y otras indemnizaciones"
+],
+[
+"2.1.2.0.1.1.07.01.5",
+"Asistencia socioeconómica"
+],
+[
+"2.1.2.0.1.1.07.02.0",
+"Compra de bienes y servicios"
+],
+[
+"2.1.2.0.1.1.07.02.1",
+"Bienes de consumo"
+],
+[
+"2.1.2.0.1.1.07.02.2",
+"Servicios no personales"
+],
+[
+"2.1.2.0.1.1.07.03.0",
+"Impuestos indirectos"
+],
+[
+"2.1.2.0.1.1.07.04.0",
+"Intereses capitalizables"
+],
+[
+"2.1.2.0.1.1.07.04.1",
+"Intereses capitalizables internos"
+],
+[
+"2.1.2.0.1.1.07.04.2",
+"Intereses capitalizables externos"
+],
+[
+"2.1.2.0.1.1.07.05.0",
+"Alquiler de tierras y terrenos"
+],
+[
+"2.1.2.0.1.1.08.00.0",
+"Impuestos indirectos capitalizables asociados la contratación con terceros"
+],
+[
+"2.1.2.0.1.2.00.00.0",
+"Incremento de existencias"
+],
+[
+"2.1.2.0.1.2.01.00.0",
+"De productos terminados y existencias"
+],
+[
+"2.1.2.0.1.2.01.01.0",
+"De productos terminados"
+],
+[
+"2.1.2.0.1.2.01.02.0",
+"De  existencias"
+],
+[
+"2.1.2.0.1.2.02.00.0",
+"De materias primas y materiales y suministros"
+],
+[
+"2.1.2.0.1.2.02.01.0",
+"De materias primas"
+],
+[
+"2.1.2.0.1.2.02.02.0",
+"De  materiales y suministros"
+],
+[
+"2.1.2.0.1.2.03.00.0",
+"De productos en proceso"
+],
+[
+"2.1.2.0.1.3.00.00.0",
+"Tierras y terrenos"
+],
+[
+"2.1.2.0.1.4.00.00.0",
+"Bienes intangibles"
+],
+[
+"2.1.2.0.2.0.00.00.0",
+"TRANSFERENCIAS Y DONACIONES DE CAPITAL"
+],
+[
+"2.1.2.0.2.1.00.00.0",
+"Al sector privado"
+],
+[
+"2.1.2.0.2.1.01.00.0",
+"Transferencias de capital al sector privado"
+],
+[
+"2.1.2.0.2.1.01.01.0",
+"A personas"
+],
+[
+"2.1.2.0.2.1.01.02.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.2.0.2.1.01.03.0",
+"A empresas privadas"
+],
+[
+"2.1.2.0.2.1.02.00.0",
+"Donaciones de capital al sector privado"
+],
+[
+"2.1.2.0.2.1.02.01.0",
+"A personas"
+],
+[
+"2.1.2.0.2.1.02.02.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.2.0.2.2.00.00.0",
+"Al sector público"
+],
+[
+"2.1.2.0.2.2.01.00.0",
+"Transferencias de capital al sector público"
+],
+[
+"2.1.2.0.2.2.01.01.0",
+"A la República"
+],
+[
+"2.1.2.0.2.2.01.02.0",
+"A los entes descentralizados sin fines empresariales"
+],
+[
+"2.1.2.0.2.2.01.03.0",
+"A instituciones de protección social"
+],
+[
+"2.1.2.0.2.2.01.04.0",
+"A entes descentralizados con fines empresariales petroleros"
+],
+[
+"2.1.2.0.2.2.01.05.0",
+"A entes descentralizados con fines empresariales no petroleros"
+],
+[
+"2.1.2.0.2.2.01.06.0",
+"A entes descentralizados financieros bancarios"
+],
+[
+"2.1.2.0.2.2.01.07.0",
+"A entes descentralizados financieros no bancarios"
+],
+[
+"2.1.2.0.2.2.01.08.0",
+"Al Poder Estadal"
+],
+[
+"2.1.2.0.2.2.01.09.0",
+"Al Poder Municipal"
+],
+[
+"2.1.2.0.2.2.01.12.0",
+"A Consejos Comunales, Comunas y demás organizaciones de base del poder popular"
+],
+[
+"2.1.2.0.2.2.02.07.0",
+"Fondo de Compensación Interterritorial"
+],
+[
+"2.1.2.0.2.2.02.07.1",
+"Fondo de Compensación Interterritorial Estadal"
+],
+[
+"2.1.2.0.2.2.02.07.2",
+"Fondo de Compensación Interterritorial Municipal"
+],
+[
+"2.1.2.0.2.2.02.07.3",
+"Fondo de Compensación Interterritorial Poder Popular"
+],
+[
+"2.1.2.0.2.2.03.00.0",
+"Donaciones de capital al sector público"
+],
+[
+"2.1.2.0.2.2.03.01.0",
+"A la República"
+],
+[
+"2.1.2.0.2.2.03.02.0",
+"A los entes descentralizados sin fines empresariales"
+],
+[
+"2.1.2.0.2.2.03.03.0",
+"A instituciones de protección social"
+],
+[
+"2.1.2.0.2.2.03.04.0",
+"A entes descentralizados con fines empresariales petroleros"
+],
+[
+"2.1.2.0.2.2.03.05.0",
+"A entes descentralizados con fines empresariales no petroleros"
+],
+[
+"2.1.2.0.2.2.03.06.0",
+"A entes descentralizados financieros bancarios"
+],
+[
+"2.1.2.0.2.2.03.07.0",
+"A entes descentralizados financieros no bancarios"
+],
+[
+"2.1.2.0.2.2.03.08.0",
+"Al Poder Estadal"
+],
+[
+"2.1.2.0.2.2.03.09.0",
+"Al Poder Municipal"
+],
+[
+"2.1.2.0.2.2.03.10.0",
+"A Consejos Comunales, Comunas y demás organizaciones de base del poder popular"
+],
+[
+"2.1.2.0.2.2.04.00.0",
+"Otras transferencias y donaciones de capital al sector público"
+],
+[
+"2.1.2.0.2.2.04.01.0",
+"Fondo de Compensación Interterritorial Fortalecimiento Institucional"
+],
+[
+"2.1.2.0.2.3.00.00.0",
+"Al sector externo"
+],
+[
+"2.1.2.0.2.3.01.00.0",
+"Transferencias de capital al exterior"
+],
+[
+"2.1.2.0.2.3.01.01.0",
+"A personas"
+],
+[
+"2.1.2.0.2.3.01.02.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.2.0.2.3.01.03.0",
+"A gobiernos extranjeros"
+],
+[
+"2.1.2.0.2.3.01.04.0",
+"A organismos internacionales"
+],
+[
+"2.1.2.0.2.3.02.00.0",
+"Donaciones de capital al exterior"
+],
+[
+"2.1.2.0.2.3.02.01.0",
+"A personas"
+],
+[
+"2.1.2.0.2.3.02.02.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.2.0.2.3.02.03.0",
+"A gobiernos extranjeros"
+],
+[
+"2.1.2.0.2.3.02.04.0",
+"A organismos internacionales"
+],
+[
+"2.1.2.0.3.0.00.00.0",
+"INVERSIÓN FINANCIERA"
+],
+[
+"2.1.2.0.3.1.00.00.0",
+"Aportes en acciones y participaciones de capital"
+],
+[
+"2.1.2.0.3.1.01.00.0",
+"Al sector privado"
+],
+[
+"2.1.2.0.3.1.02.00.0",
+"Al sector público"
+],
+[
+"2.1.2.0.3.1.02.01.0",
+"A entes descentralizados sin fines empresariales"
+],
+[
+"2.1.2.0.3.1.02.02.0",
+"A instituciones de protección social"
+],
+[
+"2.1.2.0.3.1.02.03.0",
+"A entes descentralizados con fines empresariales petroleros"
+],
+[
+"2.1.2.0.3.1.02.04.0",
+"A entes descentralizados con fines empresariales no petroleros"
+],
+[
+"2.1.2.0.3.1.02.05.0",
+"A entes descentralizados financieros bancarios"
+],
+[
+"2.1.2.0.3.1.02.06.0",
+"A entes descentralizados financieros no bancarios"
+],
+[
+"2.1.2.0.3.1.03.00.0",
+"Al sector externo"
+],
+[
+"2.1.2.0.3.1.03.01.0",
+"A organismos internacionales"
+],
+[
+"2.1.2.0.3.1.03.02.0",
+"Otros aportes al sector externo"
+],
+[
+"2.1.2.0.3.2.00.00.0",
+"Concesión de préstamos a corto plazo"
+],
+[
+"2.1.2.0.3.2.01.00.0",
+"Al sector privado"
+],
+[
+"2.1.2.0.3.2.02.00.0",
+"Al sector público"
+],
+[
+"2.1.2.0.3.2.02.01.0",
+"A la República"
+],
+[
+"2.1.2.0.3.2.02.02.0",
+"A entes descentralizados sin fines empresariales"
+],
+[
+"2.1.2.0.3.2.02.03.0",
+"A instituciones de protección social"
+],
+[
+"2.1.2.0.3.2.02.04.0",
+"A entes descentralizados con fines empresariales petroleros"
+],
+[
+"2.1.2.0.3.2.02.05.0",
+"A entes descentralizados con fines empresariales no petroleros"
+],
+[
+"2.1.2.0.3.2.02.06.0",
+"A entes descentralizados financieros bancarios"
+],
+[
+"2.1.2.0.3.2.02.07.0",
+"A entes descentralizados financieros no bancarios"
+],
+[
+"2.1.2.0.3.2.02.08.0",
+"Al Poder Estadal"
+],
+[
+"2.1.2.0.3.2.02.09.0",
+"Al Poder Municipal"
+],
+[
+"2.1.2.0.3.2.03.00.0",
+"Al sector externo"
+],
+[
+"2.1.2.0.3.2.03.01.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.2.0.3.2.03.02.0",
+"A gobiernos extranjeros"
+],
+[
+"2.1.2.0.3.2.03.03.0",
+"A organismos internacionales"
+],
+[
+"2.1.2.0.3.3.00.00.0",
+"Concesión de préstamos a largo plazo"
+],
+[
+"2.1.2.0.3.3.01.00.0",
+"Al sector privado"
+],
+[
+"2.1.2.0.3.3.02.00.0",
+"Al sector público"
+],
+[
+"2.1.2.0.3.3.02.01.0",
+"A la República"
+],
+[
+"2.1.2.0.3.3.02.02.0",
+"A entes descentralizados sin fines empresariales"
+],
+[
+"2.1.2.0.3.3.02.03.0",
+"A instituciones de protección social"
+],
+[
+"2.1.2.0.3.3.02.04.0",
+"A entes descentralizados con fines empresariales petroleros"
+],
+[
+"2.1.2.0.3.3.02.05.0",
+"A entes descentralizados con fines empresariales no petroleros"
+],
+[
+"2.1.2.0.3.3.02.06.0",
+"A entes descentralizados financieros bancarios"
+],
+[
+"2.1.2.0.3.3.02.07.0",
+"A entes descentralizados financieros no bancarios"
+],
+[
+"2.1.2.0.3.3.02.08.0",
+"Al Poder Estadal"
+],
+[
+"2.1.2.0.3.3.02.09.0",
+"Al Poder Municipal"
+],
+[
+"2.1.2.0.3.3.03.00.0",
+"Al sector externo"
+],
+[
+"2.1.2.0.3.3.03.01.0",
+"A instituciones sin fines de lucro"
+],
+[
+"2.1.2.0.3.3.03.02.0",
+"A gobiernos extranjeros"
+],
+[
+"2.1.2.0.3.3.03.03.0",
+"A organismos internacionales"
+],
+[
+"1.2.0.0.0.0.00.00.0",
+"3.1 FUENTES FINANCIERAS"
+],
+[
+"1.2.1.0.0.0.00.00.0",
+"DISMINUCIÓN DE LA INVERSIÓN FINANCIERA"
+],
+[
+"1.2.1.0.4.0.00.00.0",
+"Venta de títulos - valores que no otorgan propiedad"
+],
+[
+"1.2.1.0.4.1.00.00.0",
+"Venta de títulos y valores de corto plazo"
+],
+[
+"1.2.1.0.4.1.01.00.0",
+"Venta de títulos y valores privados"
+],
+[
+"1.2.1.0.4.1.02.00.0",
+"Venta de títulos y valores públicos"
+],
+[
+"1.2.1.0.4.1.03.00.0",
+"Venta de títulos y valores externos"
+],
+[
+"1.2.1.0.4.2.00.00.0",
+"Venta de títulos y valores de largo plazo"
+],
+[
+"1.2.1.0.4.2.01.00.0",
+"Venta de títulos y valores privados"
+],
+[
+"1.2.1.0.4.2.02.00.0",
+"Venta de títulos y valores públicos"
+],
+[
+"1.2.1.0.4.2.03.00.0",
+"Venta de títulos y valores externos"
+],
+[
+"1.2.1.0.9.0.00.00.0",
+"Disminución de otros activos financieros"
+],
+[
+"1.2.1.0.9.1.00.00.0",
+"Disminución de disponibilidades"
+],
+[
+"1.2.1.0.9.1.01.00.0",
+"Disminución de caja"
+],
+[
+"1.2.1.0.9.1.02.00.0",
+"Disminución de bancos"
+],
+[
+"1.2.1.0.9.1.03.00.0",
+"Disminución de inversiones temporales"
+],
+[
+"1.2.1.0.9.2.00.00.0",
+"Disminución de cuentas por cobrar a corto plazo"
+],
+[
+"1.2.1.0.9.2.01.00.0",
+"Disminución de cuentas comerciales por cobrar a corto plazo"
+],
+[
+"1.2.1.0.9.2.02.00.0",
+"Disminución de rentas por recaudar a corto plazo"
+],
+[
+"1.2.1.0.9.2.03.00.0",
+"Disminución de deudas de cuentas  por rendir a corto plazo"
+],
+[
+"1.2.1.0.9.2.03.02.0",
+"Disminución de deudas de cuentadantes por rendir de fondos en anticipos a corto plazo"
+],
+[
+"1.2.1.0.9.2.04.00.0",
+"Disminución de depósitos por enteramiento de fondos públicos"
+],
+[
+"1.2.1.0.9.2.09.00.0",
+"Disminución de otras cuentas por cobrar a corto plazo"
+],
+[
+"1.2.1.0.9.3.00.00.0",
+"Disminución de efectos por cobrar a corto plazo"
+],
+[
+"1.2.1.0.9.3.01.00.0",
+"Disminución de efectos comerciales por cobrar a corto plazo"
+],
+[
+"1.2.1.0.9.3.09.00.0",
+"Disminución de otros efectos por cobrar a corto plazo"
+],
+[
+"1.2.1.0.9.4.00.00.0",
+"Disminución de cuentas por cobrar a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.4.01.00.0",
+"Disminución de cuentas comerciales por cobrar a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.4.02.00.0",
+"Disminución de rentas por recaudar a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.4.09.00.0",
+"Disminución de otras cuentas por cobrar a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.5.00.00.0",
+"Disminución de efectos por cobrar a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.5.01.00.0",
+"Disminución de efectos comerciales por cobrar a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.5.09.00.0",
+"Disminución de otros efectos por cobrar a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.6.00.00.0",
+"Disminución de fondos en avance, en anticipo y en fideicomiso"
+],
+[
+"1.2.1.0.9.6.02.00.0",
+"Disminución de fondos en anticipos"
+],
+[
+"1.2.1.0.9.6.03.00.0",
+"Disminución de fondos en fideicomiso"
+],
+[
+"1.2.1.0.9.6.04.00.0",
+"Disminución de anticipos a proveedores"
+],
+[
+"1.2.1.0.9.6.05.00.0",
+"Disminución de anticipos a contratistas por contratos a corto plazo"
+],
+[
+"1.2.1.0.9.6.06.00.0",
+"Disminución de anticipos a contratistas por contratos a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.6.07.00.0",
+"Disminución de activos diferidos a corto plazo"
+],
+[
+"1.2.1.0.9.6.08.00.0",
+"Disminución de activos diferidos a mediano y largo plazo"
+],
+[
+"1.2.1.0.9.7.00.00.0",
+"Disminución de activos en proceso judicial"
+],
+[
+"1.2.1.0.9.8.00.00.0",
+"Disminución de otros activos financieros circulantes"
+],
+[
+"1.2.1.0.9.9.00.00.0",
+"Disminución de otros activos financieros no circulantes"
+],
+[
+"1.2.2.0.0.0.00.00.0",
+"INCREMENTO DE PASIVOS"
+],
+[
+"1.2.2.0.1.0.00.00.0",
+"Incremento de cuentas y efectos por pagar"
+],
+[
+"1.2.2.0.1.1.00.00.0",
+"Incremento de cuentas y efectos por pagar a corto plazo"
+],
+[
+"1.2.2.0.1.1.01.00.0",
+"Incremento de sueldos, salarios y otras remuneraciones por pagar"
+],
+[
+"1.2.2.0.1.1.02.00.0",
+"Incremento de aportes patronales y retenciones laborales por pagar"
+],
+[
+"1.2.2.0.1.1.02.01.0",
+"Incremento de aportes patronales y retenciones laborales por pagar al Instituto Venezolano de los Seguros Sociales (IVSS)"
+],
+[
+"1.2.2.0.1.1.02.02.0",
+"Incremento de aportes patronales y retenciones laborales por pagar al Instituto de Previsión Social del Ministerio de Educación (Ipasme)"
+],
+[
+"1.2.2.0.1.1.02.03.0",
+"Incremento de aportes patronales y retenciones laborales por pagar al fondo de jubilaciones"
+],
+[
+"1.2.2.0.1.1.02.04.0",
+"Incremento de aportes patronales y retenciones laborales por pagar al Fondo Contributivo del Régimen Prestacional de Empleo"
+],
+[
+"1.2.2.0.1.1.02.05.0",
+"Incremento de aportes patronales y retenciones laborales por pagar al fondo de ahorro obligatorio para la vivienda (FAOV)"
+],
+[
+"1.2.2.0.1.1.02.06.0",
+"Incremento de aportes patronales y retenciones laborales por pagar al seguro de vida, accidentes personales, hospitalización, cirugía, maternidad (HCM) y gastos funerarios"
+],
+[
+"1.2.2.0.1.1.02.07.0",
+"Incremento de aportes patronales y retenciones laborales por pagar a cajas de ahorro"
+],
+[
+"1.2.2.0.1.1.02.08.0",
+"Incremento de aportes patronales y retenciones laborales por pagar a organismos de seguridad social"
+],
+[
+"1.2.2.0.1.1.02.09.0",
+"Incremento de aportes patronales y retenciones laborales por pagar al Instituto Nacional de Capacitación y  Educación Socialista (INCES)"
+],
+[
+"1.2.2.0.1.1.02.10.0",
+"Incremento de retenciones laborales por pagar por pensión alimenticia"
+],
+[
+"1.2.2.0.1.1.02.11.0",
+"Incremento de otros aportes patronales  por pagar"
+],
+[
+"1.2.2.0.1.1.02.12.0",
+"Incremento de otras retenciones laborales  por pagar"
+],
+[
+"1.2.2.0.1.1.03.00.0",
+"Incremento cuentas por pagar a proveedores a corto plazo"
+],
+[
+"1.2.2.0.1.1.04.00.0",
+"Incremento de efectos por pagar a proveedores a corto plazo"
+],
+[
+"1.2.2.0.1.1.05.00.0",
+"Incremento de cuentas por pagar a contratistas a corto plazo"
+],
+[
+"1.2.2.0.1.1.06.00.0",
+"Incremento de efectos por pagar a contratistas a corto plazo"
+],
+[
+"1.2.2.0.1.1.07.00.0",
+"Incremento de intereses por pagar"
+],
+[
+"1.2.2.0.1.1.07.01.0",
+"Incremento de intereses internos por pagar"
+],
+[
+"1.2.2.0.1.2.00.00.0",
+"Incremento de cuentas y efectos por pagar a mediano y largo plazo"
+],
+[
+"1.2.2.0.1.2.01.00.0",
+"Incremento de cuentas por pagar a proveedores a mediano y largo plazo"
+],
+[
+"1.2.2.0.1.2.02.00.0",
+"Incremento de efectos por pagar a proveedores a mediano y largo plazo"
+],
+[
+"1.2.2.0.1.2.03.00.0",
+"Incremento de cuentas por pagar a contratistas a mediano y largo plazo"
+],
+[
+"1.2.2.0.1.2.04.00.0",
+"Incremento de efectos por pagar a contratistas a mediano y largo plazo"
+],
+[
+"1.2.2.0.1.3.00.00.0",
+"Incremento de otras cuentas y efectos por pagar"
+],
+[
+"1.2.2.0.1.3.01.00.0",
+"Incremento de otras cuentas por pagar a corto plazo"
+],
+[
+"1.2.2.0.1.3.03.00.0",
+"Incremento de otros efectos por pagar a corto plazo"
+],
+[
+"1.2.2.0.3.0.00.00.0",
+"Incremento de otros pasivos"
+],
+[
+"1.2.2.0.3.1.00.00.0",
+"Incremento de pasivos diferidos a corto plazo"
+],
+[
+"1.2.2.0.3.3.00.00.0",
+"Incremento de provisiones y reservas técnicas"
+],
+[
+"1.2.2.0.3.3.01.00.0",
+"Incremento de provisiones"
+],
+[
+"1.2.2.0.3.3.01.01.0",
+"Incremento de provisiones para cuentas incobrables"
+],
+[
+"1.2.2.0.3.3.01.02.0",
+"Incremento de provisiones para despidos"
+],
+[
+"1.2.2.0.3.3.01.03.0",
+"Incremento de provisiones para pérdidas de inventario"
+],
+[
+"1.2.2.0.3.3.01.04.0",
+"Incremento de provisiones para beneficios sociales"
+],
+[
+"1.2.2.0.3.3.01.09.0",
+"Incremento de otras provisiones"
+],
+[
+"1.2.2.0.3.3.02.00.0",
+"Incremento de reservas técnicas"
+],
+[
+"1.2.2.0.3.4.00.00.0",
+"Incremento de fondos de terceros"
+],
+[
+"1.2.2.0.3.4.01.00.0",
+"Incremento de depósitos recibidos en garantía"
+],
+[
+"1.2.2.0.3.4.02.00.0",
+"Incremento de otros fondos de terceros"
+],
+[
+"1.2.2.0.3.8.00.00.0",
+"Incremento de otros pasivos a corto plazo"
+],
+[
+"1.2.2.0.3.9.00.00.0",
+"Incremento de otros pasivos a mediano y largo plazo"
+],
+[
+"1.2.4.0.0.0.00.00.0",
+"INCREMENTO DEL PATRIMONIO"
+],
+[
+"1.2.4.0.1.0.00.00.0",
+"Incremento del capital"
+],
+[
+"1.2.4.0.1.1.00.00.0",
+"Incremento del capital fiscal e institucional"
+],
+[
+"1.2.4.0.2.0.00.00.0",
+"Incremento de reservas"
+],
+[
+"1.2.4.0.2.1.00.00.0",
+"Incremento de reservas"
+],
+[
+"1.2.4.0.3.0.00.00.0",
+"Ajustes por inflación"
+],
+[
+"1.2.4.0.3.1.00.00.0",
+"Ajustes por inflación"
+],
+[
+"1.2.4.0.4.0.00.00.0",
+"Incremento de resultados"
+],
+[
+"1.2.4.0.4.1.00.00.0",
+"Incremento de resultados acumulados"
+],
+[
+"1.2.4.0.4.2.00.00.0",
+"Incremento de resultados del ejercicio económico financiero"
+],
+[
+"",
+"SUPERÁVIT FINANCIERO"
+],
+[
+"2.2.0.0.0.0.00.00.0",
+"3.2 APLICACIONES FINANCIERAS"
+],
+[
+"2.2.1.0.0.0.00.00.0",
+"INVERSIÓN FINANCIERA"
+],
+[
+"2.2.1.0.4.0.00.00.0",
+"Adquisición de títulos y valores que no otorgan propiedad"
+],
+[
+"2.2.1.0.4.1.00.00.0",
+"Adquisición de títulos y valores a corto plazo"
+],
+[
+"2.2.1.0.4.1.01.00.0",
+"Adquisición de títulos y valores privados"
+],
+[
+"2.2.1.0.4.1.02.00.0",
+"Adquisición de títulos y valores públicos"
+],
+[
+"2.2.1.0.4.1.03.00.0",
+"Adquisición de títulos y valores externos"
+],
+[
+"2.2.1.0.4.2.00.00.0",
+"Adquisición de títulos y valores a largo plazo"
+],
+[
+"2.2.1.0.4.2.01.00.0",
+"Adquisición de títulos y valores privados"
+],
+[
+"2.2.1.0.4.2.02.00.0",
+"Adquisición de títulos y valores públicos"
+],
+[
+"2.2.1.0.4.2.03.00.0",
+"Adquisición de títulos y valores externos"
+],
+[
+"2.2.1.0.9.0.00.00.0",
+"Incremento de otros activos financieros"
+],
+[
+"2.2.1.0.9.1.00.00.0",
+"Incremento de disponibilidades"
+],
+[
+"2.2.1.0.9.1.01.00.0",
+"Incremento de caja"
+],
+[
+"2.2.1.0.9.1.02.00.0",
+"Incremento de bancos"
+],
+[
+"2.2.1.0.9.1.03.00.0",
+"Incremento de inversiones temporales"
+],
+[
+"2.2.1.0.9.2.00.00.0",
+"Incremento de cuentas por cobrar a corto plazo"
+],
+[
+"2.2.1.0.9.2.01.00.0",
+"Incremento de cuentas comerciales por cobrar a corto plazo"
+],
+[
+"2.2.1.0.9.2.02.00.0",
+"Incremento de rentas por recaudar a corto plazo"
+],
+[
+"2.2.1.0.9.2.03.02.0",
+"Incremento de deuda por rendir de fondos en anticipo"
+],
+[
+"2.2.1.0.9.2.03.03.0",
+"Incremento de cuentas por cobrar depósitos por enteramiento de fondos públicos"
+],
+[
+"2.2.1.0.9.2.04.00.0",
+"Incremento de otras cuentas por cobrar a corto plazo"
+],
+[
+"2.2.1.0.9.3.00.00.0",
+"Incremento de efectos por cobrar a corto plazo"
+],
+[
+"2.2.1.0.9.3.01.00.0",
+"Incremento de efectos comerciales por cobrar a corto plazo"
+],
+[
+"2.2.1.0.9.3.02.00.0",
+"Incremento de otros efectos por cobrar a corto plazo"
+],
+[
+"2.2.1.0.9.4.00.00.0",
+"Incremento de cuentas por cobrar a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.4.01.00.0",
+"Incremento de cuentas comerciales por cobrar a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.4.02.00.0",
+"Incremento de rentas por recaudar a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.4.03.00.0",
+"Incremento de otras cuentas por cobrar a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.5.00.00.0",
+"Incremento de efectos por cobrar a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.5.01.00.0",
+"Incremento de efectos comerciales por cobrar a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.5.02.00.0",
+"Incremento de otros efectos por cobrar a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.6.00.00.0",
+"Incremento de de fondos en avance, anticipos, fideicomiso  y activos diferidos"
+],
+[
+"2.2.1.0.9.6.02.00.0",
+"Incremento de fondos en Anticipo"
+],
+[
+"2.2.1.0.9.6.03.00.0",
+"Incremento de fondos en fideicomiso"
+],
+[
+"2.2.1.0.9.6.04.00.0",
+"Incremento de anticipos a proveedores"
+],
+[
+"2.2.1.0.9.6.05.00.0",
+"Incremento de anticipos a contratistas por contratos de corto plazo"
+],
+[
+"2.2.1.0.9.6.06.00.0",
+"Incremento de anticipos a contratistas por contratos de mediano y largo plazo"
+],
+[
+"2.2.1.0.9.6.07.00.0",
+"Incremento de activos diferidos a corto plazo"
+],
+[
+"2.2.1.0.9.6.08.00.0",
+"Incremento de activos diferidos a mediano y largo plazo"
+],
+[
+"2.2.1.0.9.7.00.00.0",
+"Incremento de otros activos financieros circulantes"
+],
+[
+"2.2.1.0.9.8.00.00.0",
+"Incremento de otros activos financieros no circulantes"
+],
+[
+"2.2.1.0.9.9.00.00.0",
+"Incremento de otros activos financieros"
+],
+[
+"2.2.2.0.0.0.00.00.0",
+"DISMINUCIÓN DE PASIVOS"
+],
+[
+"2.2.2.0.1.0.00.00.0",
+"Disminución de cuentas y efectos por pagar"
+],
+[
+"2.2.2.0.1.1.00.00.0",
+"Disminución de cuentas y efectos por pagar a corto plazo"
+],
+[
+"2.2.2.0.1.1.01.00.0",
+"Disminución de sueldos, salarios y otras remuneraciones por pagar"
+],
+[
+"2.2.2.0.1.1.02.00.0",
+"Disminución de aportes patronales y retenciones laborales por pagar"
+],
+[
+"2.2.2.0.1.1.02.01.0",
+"Disminución de aportes patronales y retenciones laborales por pagar al Instituto Venezolano de los Seguros Sociales (IVSS)"
+],
+[
+"2.2.2.0.1.1.02.02.0",
+"Disminución de aportes patronales y retenciones laborales por pagar al Instituto de Previsión Social del Ministerio de Educación (Ipasme)"
+],
+[
+"2.2.2.0.1.1.02.03.0",
+"Disminución de aportes patronales y retenciones laborales por pagar al fondo de jubilaciones"
+],
+[
+"2.2.2.0.1.1.02.04.0",
+"Disminución de aportes patronales y retenciones laborales por pagar al Fondo Contributivo del Régimen Prestacional de Empleo"
+],
+[
+"2.2.2.0.1.1.02.05.0",
+"Disminución de aportes patronales y retenciones laborales por pagar al fondo de ahorro obligatorio para la vivienda (FAOV)"
+],
+[
+"2.2.2.0.1.1.02.06.0",
+"Disminución de aportes patronales y retenciones laborales por pagar al seguro de vida, accidentes personales, hospitalización, cirugía  maternidad (HCM) y gastos funerarios"
+],
+[
+"2.2.2.0.1.1.02.07.0",
+"Disminución de aportes patronales y retenciones laborales por pagar a cajas de ahorro"
+],
+[
+"2.2.2.0.1.1.02.08.0",
+"Disminución de aportes patronales y retenciones laborales por pagar a organismos de seguridad social"
+],
+[
+"2.2.2.0.1.1.02.09.0",
+"Disminución de aportes patronales y retenciones laborales por pagar al Instituto Nacional de Capacitación y Educación Socialista (INCES)"
+],
+[
+"2.2.2.0.1.1.02.10.0",
+"Disminución de retenciones laborales por pagar por pensión alimenticia"
+],
+[
+"2.2.2.0.1.1.02.11.0",
+"Disminución de otros aportes patronales  por pagar"
+],
+[
+"2.2.2.0.1.1.02.12.0",
+"Disminución de otras retenciones laborales  por pagar"
+],
+[
+"2.2.2.0.1.1.03.00.0",
+"Disminución cuentas por pagar a proveedores a corto plazo"
+],
+[
+"2.2.2.0.1.1.04.00.0",
+"Disminución de efectos por pagar a proveedores a corto plazo"
+],
+[
+"2.2.2.0.1.1.05.00.0",
+"Disminución cuentas por pagar a contratistas a corto plazo"
+],
+[
+"2.2.2.0.1.1.06.00.0",
+"Disminución de efectos por pagar a contratistas a corto"
+],
+[
+"2.2.2.0.1.1.07.00.0",
+"Disminución de intereses por pagar"
+],
+[
+"2.2.2.0.1.1.07.01.0",
+"Disminución de intereses internos por pagar"
+],
+[
+"2.2.2.0.1.2.00.00.0",
+"Disminución de cuentas y efectos por pagar a mediano y largo plazo"
+],
+[
+"2.2.2.0.1.2.01.00.0",
+"Disminución de cuentas por pagar a proveedores a mediano y largo plazo"
+],
+[
+"2.2.2.0.1.2.02.00.0",
+"Disminución de efectos a pagar a proveedores a mediano y  largo plazo"
+],
+[
+"2.2.2.0.1.2.03.00.0",
+"Disminución de cuentas por pagar a contratistas a mediano  y largo plazo"
+],
+[
+"2.2.2.0.1.2.04.00.0",
+"Disminución de efectos a pagar a contratistas mediano y largo plazo"
+],
+[
+"2.2.2.0.1.3.00.00.0",
+"Disminución de otras cuentas y efectos por pagar"
+],
+[
+"2.2.2.0.1.3.02.00.0",
+"Disminución de otras cuentas por pagar a corto plazo"
+],
+[
+"2.2.2.0.1.3.03.00.0",
+"Disminución de otros efectos por pagar a corto plazo"
+],
+[
+"2.2.2.0.3.0.00.00.0",
+"Disminución de otros pasivos"
+],
+[
+"2.2.2.0.3.1.00.00.0",
+"Disminución de pasivos diferidos a corto plazo"
+],
+[
+"2.2.2.0.3.1.01.00.0",
+"Disminución de rentas diferidas por recaudar a corto plazo"
+],
+[
+"2.2.2.0.3.4.00.00.0",
+"Disminución de provisiones y reservas técnicas"
+],
+[
+"2.2.2.0.3.4.01.00.0",
+"Disminución de provisiones"
+],
+[
+"2.2.2.0.3.4.01.01.0",
+"Disminución de provisiones para cuentas incobrables"
+],
+[
+"2.2.2.0.3.4.01.02.0",
+"Disminución de provisiones para despidos"
+],
+[
+"2.2.2.0.3.4.01.03.0",
+"Disminución de provisiones para pérdidas en el inventario"
+],
+[
+"2.2.2.0.3.4.01.04.0",
+"Disminución de provisiones para beneficios sociales"
+],
+[
+"2.2.2.0.3.4.01.09.0",
+"Disminución de otras provisiones"
+],
+[
+"2.2.2.0.3.4.02.00.0",
+"Disminución de reservas técnicas"
+],
+[
+"2.2.2.0.3.5.00.00.0",
+"Disminución de fondos de terceros"
+],
+[
+"2.2.2.0.3.5.01.00.0",
+"Disminución de depósitos recibidos en garantía"
+],
+[
+"2.2.2.0.3.5.02.00.0",
+"Disminución de otros fondos de terceros"
+],
+[
+"2.2.2.0.3.6.00.00.0",
+"Disminución de otros pasivos a corto plazo"
+],
+[
+"2.2.2.0.3.7.00.00.0",
+"Disminución de otros pasivos a mediano y largo plazo"
+],
+[
+"2.2.2.0.3.8.00.00.0",
+"Disminución de obligaciones de ejercicios económico financieros anteriores"
+],
+[
+"2.2.4.0.0.0.00.00.0",
+"DISMINUCIÓN DEL PATRIMONIO"
+],
+[
+"2.2.4.0.1.0.00.00.0",
+"Disminución del capital"
+],
+[
+"2.2.4.0.1.1.00.00.0",
+"Disminución del capital fiscal e institucional"
+],
+[
+"2.2.4.0.2.0.00.00.0",
+"Disminución de reservas"
+],
+[
+"2.2.4.0.2.1.00.00.0",
+"Disminución de reservas"
+],
+[
+"2.2.4.0.3.0.00.00.0",
+"Ajustes por inflación"
+],
+[
+"2.2.4.0.3.1.00.00.0",
+"Ajustes por inflación"
+],
+[
+"2.2.4.0.4.0.00.00.0",
+"Disminución de resultados"
+],
+[
+"2.2.4.0.4.1.00.00.0",
+"Disminución de resultados acumulados"
+],
+[
+"2.2.4.0.4.2.00.00.0",
+"Disminución de resultados del ejercicio económico financiero"
+],
+[
+"",
+"DÉFICIT FINANCIERO"
+]
+]

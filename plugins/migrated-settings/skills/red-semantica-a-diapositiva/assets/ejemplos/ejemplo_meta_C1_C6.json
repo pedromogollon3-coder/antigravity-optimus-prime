@@ -1,0 +1,88 @@
+{
+  "red_semantica": "Meta-red de condicionamiento entre categorías C1-C6",
+  "nodos": [
+    {
+      "id": "C1",
+      "label": "C1 · Quiebre del orden Gerencial",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "C2",
+      "label": "C2 · Emergencia Dialógica",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "C3",
+      "label": "C3 · Cohesión Existencial Colectiva",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "C4",
+      "label": "C4 · Saber Tácito como Capital Resiliente",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "C5",
+      "label": "C5 · Institucionalización de la Improvisación",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "C6",
+      "label": "C6 · Transformación existencial del sujeto organizacional",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "C1",
+      "destino": "C2",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "C2",
+      "destino": "C3",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "C3",
+      "destino": "C4",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "C4",
+      "destino": "C5",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "C1",
+      "destino": "C6",
+      "tipo": "está asociado con"
+    },
+    {
+      "origen": "C2",
+      "destino": "C6",
+      "tipo": "está asociado con"
+    },
+    {
+      "origen": "C3",
+      "destino": "C6",
+      "tipo": "está asociado con"
+    },
+    {
+      "origen": "C4",
+      "destino": "C6",
+      "tipo": "está asociado con"
+    },
+    {
+      "origen": "C5",
+      "destino": "C6",
+      "tipo": "está asociado con"
+    }
+  ]
+}

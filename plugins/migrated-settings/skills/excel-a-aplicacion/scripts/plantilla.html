@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITULO__</title>
+<style>
+:root {
+  --azul: #1f4e78; --azul-2: #2e75b6; --azul-claro: #e8f0f8; --captura: #bdd7ee;
+  --fondo: #f3f5f8; --panel: #ffffff; --borde: #d9dee5; --texto: #1d2733; --suave: #5d6b7a;
+  --ok: #1e7b45; --ok-fondo: #e3f4ea; --mal: #b42318; --mal-fondo: #fdecea; --aviso: #a15c00;
+  --sombra: 0 1px 2px rgba(16,24,40,.06), 0 1px 3px rgba(16,24,40,.08);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font: 14px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; color: var(--texto); background: var(--fondo); }
+button { font: inherit; cursor: pointer; }
+a { color: var(--azul-2); }
+
+/* Estructura */
+.app { display: grid; grid-template-rows: 56px minmax(0, 1fr); grid-template-columns: 272px minmax(0, 1fr); height: 100vh; }
+header.barra { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; padding: 0 16px; background: var(--azul); color: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.15); z-index: 30; }
+.logo { width: 34px; height: 34px; border-radius: 8px; background: #fff; color: var(--azul); display: grid; place-items: center; font-weight: 800; letter-spacing: -.5px; flex: none; }
+.marca { min-width: 0; }
+.vista, .desplazable, .inicio { min-width: 0; }
+.marca b { display: block; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.marca span { display: block; font-size: 12px; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.barra .espacio { flex: 1; }
+.pastilla { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 4px 11px; font-size: 12.5px; font-weight: 600; border: 0; white-space: nowrap; }
+.barra .pastilla { background: rgba(255,255,255,.14); color: #fff; }
+.barra .pastilla:empty { display: none; }
+.barra .pastilla.ok { background: #e3f4ea; color: var(--ok); }
+.barra .pastilla.mal { background: #fdecea; color: var(--mal); }
+.punto { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.girando { width: 12px; height: 12px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: gira .8s linear infinite; }
+@keyframes gira { to { transform: rotate(360deg); } }
+.boton { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--borde); background: #fff; color: var(--texto); border-radius: 8px; padding: 6px 12px; font-size: 13.5px; }
+.boton:hover { border-color: #b8c2cf; background: #f8fafc; }
+.boton.primario { background: var(--azul-2); border-color: var(--azul-2); color: #fff; }
+.boton.primario:hover { background: #2867a0; }
+.barra .boton { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.25); color: #fff; }
+.barra .boton:hover { background: rgba(255,255,255,.22); }
+.hamburguesa { display: none; }
+
+/* Menú lateral */
+aside.menu { background: var(--panel); border-right: 1px solid var(--borde); overflow-y: auto; padding: 12px 10px 24px; }
+.buscar-menu { width: 100%; border: 1px solid var(--borde); border-radius: 8px; padding: 7px 10px; font: inherit; font-size: 13px; margin-bottom: 8px; }
+.grupo { margin-top: 12px; }
+.grupo h4 { margin: 0 8px 4px; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--suave); font-weight: 700; }
+.item { display: flex; align-items: center; gap: 9px; width: 100%; text-align: left; background: none; border: 0; border-radius: 8px; padding: 6px 8px; color: var(--texto); font-size: 13.5px; }
+.item:hover { background: #f1f4f8; }
+.item.activo { background: var(--azul-claro); color: var(--azul); font-weight: 600; }
+.item .cod { flex: none; min-width: 44px; font: 600 11.5px/1 ui-monospace, Consolas, monospace; color: var(--azul-2); background: #eef4fa; border-radius: 5px; padding: 4px 5px; text-align: center; }
+.item.activo .cod { background: #fff; }
+.item .nom { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.item .alerta { flex: none; background: var(--mal); color: #fff; border-radius: 999px; font-size: 11px; font-weight: 700; padding: 1px 7px; }
+
+/* Vista principal */
+main.vista { overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.cabeza-hoja { padding: 16px 22px 10px; background: var(--panel); border-bottom: 1px solid var(--borde); }
+.ruta { font-size: 12px; color: var(--suave); }
+.cabeza-hoja h1 { margin: 2px 0 8px; font-size: 21px; line-height: 1.25; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.cabeza-hoja h1 .cod { font: 700 14px/1 ui-monospace, Consolas, monospace; color: #fff; background: var(--azul); border-radius: 6px; padding: 6px 8px; }
+.herramientas { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.herramientas input[type=search] { border: 1px solid var(--borde); border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13.5px; width: 260px; max-width: 100%; }
+.herramientas label { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; color: var(--suave); }
+.etiqueta { font-size: 12px; border-radius: 6px; padding: 3px 8px; font-weight: 600; }
+.etiqueta.cap { background: var(--captura); color: #16466f; }
+.etiqueta.auto { background: #eceff3; color: var(--suave); }
+.etiqueta.ok { background: var(--ok-fondo); color: var(--ok); }
+.etiqueta.mal { background: var(--mal-fondo); color: var(--mal); cursor: pointer; }
+.nota { font-size: 12.5px; color: var(--suave); }
+.desplazable { flex: 1; overflow: auto; padding: 16px 22px 40px; }
+
+/* Cuadrícula del formulario */
+.hoja { border-collapse: separate; border-spacing: 0; background: #fff; box-shadow: var(--sombra); font: 12.5px/1.3 Calibri, Arial, sans-serif; table-layout: fixed; }
+.hoja td { padding: 2px 5px; vertical-align: middle; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; height: 21px; }
+.hoja td.bd { border-right: 1px solid #b7c0cc; border-bottom: 1px solid #b7c0cc; }
+.hoja tr > td.bd:first-child, .hoja td.bd.ib { border-left: 1px solid #b7c0cc; }
+.hoja td.wr { white-space: normal; }
+.hoja td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.hoja td.f { cursor: default; }
+.hoja td.desb { overflow: visible; text-overflow: clip; position: relative; z-index: 1; }
+.hoja td.rojo { color: #c00000 !important; }
+.hoja td.pend { color: #9aa4b1 !important; }
+.hoja td.fijo { position: sticky; z-index: 2; }
+.hoja td.cap { padding: 0; background: var(--captura); }
+.hoja td.cap > input, .hoja td.cap > select, .hoja td.cap > textarea {
+  width: 100%; height: 100%; min-height: 21px; border: 0; background: transparent; font: inherit; color: #0b2e4f; padding: 2px 5px; outline: none; }
+.hoja td.cap > textarea { resize: vertical; display: block; min-height: 40px; }
+.hoja td.cap.num > input { text-align: right; font-variant-numeric: tabular-nums; }
+.hoja td.cap:focus-within { box-shadow: inset 0 0 0 2px var(--azul-2); background: #fff; }
+.hoja td.cap.error { box-shadow: inset 0 0 0 2px var(--mal); }
+.hoja td.cap.cambio { animation: brillo 1.2s ease-out; }
+.hoja td.recalc { animation: brillo2 1.2s ease-out; }
+@keyframes brillo { from { background: #fff3bf; } }
+@keyframes brillo2 { from { background: #fff3bf; } }
+.hoja tr.oculta { display: none; }
+.agregar { margin-top: 10px; }
+.vacio-busqueda { margin-top: 12px; color: var(--suave); }
+
+/* Inicio */
+.inicio { max-width: 1100px; }
+.portada { background: linear-gradient(135deg, #1f4e78, #2e75b6); color: #fff; border-radius: 14px; padding: 22px 24px; box-shadow: var(--sombra); }
+.portada h2 { margin: 0 0 4px; font-size: 22px; }
+.portada p { margin: 0; opacity: .9; }
+.portada .ente { margin-top: 12px; font-size: 15px; font-weight: 600; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 16px 0; }
+.tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: 12px; padding: 14px 16px; box-shadow: var(--sombra); }
+.tarjeta .t { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--suave); font-weight: 700; }
+.tarjeta .v { font-size: 26px; font-weight: 700; margin-top: 2px; }
+.tarjeta .v.ok { color: var(--ok); } .tarjeta .v.mal { color: var(--mal); }
+.barra-progreso { height: 8px; background: #eceff3; border-radius: 999px; overflow: hidden; margin-top: 8px; }
+.barra-progreso div { height: 100%; background: var(--ok); }
+.seccion { background: var(--panel); border: 1px solid var(--borde); border-radius: 12px; padding: 16px 18px; box-shadow: var(--sombra); margin-bottom: 16px; }
+.seccion h3 { margin: 0 0 10px; font-size: 16px; }
+.pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pasos li { display: grid; grid-template-columns: 170px 1fr; gap: 12px; padding: 8px 10px; border-radius: 8px; background: #f8fafc; }
+.pasos b { color: var(--azul); }
+.chips { display: inline-flex; gap: 5px; flex-wrap: wrap; margin-left: 6px; }
+.chip { border: 1px solid #c9d7e6; background: #fff; color: var(--azul-2); border-radius: 6px; font: 600 11.5px/1 ui-monospace, Consolas, monospace; padding: 4px 6px; }
+.chip:hover { background: var(--azul-claro); }
+table.verif { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+table.verif th { text-align: left; font-size: 12px; color: var(--suave); font-weight: 700; padding: 6px 8px; border-bottom: 1px solid var(--borde); }
+table.verif td { padding: 7px 8px; border-bottom: 1px solid #edf0f4; vertical-align: top; }
+table.verif td.n { white-space: nowrap; color: var(--suave); }
+table.verif td.d { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.verif tr.mal td { background: #fff8f7; }
+.filtros { display: flex; gap: 6px; margin-bottom: 8px; }
+.filtros button { border: 1px solid var(--borde); background: #fff; border-radius: 999px; padding: 3px 11px; font-size: 12.5px; }
+.filtros button.activo { background: var(--azul); color: #fff; border-color: var(--azul); }
+
+/* Menú Archivo, avisos y carga */
+.desplegable { position: relative; }
+.desplegable .opciones { position: absolute; right: 0; top: calc(100% + 6px); background: #fff; color: var(--texto); border: 1px solid var(--borde); border-radius: 10px; box-shadow: 0 10px 30px rgba(16,24,40,.18); min-width: 270px; padding: 6px; display: none; z-index: 50; }
+.desplegable.abierto .opciones { display: block; }
+.opciones button { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 8px 10px; border-radius: 7px; font-size: 13.5px; }
+.opciones button:hover { background: #f1f4f8; }
+.opciones small { display: block; color: var(--suave); font-size: 12px; }
+.opciones hr { border: 0; border-top: 1px solid var(--borde); margin: 5px 4px; }
+.aviso { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(20px); background: #1d2733; color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 13.5px; opacity: 0; transition: .25s; pointer-events: none; z-index: 60; max-width: calc(100% - 32px); }
+.aviso.ver { opacity: 1; transform: translateX(-50%); }
+.franja { background: #fff8e6; border-bottom: 1px solid #f1d9a6; color: #6b4a00; padding: 8px 22px; font-size: 13px; display: flex; gap: 8px; align-items: center; }
+
+@media (max-width: 860px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .barra { gap: 8px; padding: 0 10px; }
+  .marca { display: none; }
+  .tarjetas { grid-template-columns: 1fr 1fr; }
+  table.verif td:nth-child(3), table.verif th:nth-child(3) { display: none; }
+  aside.menu { position: fixed; top: 56px; bottom: 0; left: 0; width: 290px; z-index: 40; transform: translateX(-100%); transition: transform .2s; box-shadow: 0 10px 30px rgba(0,0,0,.2); }
+  .app.menu-abierto aside.menu { transform: none; }
+  .hamburguesa { display: inline-flex; }
+  .marca span, .barra .ocultable { display: none; }
+  .desplazable, .cabeza-hoja { padding-left: 16px; padding-right: 16px; }
+  .pasos li { grid-template-columns: 1fr; gap: 2px; }
+}
+@media print {
+  @page { margin: 10mm; }
+  body { background: #fff; }
+  .app { display: block; height: auto; }
+  header.barra, aside.menu, .herramientas, .franja, .aviso, .agregar, .ruta { display: none !important; }
+  main.vista, .desplazable { overflow: visible; padding: 0; }
+  .cabeza-hoja { border: 0; padding: 0 0 6px; }
+  .hoja { box-shadow: none; }
+  .hoja td.fijo { position: static; }
+  .hoja td.cap { background: #fff; }
+}
+</style>
+<style id="estilos-celdas"></style>
+<style id="estilo-pagina"></style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="barra">
+    <button class="boton hamburguesa" id="btnMenu" aria-label="Menú">☰</button>
+    <div class="logo" id="logo"></div>
+    <div class="marca"><b id="tituloApp"></b><span id="enteApp"></span></div>
+    <div class="espacio"></div>
+    <span class="pastilla ocultable" id="estadoMotor"><span class="girando"></span>Preparando cálculos…</span>
+    <button class="pastilla" id="estadoVerif" title="Ver verificaciones"></button>
+    <span class="pastilla ocultable" id="estadoGuardado"></span>
+    <div class="desplegable" id="menuArchivo">
+      <button class="boton" id="btnArchivo">Archivo ▾</button>
+      <div class="opciones">
+        <button data-accion="excel"><b>Exportar a Excel</b><small>El libro oficial con sus datos, listo para entregar</small></button>
+        <button data-accion="imprimir">Imprimir este formulario</button>
+        <hr>
+        <button data-accion="guardar">Guardar copia de los datos<small>Archivo .json para respaldo o para otra computadora</small></button>
+        <button data-accion="abrir">Abrir datos guardados…</button>
+        <hr>
+        <button data-accion="blanco">Empezar un libro en blanco</button>
+        <button data-accion="ejemplo">Cargar el ejemplo</button>
+      </div>
+    </div>
+  </header>
+  <aside class="menu" id="menu"></aside>
+  <main class="vista" id="vista"></main>
+</div>
+<div class="aviso" id="aviso"></div>
+<input type="file" id="archivoAbrir" accept=".json,application/json" hidden>
+
+<script id="src-hf" type="text/plain">__HF__</script>
+<script id="src-motor" type="text/plain">__MOTOR__</script>
+<script>__EXPORTAR__</script>
+<script id="datos" type="application/json">__DATOS__</script>
+<script>
+'use strict';
+// ====================================================================
+// Datos embebidos: plano del libro, configuración, captura en blanco y
+// el .xlsx en blanco (para exportar).
+// ====================================================================
+const DATOS = JSON.parse(document.getElementById('datos').textContent);
+const PLANO = DATOS.plano, ESTILOS = PLANO.estilos;
+// Configuración con valores por omisión (ver references/config.md del skill)
+const CONFIG = Object.assign({
+  titulo: PLANO.libro.replace(/\.xlsx?$/i, ''), subtitulo: '', sigla: 'APP', clave: 'app-' + PLANO.libro,
+  archivoExcel: PLANO.libro.replace(/\.xlsx?$/i, '') + ' - con datos.xlsx', titulos: {}, codigos: {},
+  grupos: null, inicio: null, subtituloCelda: null, verificacion: {},
+}, DATOS.config);
+const OK = CONFIG.verificacion.ok || 'CUADRA';
+const OK_GENERAL = CONFIG.verificacion.general || 'TODO ' + OK;
+const HOJA_GUIA = CONFIG.inicio ? CONFIG.inicio.hoja : null;
+const $ = (s, el = document) => el.querySelector(s);
+const crear = (tag, attrs = {}, ...hijos) => {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === 'class') el.className = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else if (v !== undefined && v !== null && v !== false) el.setAttribute(k, v);
+  }
+  for (const h of hijos.flat()) if (h !== null && h !== undefined && h !== false) el.append(h);
+  return el;
+};
+const sinAcentos = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
+const letra = (c) => { let s = ''; c++; while (c) { const m = (c - 1) % 26; s = String.fromCharCode(65 + m) + s; c = (c - m - 1) / 26; } return s; };
+const colNum = (l) => [...l].reduce((n, ch) => n * 26 + ch.charCodeAt(0) - 64, 0) - 1;
+const ref = (s) => { const m = /^\$?([A-Z]+)\$?(\d+)$/.exec(s); return { c: colNum(m[1]), r: +m[2] - 1 }; };
+
+// --------------------------------------------------------------------
+// Índices por hoja
+// --------------------------------------------------------------------
+const H = {};
+for (const h of PLANO.hojas) {
+  const celdas = new Map();
+  for (const c of h.celdas) celdas.set(c.r * 1000 + c.c, c);
+  const ocultas = new Set(h.ocultas || []);
+  const listas = new Map();
+  for (const v of h.validaciones) {
+    const opciones = v.lista.replace(/^"|"$/g, '').split(',').map((s) => s.trim());
+    for (const rango of v.rangos) {
+      const [a, b] = rango.split(':'); const A = ref(a), B = ref(b || a);
+      for (let r = A.r; r <= B.r; r++) for (let c = A.c; c <= B.c; c++) listas.set(r * 1000 + c, opciones);
+    }
+  }
+  let fijaF = 0, fijaC = 0;
+  if (h.fijas) { const f = ref(h.fijas); fijaF = f.r; fijaC = f.c; }
+  // Filas "de plantilla": todo lo que no es fórmula es captura (filas para llenar)
+  const porFila = new Map();
+  for (const c of h.celdas) {
+    const d = porFila.get(c.r) || { cap: 0, fijo: 0 };
+    if (c.in) d.cap++; else if (c.f === undefined && c.v !== undefined && c.v !== null && c.v !== '') d.fijo++;
+    porFila.set(c.r, d);
+  }
+  const plantilla = [...porFila].filter(([, d]) => d.cap > 0 && d.fijo === 0).map(([r]) => r).sort((a, b) => a - b);
+  H[h.nombre] = { ...h, mapa: celdas, ocultasSet: ocultas, filasOcultasSet: new Set(h.filasOcultas || []), listas, fijaF, fijaC, plantilla, nCaptura: h.celdas.filter((c) => c.in).length };
+}
+const clave = (hoja, r, c) => hoja + '|' + r + '|' + c;
+
+// --------------------------------------------------------------------
+// Captura: estado de las celdas azules (lo único que escribe el usuario)
+// --------------------------------------------------------------------
+const ALMACEN = CONFIG.clave + '-datos';
+function capturaEjemplo() {
+  const s = {};
+  for (const h of PLANO.hojas) for (const c of h.celdas) if (c.in && c.v !== undefined && c.v !== null) s[clave(h.nombre, c.r, c.c)] = c.v;
+  return s;
+}
+const EJEMPLO = capturaEjemplo();
+let entradas = null, desdeGuardado = false;
+try {
+  const g = JSON.parse(localStorage.getItem(ALMACEN) || 'null');
+  if (g && g.entradas) { entradas = g.entradas; desdeGuardado = true; }
+} catch (e) { /* sin almacenamiento local */ }
+if (!entradas) entradas = { ...EJEMPLO };
+const igualEjemplo = () => {
+  const a = Object.keys(entradas), b = Object.keys(EJEMPLO);
+  return a.length === b.length && a.every((k) => entradas[k] === EJEMPLO[k]);
+};
+
+// Valores mostrados: al principio, los que dejó Excel (sirven si la captura es la del ejemplo)
+const valores = {};
+for (const h of PLANO.hojas) {
+  const v = Array.from({ length: h.filas }, () => new Array(h.columnas).fill(null));
+  for (const c of h.celdas) v[c.r][c.c] = c.f !== undefined ? (c.x === undefined ? null : c.x) : (c.v === undefined ? null : c.v);
+  valores[h.nombre] = v;
+}
+for (const [k, v] of Object.entries(entradas)) { const [hj, r, c] = k.split('|'); if (valores[hj]) valores[hj][+r][+c] = v; }
+for (const h of PLANO.hojas) for (const c of h.celdas) if (c.in && entradas[clave(h.nombre, c.r, c.c)] === undefined) valores[h.nombre][c.r][c.c] = null;
+let motorListo = false, pendientes = 0, valoresViejos = !igualEjemplo();
+
+// ====================================================================
+// Motor de cálculo en segundo plano (Web Worker con HyperFormula)
+// ====================================================================
+const codigoWorker = document.getElementById('src-hf').textContent + '\n' +
+  document.getElementById('src-motor').textContent + `
+let m = null;
+const limpio = (v) => (v && typeof v === 'object') ? (v.value || '#ERROR') : v;
+onmessage = (e) => {
+  const d = e.data;
+  if (d.tipo === 'iniciar') {
+    const t0 = performance.now();
+    m = Motor(HyperFormula, d.plano);
+    const todos = {};
+    for (const nombre of Object.keys(m.idHoja)) todos[nombre] = m.hf.getSheetValues(m.idHoja[nombre]).map((f) => f.map(limpio));
+    postMessage({ tipo: 'listo', valores: todos, ms: performance.now() - t0 });
+  } else if (d.tipo === 'escribir') {
+    const nombres = {};
+    for (const [n, id] of Object.entries(m.idHoja)) nombres[id] = n;
+    const cambios = m.lote(() => { for (const [h, r, c, v] of d.cambios) m.escribir(h, r, c, v); }) || [];
+    const lista = [];
+    for (const ch of cambios) if (ch.address && ch.address.row !== undefined) lista.push([nombres[ch.address.sheet], ch.address.row, ch.address.col, limpio(ch.newValue)]);
+    postMessage({ tipo: 'cambios', id: d.id, cambios: lista });
+  }
+};`;
+const worker = new Worker(URL.createObjectURL(new Blob([codigoWorker], { type: 'text/javascript' })));
+const esperas = new Map();
+let siguienteId = 1;
+worker.onmessage = (e) => {
+  const d = e.data;
+  if (d.tipo === 'listo') {
+    for (const [n, filas] of Object.entries(d.valores)) {
+      const destino = valores[n];
+      for (let r = 0; r < destino.length; r++) for (let c = 0; c < destino[r].length; c++) {
+        const v = filas[r] ? filas[r][c] : null;
+        destino[r][c] = v === undefined ? null : v;
+      }
+    }
+    motorListo = true; valoresViejos = false;
+    estadoMotor();
+    refrescarTodo();
+  } else if (d.tipo === 'cambios') {
+    pendientes--;
+    const tocadas = new Set();
+    for (const [n, r, c, v] of d.cambios) { valores[n][r][c] = v === undefined ? null : v; if (n === vistaActual) tocadas.add(r * 1000 + c); }
+    actualizarCeldas(tocadas, true);
+    estadoMotor(); pintarVerificaciones();
+    const fin = esperas.get(d.id); if (fin) { esperas.delete(d.id); fin(); }
+  }
+};
+worker.onerror = (e) => { avisar('El motor de cálculo falló: ' + (e.message || 'error desconocido')); console.error(e); };
+
+function iniciarMotor() {
+  const plano = { nombres: PLANO.nombres, hojas: PLANO.hojas.map((h) => ({
+    nombre: h.nombre, filas: h.filas, columnas: h.columnas,
+    celdas: h.celdas.map((c) => c.in ? { r: c.r, c: c.c, v: entradas[clave(h.nombre, c.r, c.c)] ?? null } : (c.f !== undefined ? { r: c.r, c: c.c, f: c.f } : { r: c.r, c: c.c, v: c.v })),
+  })) };
+  worker.postMessage({ tipo: 'iniciar', plano });
+}
+function enviarCambios(cambios) {
+  if (!cambios.length) return Promise.resolve();
+  pendientes++; estadoMotor();
+  const id = siguienteId++;
+  return new Promise((ok) => { esperas.set(id, ok); worker.postMessage({ tipo: 'escribir', id, cambios }); });
+}
+const esperarMotor = () => new Promise((ok) => { const t = setInterval(() => { if (motorListo && pendientes === 0) { clearInterval(t); ok(); } }, 120); });
+
+// ====================================================================
+// Formato de números (estilo venezolano: 1.234.567,89)
+// ====================================================================
+function miles(n, dec) {
+  const neg = n < 0; const s = Math.abs(n).toFixed(dec);
+  let [ent, frac] = s.split('.');
+  ent = ent.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  return (neg ? '-' : '') + ent + (frac ? ',' + frac : '');
+}
+function infoFormato(nf) {
+  if (!nf || nf === 'General') return { tipo: 'general' };
+  if (nf === '@') return { tipo: 'texto' };
+  if (/[dmy]{2}/i.test(nf) && !/[#0]/.test(nf.replace(/[dmy]/gi, ''))) return { tipo: 'fecha' };
+  const secciones = nf.split(';');
+  const p = secciones[0];
+  const dec = (p.split('.')[1] || '').replace(/[^0#]/g, '').length;
+  return { tipo: p.includes('%') ? 'porc' : 'num', dec, miles: p.includes(','), rojo: (secciones[1] || '').includes('[Red]'), guionCero: secciones[2] && secciones[2].includes('-') };
+}
+const FORMATOS = ESTILOS.map((s) => infoFormato(s.nf));
+function formatear(v, s) {
+  if (v === null || v === undefined || v === '') return '';
+  const f = FORMATOS[s];
+  if (typeof v === 'boolean') return v ? 'VERDADERO' : 'FALSO';
+  if (typeof v !== 'number') return String(v);
+  if (f.tipo === 'porc') return miles(v * 100, f.dec).replace(/^-?0$/, '0') + '%';
+  if (f.tipo === 'num') {
+    if (v === 0 && f.guionCero) return '-';
+    return f.miles ? miles(v, f.dec) : v.toFixed(f.dec).replace('.', ',');
+  }
+  if (f.tipo === 'fecha') { const d = new Date(Math.round((v - 25569) * 864e5)); return d.toISOString().slice(0, 10).split('-').reverse().join('/'); }
+  if (Number.isInteger(v)) return String(v);
+  return String(+v.toPrecision(12)).replace('.', ',');
+}
+const esNumerica = (s) => ['num', 'porc'].includes(FORMATOS[s].tipo);
+function paraEditar(v, s) {
+  if (v === null || v === undefined) return '';
+  if (typeof v === 'number') {
+    const f = FORMATOS[s];
+    if (f.tipo === 'fecha') return formatear(v, s);
+    const n = f.tipo === 'porc' ? +(v * 100).toPrecision(12) : v;
+    return String(n).replace('.', ',');
+  }
+  return String(v);
+}
+function leerNumero(texto, s) {
+  let t = texto.trim().replace(/\s/g, '');
+  if (t === '') return { v: null };
+  const porc = FORMATOS[s].tipo === 'porc';
+  t = t.replace(/%$/, '');
+  if (t.includes(',')) t = t.replace(/\./g, '').replace(',', '.');
+  else if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
+  if (!/^-?(\d+\.?\d*|\.\d+)$/.test(t)) return { error: true };
+  const n = parseFloat(t);
+  return { v: porc ? +(n / 100).toPrecision(12) : n };
+}
+
+// ====================================================================
+// Estilos de celda (uno por cada formato distinto del libro)
+// ====================================================================
+(function () {
+  const reglas = ESTILOS.map((s, i) => {
+    const d = [];
+    if (s.b) d.push('font-weight:700');
+    if (s.i) d.push('font-style:italic');
+    if (s.fc) d.push('color:#' + s.fc);
+    if (s.bg) d.push('background:#' + s.bg);
+    if (s.sz) d.push('font-size:' + (s.sz * 1.25).toFixed(1) + 'px');
+    if (s.ha) d.push('text-align:' + s.ha);
+    if (s.in) d.push('padding-left:' + (5 + s.in * 9) + 'px');
+    return `.hoja td.e${i}{${d.join(';')}}`;
+  });
+  $('#estilos-celdas').textContent = reglas.join('\n');
+})();
+
+// ====================================================================
+// Verificaciones (celdas cuya fórmula devuelve "CUADRA")
+// ====================================================================
+const NOMBRES_HOJA = PLANO.hojas.map((h) => h.nombre);
+function hojasMencionadas(texto) {
+  const t = ' ' + sinAcentos(texto).toUpperCase() + ' ';
+  return NOMBRES_HOJA.filter((n) => n !== HOJA_GUIA && H[n].visible !== false && new RegExp('[^A-Z0-9]' + sinAcentos(n).toUpperCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '[^A-Z0-9]').test(t));
+}
+const VERIF = [];
+let VERIF_GENERAL = null;
+for (const h of PLANO.hojas) {
+  for (const c of h.celdas) {
+    if (c.f === undefined || !c.f.includes('"' + OK + '"')) continue;
+    if (c.f.includes('"' + OK_GENERAL + '"')) { VERIF_GENERAL = { hoja: h.nombre, r: c.r, c: c.c }; continue; }
+    const textos = h.celdas.filter((x) => x.r === c.r && x.c < c.c && typeof x.v === 'string').sort((a, b) => a.c - b.c).map((x) => x.v);
+    const dif = h.celdas.find((x) => x.r === c.r && x.c === c.c - 1 && x.f !== undefined);
+    const desc = textos[textos.length - 1] || '';
+    VERIF.push({ hoja: h.nombre, r: c.r, c: c.c, etiqueta: textos.length > 1 ? textos[0] : 'Verificación', desc, dif: dif ? dif.c : null, hojas: hojasMencionadas(desc) });
+  }
+}
+const estadoV = (v) => valores[v.hoja][v.r][v.c];
+const revisar = () => VERIF.filter((v) => estadoV(v) !== OK);
+
+// ====================================================================
+// Menú lateral
+// ====================================================================
+const TITULOS = CONFIG.titulos;
+const codigo = (n) => CONFIG.codigos[n] || (n.length <= 6 ? n : sinAcentos(n).slice(0, 4).toUpperCase());
+// Menú: el de la configuración o, si no hay, hojas de captura y hojas calculadas
+const GRUPOS = CONFIG.grupos || [
+  { nombre: 'Para escribir', hojas: NOMBRES_HOJA.filter((n) => n !== HOJA_GUIA && H[n].visible !== false && H[n].nCaptura > 0) },
+  { nombre: 'Se calculan solas', hojas: NOMBRES_HOJA.filter((n) => n !== HOJA_GUIA && H[n].visible !== false && H[n].nCaptura === 0) },
+];
+const subtitulo = () => { const s = CONFIG.subtituloCelda; return s && valores[s[0]] ? (valores[s[0]][s[1]][s[2]] ?? '') : ''; };
+const vistaInicio = '__inicio__';
+let vistaActual = null;
+function pintarMenu() {
+  const menu = $('#menu');
+  const malas = revisar();
+  const alertas = {};
+  for (const v of malas) for (const n of v.hojas) alertas[n] = (alertas[n] || 0) + 1;
+  const q = sinAcentos(($('#buscarMenu') && $('#buscarMenu').value) || '').toLowerCase();
+  const item = (nombre, cod, titulo) => {
+    if (q && !sinAcentos(cod + ' ' + titulo).toLowerCase().includes(q)) return null;
+    return crear('button', { class: 'item' + (vistaActual === nombre ? ' activo' : ''), onclick: () => ir(nombre) },
+      crear('span', { class: 'cod' }, cod), crear('span', { class: 'nom', title: titulo }, titulo),
+      alertas[nombre] ? crear('span', { class: 'alerta', title: 'Verificaciones por revisar' }, alertas[nombre]) : null);
+  };
+  const buscador = $('#buscarMenu') || crear('input', { id: 'buscarMenu', class: 'buscar-menu', type: 'search', placeholder: 'Buscar formulario…', oninput: pintarMenu });
+  const cont = crear('div');
+  cont.append(crear('div', { class: 'grupo' }, item(vistaInicio, 'INICIO', 'Resumen y verificaciones')));
+  const usados = new Set();
+  for (const g of GRUPOS) {
+    const items = g.hojas.filter((n) => H[n]).map((n) => { usados.add(n); return item(n, codigo(n), TITULOS[n] || n); }).filter(Boolean);
+    if (items.length) cont.append(crear('div', { class: 'grupo' }, crear('h4', {}, g.nombre), items));
+  }
+  const resto = NOMBRES_HOJA.filter((n) => !usados.has(n) && n !== HOJA_GUIA && H[n].visible !== false).map((n) => item(n, codigo(n), TITULOS[n] || n)).filter(Boolean);
+  if (resto.length) cont.append(crear('div', { class: 'grupo' }, crear('h4', {}, 'Otras hojas'), resto));
+  const guia = HOJA_GUIA ? item(HOJA_GUIA, codigo(HOJA_GUIA), TITULOS[HOJA_GUIA] || HOJA_GUIA) : null;
+  if (guia) cont.append(crear('div', { class: 'grupo' }, crear('h4', {}, 'Libro original'), guia));
+  menu.replaceChildren(buscador, cont);
+}
+
+// ====================================================================
+// Navegación
+// ====================================================================
+function ir(nombre, opciones = {}) {
+  vistaActual = nombre;
+  try { localStorage.setItem(CONFIG.clave + '-vista', nombre); } catch (e) { /* nada */ }
+  $('#app').classList.remove('menu-abierto');
+  pintarMenu();
+  if (nombre === vistaInicio) pintarInicio(); else pintarHoja(nombre, opciones);
+  if (location.hash !== '#' + nombre) history.replaceState(null, '', '#' + nombre);
+}
+const grupoDe = (n) => (GRUPOS.find((g) => g.hojas.includes(n)) || { nombre: 'Libro' }).nombre;
+const chipsHojas = (lista) => crear('span', { class: 'chips' }, lista.map((n) => crear('button', { class: 'chip', title: TITULOS[n] || n, onclick: () => ir(n) }, codigo(n))));
+
+// ====================================================================
+// Inicio: resumen, orden de trabajo y verificaciones
+// ====================================================================
+let filtroVerif = 'todas';
+function pintarInicio() {
+  const vista = $('#vista');
+  const g = HOJA_GUIA ? H[HOJA_GUIA] : null;
+  const texto = (r, c) => { const x = g.mapa.get(r * 1000 + c); return x ? (x.v ?? x.x ?? '') : ''; };
+  const malas = revisar();
+  const ok = VERIF.length - malas.length;
+  const ente = subtitulo();
+  const pasos = [];
+  const P = CONFIG.inicio && CONFIG.inicio.pasos;
+  if (g && P) for (let r = P[0] - 1; r <= P[1] - 1; r++) {
+    const a = texto(r, P[2] ?? 1), b = texto(r, P[3] ?? 2);
+    if (!a) continue;
+    pasos.push(crear('li', {}, crear('div', {}, crear('b', {}, a)), crear('div', {}, b, chipsHojas(hojasMencionadas(a + ' ' + b)))));
+  }
+  const lista = VERIF.filter((v) => filtroVerif === 'todas' || (filtroVerif === 'revisar' ? estadoV(v) !== OK : estadoV(v) === OK));
+  const filas = lista.map((v) => {
+    const est = estadoV(v);
+    const dif = v.dif !== null ? valores[v.hoja][v.r][v.dif] : '';
+    return crear('tr', { class: est === OK ? '' : 'mal' },
+      crear('td', { class: 'n' }, v.etiqueta.replace('Verificación ', 'Nº ')),
+      crear('td', {}, v.desc),
+      crear('td', { class: 'd' }, typeof dif === 'number' ? miles(dif, Number.isInteger(dif) ? 0 : 2) : String(dif ?? '')),
+      crear('td', {}, crear('span', { class: 'etiqueta ' + (est === OK ? 'ok' : 'mal') }, est || '…')),
+      crear('td', {}, chipsHojas(v.hojas)));
+  });
+  const pct = VERIF.length ? Math.round(ok / VERIF.length * 100) : 100;
+  const conCaptura = Object.keys(entradas).length;
+  vista.replaceChildren(
+    crear('div', { class: 'desplazable' }, crear('div', { class: 'inicio' },
+      crear('div', { class: 'portada' }, crear('h2', {}, CONFIG.titulo), crear('p', {}, CONFIG.subtitulo), ente ? crear('div', { class: 'ente' }, ente) : null),
+      crear('div', { class: 'tarjetas' },
+        crear('div', { class: 'tarjeta' }, crear('div', { class: 't' }, 'Verificaciones'),
+          crear('div', { class: 'v ' + (malas.length ? 'mal' : 'ok') }, `${ok} de ${VERIF.length}`),
+          crear('div', { class: 'barra-progreso' }, crear('div', { style: `width:${pct}%;background:${malas.length ? 'var(--aviso)' : 'var(--ok)'}` })),
+          crear('div', { class: 'nota', style: 'margin-top:6px' }, malas.length ? `${malas.length} por revisar` : 'Todo cuadra')),
+        crear('div', { class: 'tarjeta' }, crear('div', { class: 't' }, 'Datos escritos'), crear('div', { class: 'v' }, miles(conCaptura, 0)),
+          crear('div', { class: 'nota' }, 'celdas azules con información')),
+        crear('div', { class: 'tarjeta' }, crear('div', { class: 't' }, 'Hojas'), crear('div', { class: 'v' }, NOMBRES_HOJA.filter((n) => H[n].visible !== false).length),
+          crear('div', { class: 'nota' }, `${NOMBRES_HOJA.filter((n) => H[n].nCaptura > 0).length} para escribir, el resto se calcula`))),
+      pasos.length ? crear('div', { class: 'seccion' }, crear('h3', {}, 'Orden de trabajo'), crear('ol', { class: 'pasos' }, pasos)) : null,
+      VERIF.length ? null : crear('div', { class: 'seccion' }, crear('h3', {}, 'Hojas del libro'), crear('div', { class: 'chips', style: 'margin:0' }, GRUPOS.flatMap((gr) => gr.hojas).map((n) => crear('button', { class: 'chip', onclick: () => ir(n) }, codigo(n) + ' · ' + (TITULOS[n] || n))))),
+      !VERIF.length ? null : crear('div', { class: 'seccion' }, crear('h3', {}, 'Verificaciones'),
+        crear('div', { class: 'filtros' }, ['todas', 'revisar', 'cuadra'].map((f) => crear('button', { class: filtroVerif === f ? 'activo' : '', onclick: () => { filtroVerif = f; pintarInicio(); } }, { todas: 'Todas', revisar: `Por revisar (${malas.length})`, cuadra: `Cuadran (${ok})` }[f]))),
+        crear('table', { class: 'verif' }, crear('thead', {}, crear('tr', {}, ['Nº', 'Qué se comprueba', 'Diferencia', 'Estado', 'Ir a'].map((t) => crear('th', {}, t)))), crear('tbody', {}, filas)),
+        !filas.length ? crear('p', { class: 'nota' }, 'No hay verificaciones en este filtro.') : null))));
+}
+
+// ====================================================================
+// Vista de un formulario: la hoja tal como está en Excel, con las celdas
+// azules editables y lo demás calculado.
+// ====================================================================
+let tdPorCelda = new Map(), mostrarTodas = false;
+function pintarHoja(nombre, opciones = {}) {
+  const h = H[nombre];
+  const vista = $('#vista');
+  const buscar = crear('input', { type: 'search', placeholder: 'Buscar en este formulario…', oninput: () => filtrarFilas() , id: 'buscarHoja' });
+  const casilla = crear('input', { type: 'checkbox', id: 'verTodas', onchange: (e) => { mostrarTodas = e.target.checked; filtrarFilas(); } });
+  casilla.checked = mostrarTodas;
+  const compacta = h.plantilla.length > 10;
+  const cabeza = crear('div', { class: 'cabeza-hoja' },
+    crear('div', { class: 'ruta' }, grupoDe(nombre) + ' › ' + nombre),
+    crear('h1', {}, crear('span', { class: 'cod' }, nombre.length > 6 ? nombre.slice(0, 4) : nombre), TITULOS[nombre] || nombre),
+    crear('div', { class: 'herramientas' },
+      h.nCaptura ? crear('span', { class: 'etiqueta cap' }, 'Se escribe en las celdas azules') : crear('span', { class: 'etiqueta auto' }, 'Se llena solo'),
+      VERIF.some((v) => v.hojas.includes(nombre)) ? crear('span', { id: 'verifHoja' }) : null,
+      buscar,
+      compacta ? crear('label', {}, casilla, 'Mostrar todas las filas vacías') : null,
+      crear('button', { class: 'boton', onclick: () => imprimir() }, 'Imprimir')));
+  const tabla = construirTabla(nombre);
+  const cuerpo = crear('div', { class: 'desplazable', id: 'desplazable' }, tabla,
+    crear('p', { class: 'vacio-busqueda', id: 'sinResultados', hidden: true }, 'Ninguna fila coincide con la búsqueda.'),
+    compacta ? crear('p', { class: 'nota agregar' }, 'Las filas vacías se muestran de una en una: al escribir en la última aparece la siguiente.') : null);
+  const piezas = [cabeza];
+  if (!motorListo && valoresViejos) piezas.push(crear('div', { class: 'franja' }, crear('span', { class: 'girando' }), 'Preparando los cálculos con sus datos guardados. Los montos en gris se actualizan en unos segundos.'));
+  piezas.push(cuerpo);
+  vista.replaceChildren(...piezas);
+  $('#estilo-pagina').textContent = `@page { size: ${h.horizontal ? 'landscape' : 'portrait'}; }`;
+  filtrarFilas();
+  fijarEncabezados(tabla, h);
+  pintarVerifHoja();
+  if (opciones.celda) {
+    const td = tdPorCelda.get(opciones.celda);
+    if (td) { td.scrollIntoView({ block: 'center' }); const i = td.querySelector('input,select,textarea'); if (i) i.focus(); }
+  }
+}
+
+// Etiqueta con las verificaciones que tocan el formulario abierto
+function pintarVerifHoja() {
+  const el = $('#verifHoja'); if (!el) return;
+  const verifs = VERIF.filter((v) => v.hojas.includes(vistaActual));
+  const malas = verifs.filter((v) => estadoV(v) !== OK);
+  const s = (n) => (n > 1 ? 'es' : '');
+  el.replaceChildren(malas.length
+    ? crear('span', { class: 'etiqueta mal', title: malas.map((v) => v.desc).join('\n'), onclick: () => { filtroVerif = 'revisar'; ir(vistaInicio); } }, `⚠ ${malas.length} verificación${s(malas.length)} por revisar`)
+    : crear('span', { class: 'etiqueta ok' }, `✓ ${verifs.length} verificación${s(verifs.length)}: cuadra`));
+}
+
+function construirTabla(nombre) {
+  const h = H[nombre];
+  tdPorCelda = new Map();
+  const combinadas = new Map(), cubiertas = new Set();
+  for (const m of h.combinadas) {
+    const [a, b] = m.split(':'); const A = ref(a), B = ref(b);
+    combinadas.set(A.r * 1000 + A.c, B);
+    for (let r = A.r; r <= B.r; r++) for (let c = A.c; c <= B.c; c++) if (r !== A.r || c !== A.c) cubiertas.add(r * 1000 + c);
+  }
+  const visibles = [];
+  for (let c = 0; c < h.columnas; c++) if (!h.ocultasSet.has(c)) visibles.push(c);
+  const ancho = (c) => Math.round(((h.anchos[letra(c)] || 8.43) * 7 + 5) * 1.05);
+  const colgroup = crear('colgroup', {}, visibles.map((c) => crear('col', { style: `width:${ancho(c)}px` })));
+  const tbody = document.createElement('tbody');
+  const v = valores[nombre];
+  const pend = !motorListo && valoresViejos;
+  for (let r = 0; r < h.filas; r++) {
+    const tr = document.createElement('tr');
+    tr.dataset.r = r;
+    if (h.filasOcultasSet.has(r)) tr.style.display = 'none';
+    const alto = h.altos[r];
+    if (alto) tr.style.height = Math.round(alto * 4 / 3) + 'px';
+    for (const c of visibles) {
+      const k = r * 1000 + c;
+      if (cubiertas.has(k)) continue;
+      const celda = h.mapa.get(k);
+      const td = document.createElement('td');
+      const fin = combinadas.get(k);
+      if (fin) {
+        const span = visibles.filter((x) => x >= c && x <= fin.c).length;
+        if (span > 1) td.colSpan = span;
+        if (fin.r > r) td.rowSpan = fin.r - r + 1;
+        // Un título centrado sobre muchas columnas quedaría fuera de la pantalla
+        if (visibles.filter((x) => x >= c && x <= fin.c).reduce((s, x) => s + ancho(x), 0) > 1000) td.style.textAlign = 'left';
+      }
+      if (celda) {
+        const s = ESTILOS[celda.s];
+        td.className = 'e' + celda.s + (s.bd ? ' bd' : '') + (s.wr ? ' wr' : '');
+        if (c > 0 && s.bd && !(h.mapa.get(k - 1) && ESTILOS[h.mapa.get(k - 1).s].bd)) td.classList.add('ib');
+        if (celda.in) {
+          td.classList.add('cap');
+          if (esNumerica(celda.s)) td.classList.add('num');
+          td.append(control(nombre, celda, v[r][c]));
+        } else {
+          const val = v[r][c];
+          if (typeof val === 'number' && (esNumerica(celda.s) || FORMATOS[celda.s].tipo === 'general')) td.classList.add('num');
+          if (celda.f !== undefined) { td.classList.add('f'); if (pend) td.classList.add('pend'); }
+          if (typeof val === 'number' && val < 0 && FORMATOS[celda.s].rojo) td.classList.add('rojo');
+          // Como en Excel, un texto largo se extiende sobre las celdas vacías de la derecha
+          if (!fin && !s.wr && !['center', 'right'].includes(s.ha) && typeof val === 'string') {
+            const vecina = h.mapa.get(k + 1);
+            if (!vecina || (vecina.f === undefined && (vecina.v === undefined || vecina.v === null) && !vecina.in)) td.classList.add('desb');
+          }
+          td.textContent = formatear(val, celda.s);
+        }
+        tdPorCelda.set(k, td);
+      }
+      tr.append(td);
+    }
+    tbody.append(tr);
+  }
+  const tabla = crear('table', { class: 'hoja' }, colgroup, tbody);
+  tabla.style.width = visibles.reduce((s, c) => s + ancho(c), 0) + 'px';
+  tabla.dataset.hoja = nombre;
+  return tabla;
+}
+
+function control(nombre, celda, valor) {
+  const h = H[nombre];
+  const s = ESTILOS[celda.s];
+  const k = celda.r * 1000 + celda.c;
+  const opciones = h.listas.get(k);
+  let el;
+  if (opciones) {
+    el = crear('select', {}, crear('option', { value: '' }, ''), opciones.map((o) => crear('option', { value: o }, o)));
+    el.value = valor ?? '';
+    if (valor && !opciones.includes(valor)) el.append(crear('option', { value: valor, selected: true }, valor));
+  } else if (s.wr && (h.altos[celda.r] || 0) >= 27 && FORMATOS[celda.s].tipo !== 'num') {
+    el = crear('textarea', { rows: 2 });
+    el.value = valor ?? '';
+  } else {
+    el = crear('input', { type: 'text', autocomplete: 'off', spellcheck: 'false' });
+    el.value = formatear(valor, celda.s);
+    if (FORMATOS[celda.s].tipo === 'fecha') el.placeholder = 'dd/mm/aaaa';
+  }
+  el.dataset.k = k;
+  return el;
+}
+
+function fijarEncabezados(tabla, h) {
+  if (!h.fijaF && !h.fijaC) return;
+  const filas = [...tabla.tBodies[0].rows];
+  // Sólo quedan fijas las filas de encabezado de la tabla (las que tienen bordes);
+  // los títulos de arriba se desplazan para no ocupar media pantalla.
+  let top = 0;
+  for (let r = 0; r < h.fijaF && r < filas.length; r++) {
+    if (!filas[r].querySelector('td.bd')) continue;
+    for (const td of filas[r].cells) {
+      td.classList.add('fijo'); td.style.top = top + 'px';
+      if (getComputedStyle(td).backgroundColor === 'rgba(0, 0, 0, 0)') td.style.backgroundColor = '#fff';
+    }
+    top += filas[r].offsetHeight;
+  }
+}
+
+// Filas visibles: búsqueda y filas vacías de plantilla (se muestra sólo la siguiente)
+function filtrarFilas() {
+  const tabla = $('table.hoja'); if (!tabla) return;
+  const h = H[tabla.dataset.hoja];
+  const q = sinAcentos(($('#buscarHoja') && $('#buscarHoja').value) || '').toLowerCase().trim();
+  const compacta = h.plantilla.length > 10 && !mostrarTodas;
+  const ocultar = new Set();
+  if (compacta) {
+    const vacia = (r) => h.celdas.every((c) => c.r !== r || !c.in || entradas[clave(h.nombre, c.r, c.c)] === undefined);
+    let mostradaUna = false;
+    for (const r of h.plantilla) {
+      if (!vacia(r)) { mostradaUna = false; continue; }
+      if (mostradaUna) ocultar.add(r); else mostradaUna = true;
+    }
+  }
+  const inicioDatos = h.fijaF || (h.plantilla[0] ?? 0);
+  let vistas = 0;
+  for (const tr of tabla.tBodies[0].rows) {
+    const r = +tr.dataset.r;
+    let oculta = ocultar.has(r);
+    if (!oculta && q && r >= inicioDatos) {
+      let t = tr.textContent;
+      for (const i of tr.querySelectorAll('input,select,textarea')) t += ' ' + i.value;
+      oculta = !sinAcentos(t).toLowerCase().includes(q);
+      if (!oculta) vistas++;
+    }
+    tr.classList.toggle('oculta', oculta);
+  }
+  const aviso = $('#sinResultados'); if (aviso) aviso.hidden = !(q && vistas === 0);
+}
+
+// Actualiza en pantalla las celdas que cambiaron
+function actualizarCeldas(tocadas, resaltar) {
+  const tabla = $('table.hoja');
+  if (!tabla) { if (vistaActual === vistaInicio) pintarInicio(); pintarMenu(); return; }
+  const nombre = tabla.dataset.hoja;
+  const h = H[nombre];
+  for (const k of tocadas) {
+    const td = tdPorCelda.get(k); if (!td) continue;
+    const celda = h.mapa.get(k); if (!celda || celda.in) continue;
+    const val = valores[nombre][celda.r][celda.c];
+    const texto = formatear(val, celda.s);
+    td.classList.remove('pend');
+    td.classList.toggle('rojo', typeof val === 'number' && val < 0 && FORMATOS[celda.s].rojo);
+    if (td.textContent !== texto) {
+      td.textContent = texto;
+      if (resaltar) { td.classList.remove('recalc'); void td.offsetWidth; td.classList.add('recalc'); }
+    }
+  }
+  pintarMenu();
+}
+function refrescarTodo() {
+  pintarVerificaciones();
+  $('#enteApp').textContent = subtitulo() || CONFIG.subtitulo;
+  if (vistaActual) ir(vistaActual);
+}
+
+// ====================================================================
+// Edición de celdas azules
+// ====================================================================
+const vista = document.getElementById('vista');
+vista.addEventListener('focusin', (e) => {
+  const el = e.target; if (!el.dataset || el.dataset.k === undefined || el.tagName !== 'INPUT') return;
+  const nombre = $('table.hoja').dataset.hoja;
+  const celda = H[nombre].mapa.get(+el.dataset.k);
+  el.value = paraEditar(entradas[clave(nombre, celda.r, celda.c)] ?? null, celda.s);
+  el.select();
+});
+vista.addEventListener('focusout', (e) => { const el = e.target; if (el.dataset && el.dataset.k !== undefined && el.tagName !== 'SELECT') confirmar(el); });
+vista.addEventListener('change', (e) => { const el = e.target; if (el.tagName === 'SELECT') confirmar(el); });
+vista.addEventListener('keydown', (e) => {
+  const el = e.target; if (!el.dataset || el.dataset.k === undefined) return;
+  if (e.key === 'Escape' && el.tagName === 'INPUT') {
+    const nombre = $('table.hoja').dataset.hoja; const celda = H[nombre].mapa.get(+el.dataset.k);
+    el.value = paraEditar(entradas[clave(nombre, celda.r, celda.c)] ?? null, celda.s); el.blur();
+  }
+  if (e.key === 'Enter' && el.tagName !== 'TEXTAREA') { e.preventDefault(); moverAbajo(el, e.shiftKey ? -1 : 1); }
+});
+function moverAbajo(el, paso) {
+  const td = el.closest('td'), tr = td.closest('tr');
+  const k = +el.dataset.k, c = k % 1000;
+  let fila = paso > 0 ? tr.nextElementSibling : tr.previousElementSibling;
+  while (fila) {
+    if (!fila.classList.contains('oculta')) {
+      const dest = fila.querySelector(`[data-k="${+fila.dataset.r * 1000 + c}"]`);
+      if (dest) { dest.focus(); return; }
+    }
+    fila = paso > 0 ? fila.nextElementSibling : fila.previousElementSibling;
+  }
+  el.blur();
+}
+function confirmar(el) {
+  const nombre = $('table.hoja').dataset.hoja;
+  const h = H[nombre];
+  const celda = h.mapa.get(+el.dataset.k);
+  const k = clave(nombre, celda.r, celda.c);
+  const td = el.closest('td');
+  let nuevo;
+  if (esNumerica(celda.s)) {
+    const p = leerNumero(el.value, celda.s);
+    if (p.error) { td.classList.add('error'); avisar('Escriba un número, por ejemplo 1.250.000,50'); el.value = formatear(entradas[k] ?? null, celda.s); setTimeout(() => td.classList.remove('error'), 1800); return; }
+    nuevo = p.v;
+  } else if (FORMATOS[celda.s].tipo === 'fecha' && el.value.trim() !== '') {
+    const m = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2}|\d{4})$/.exec(el.value.trim());
+    const d = m && new Date(Date.UTC(m[3].length === 2 ? 2000 + +m[3] : +m[3], m[2] - 1, +m[1]));
+    if (!m || d.getUTCDate() !== +m[1] || d.getUTCMonth() !== m[2] - 1) { td.classList.add('error'); avisar('Escriba la fecha como dd/mm/aaaa, por ejemplo 15/03/2027'); el.value = formatear(entradas[k] ?? null, celda.s); setTimeout(() => td.classList.remove('error'), 1800); return; }
+    nuevo = d.getTime() / 864e5 + 25569;
+  } else {
+    nuevo = el.value.trim() === '' ? null : el.value.replace(/\s+$/, '');
+  }
+  const antes = entradas[k] ?? null;
+  if (el.tagName === 'INPUT') el.value = formatear(nuevo, celda.s);
+  if (nuevo === antes) return;
+  if (nuevo === null) delete entradas[k]; else entradas[k] = nuevo;
+  valores[nombre][celda.r][celda.c] = nuevo;
+  td.classList.remove('cambio'); void td.offsetWidth; td.classList.add('cambio');
+  enviarCambios([[nombre, celda.r, celda.c, nuevo]]);
+  guardarLocal();
+  if (h.plantilla.length > 10) filtrarFilas();
+  if (CONFIG.subtituloCelda && nombre === CONFIG.subtituloCelda[0]) $('#enteApp').textContent = subtitulo() || CONFIG.subtitulo;
+}
+
+// Cambiar toda la captura (blanco, ejemplo o archivo abierto)
+async function cargarCaptura(nueva, mensaje) {
+  const cambios = [];
+  const todas = new Set([...Object.keys(entradas), ...Object.keys(nueva)]);
+  for (const k of todas) {
+    const a = entradas[k] ?? null, b = nueva[k] ?? null;
+    if (a === b) continue;
+    const [hj, r, c] = k.split('|');
+    if (!H[hj] || !H[hj].mapa.get(+r * 1000 + +c) || !H[hj].mapa.get(+r * 1000 + +c).in) continue;
+    cambios.push([hj, +r, +c, b]);
+  }
+  entradas = {};
+  for (const [k, v] of Object.entries(nueva)) if (v !== null && v !== '') entradas[k] = v;
+  for (const [hj, r, c, v] of cambios) valores[hj][r][c] = v;
+  guardarLocal();
+  if (vistaActual) ir(vistaActual);
+  avisar(mensaje + (cambios.length ? ' Recalculando…' : ''));
+  await enviarCambios(cambios);
+  refrescarTodo();
+}
+
+// ====================================================================
+// Guardado, archivos y exportación
+// ====================================================================
+let temporizador = null;
+function guardarLocal() {
+  clearTimeout(temporizador);
+  temporizador = setTimeout(() => {
+    try {
+      localStorage.setItem(ALMACEN, JSON.stringify({ entradas, fecha: new Date().toISOString() }));
+      const hora = new Date().toLocaleTimeString('es-VE', { hour: '2-digit', minute: '2-digit' });
+      $('#estadoGuardado').textContent = '✓ Guardado ' + hora;
+    } catch (e) { $('#estadoGuardado').textContent = 'Sin guardado automático'; }
+  }, 400);
+}
+function descargar(blob, nombre) {
+  const a = crear('a', { href: URL.createObjectURL(blob), download: nombre });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+const fechaArchivo = () => new Date().toISOString().slice(0, 16).replace('T', ' ').replace(':', 'h');
+async function exportarExcel() {
+  avisar('Preparando el libro de Excel…');
+  await esperarMotor();
+  const datos = {};
+  for (const h of PLANO.hojas) {
+    const lista = [];
+    for (const c of h.celdas) {
+      if (c.in) lista.push([c.r, c.c, entradas[clave(h.nombre, c.r, c.c)] ?? null, false]);
+      else if (c.f !== undefined) lista.push([c.r, c.c, valores[h.nombre][c.r][c.c], true]);
+    }
+    datos[h.nombre] = lista;
+  }
+  const base = Uint8Array.from(atob(DATOS.baseXlsx), (ch) => ch.charCodeAt(0));
+  try {
+    const { blob } = await ExportarExcel.exportar(base, datos);
+    descargar(blob, CONFIG.archivoExcel.replace('.xlsx', ' ' + fechaArchivo() + '.xlsx'));
+    avisar('Libro de Excel descargado. Al abrirlo, Excel recalcula todo.');
+  } catch (e) { console.error(e); avisar('No se pudo exportar: ' + e.message); }
+}
+function guardarArchivo() {
+  const datos = { aplicacion: CONFIG.clave, fecha: new Date().toISOString(), entradas };
+  descargar(new Blob([JSON.stringify(datos, null, 1)], { type: 'application/json' }), `${CONFIG.clave} datos ${fechaArchivo()}.json`);
+  avisar('Copia de los datos descargada.');
+}
+$('#archivoAbrir').addEventListener('change', async (e) => {
+  const f = e.target.files[0]; e.target.value = '';
+  if (!f) return;
+  try {
+    const d = JSON.parse(await f.text());
+    if (!d.entradas || (d.aplicacion && d.aplicacion !== CONFIG.clave)) throw new Error('el archivo no es de esta aplicación');
+    await cargarCaptura(d.entradas, 'Datos abiertos.');
+  } catch (err) { avisar('No se pudo abrir: ' + err.message); }
+});
+function imprimir() { window.print(); }
+
+// ====================================================================
+// Barra superior
+// ====================================================================
+function estadoMotor() {
+  const el = $('#estadoMotor');
+  if (!motorListo) el.innerHTML = '<span class="girando"></span>Preparando cálculos…';
+  else if (pendientes > 0) el.innerHTML = '<span class="girando"></span>Recalculando…';
+  else el.innerHTML = '<span class="punto"></span>Cálculos al día';
+}
+function pintarVerificaciones() {
+  const el = $('#estadoVerif');
+  if (!motorListo && valoresViejos) { el.className = 'pastilla'; el.textContent = 'Verificando…'; return; }
+  const malas = revisar().length;
+  el.className = 'pastilla ' + (malas ? 'mal' : 'ok');
+  el.innerHTML = malas ? `⚠ ${malas} por revisar` : '✓ Todo cuadra';
+  if (vistaActual === vistaInicio) pintarInicio(); else pintarVerifHoja();
+}
+let avisoT = null;
+function avisar(texto) {
+  const el = $('#aviso'); el.textContent = texto; el.classList.add('ver');
+  clearTimeout(avisoT); avisoT = setTimeout(() => el.classList.remove('ver'), 3600);
+}
+$('#estadoVerif').addEventListener('click', () => { filtroVerif = revisar().length ? 'revisar' : 'todas'; ir(vistaInicio); });
+$('#btnMenu').addEventListener('click', () => $('#app').classList.toggle('menu-abierto'));
+$('#btnArchivo').addEventListener('click', (e) => { e.stopPropagation(); $('#menuArchivo').classList.toggle('abierto'); });
+document.addEventListener('click', () => $('#menuArchivo').classList.remove('abierto'));
+$('#menuArchivo .opciones').addEventListener('click', async (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  $('#menuArchivo').classList.remove('abierto');
+  const a = b.dataset.accion;
+  if (a === 'excel') exportarExcel();
+  else if (a === 'imprimir') { if (vistaActual === vistaInicio) avisar('Abra un formulario para imprimirlo.'); else imprimir(); }
+  else if (a === 'guardar') guardarArchivo();
+  else if (a === 'abrir') $('#archivoAbrir').click();
+  else if (a === 'blanco') { if (confirm('Se borrarán los datos escritos y quedará el libro en blanco. ¿Desea guardar antes una copia? Pulse Cancelar para volver y usar "Guardar copia de los datos".\n\n¿Continuar con el libro en blanco?')) cargarCaptura(DATOS.blanco, 'Libro en blanco.'); }
+  else if (a === 'ejemplo') { if (confirm('Se reemplazarán sus datos por los del ejemplo. ¿Continuar?')) cargarCaptura(EJEMPLO, 'Ejemplo cargado.'); }
+});
+window.addEventListener('hashchange', () => { const n = decodeURIComponent(location.hash.slice(1)); if (n && n !== vistaActual && (H[n] || n === vistaInicio)) ir(n); });
+
+// ====================================================================
+// Arranque
+// ====================================================================
+$('#logo').textContent = CONFIG.sigla;
+$('#tituloApp').textContent = CONFIG.titulo;
+document.title = CONFIG.titulo;
+$('#enteApp').textContent = subtitulo() || CONFIG.subtitulo;
+if (desdeGuardado) $('#estadoGuardado').textContent = '✓ Datos recuperados';
+estadoMotor();
+pintarVerificaciones();
+let inicial = decodeURIComponent(location.hash.slice(1));
+if (!inicial) { try { inicial = localStorage.getItem(CONFIG.clave + '-vista') || ''; } catch (e) { inicial = ''; } }
+ir(H[inicial] || inicial === vistaInicio ? inicial : vistaInicio);
+setTimeout(iniciarMotor, 50);
+</script>
+</body>
+</html>

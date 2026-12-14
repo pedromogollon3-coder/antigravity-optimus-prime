@@ -1,0 +1,663 @@
+{
+ "actualizado": "2026-11-26",
+ "leyes": [
+  {
+   "materia": "Base constitucional",
+   "instrumento": "Constitución de la República Bolivariana de Venezuela",
+   "gaceta": "36.860, 30/12/1999; reimp. Ext. 5.453, 24/03/2000; Enmienda N° 1 Ext. 5.908, 19/02/2009",
+   "fuente": "G.O.",
+   "observacion": "Arts. 47, 49, 50, 70, 82, 115, 137, 140, 156, 168, 178, 179, 316, 317.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Urbanismo y edificación",
+   "instrumento": "Ley Orgánica de Ordenación Urbanística (LOOU)",
+   "gaceta": "33.868, 16/12/1987",
+   "fuente": "AN",
+   "observacion": "Ley central de contraste. Variables urbanas fundamentales (arts. 86-87), régimen de notificación, inspección, terminación de obra y sanciones. Su art. 46 prohíbe los cambios de zonificación aislados.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Ordenación territorial",
+   "instrumento": "Ley Orgánica para la Ordenación del Territorio (LOOT)",
+   "gaceta": "Ext. 3.238, 11/08/1983",
+   "fuente": "AN",
+   "observacion": "Planes de ordenación, áreas no urbanas, autorizaciones de ocupación del territorio.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Ordenación territorial",
+   "instrumento": "Ley Orgánica Derogatoria de la LOPGOT",
+   "gaceta": "38.633, 28/02/2007",
+   "fuente": "AN",
+   "observacion": "Derogó la LOPGOT de 2005, que es la base declarada del proyecto. La LOOU y la LOOT siguen vigentes.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Competencia municipal",
+   "instrumento": "Ley de Reforma Parcial de la Ley Orgánica del Poder Público Municipal (LOPPM)",
+   "gaceta": "Ext. 6.015, 28/12/2010",
+   "fuente": "AN",
+   "observacion": "Art. 56 (competencias propias en ordenación urbanística), atribuciones del Alcalde y del Concejo, hacienda municipal.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Procedimiento",
+   "instrumento": "Ley Orgánica de Procedimientos Administrativos (LOPA)",
+   "gaceta": "Ext. 2.818, 01/07/1981",
+   "fuente": "AN",
+   "observacion": "Arts. 18-20 (requisitos y vicios), 48-50 (procedimiento y subsanación), 73-76 (notificación), 80 (ejecución), 91-95 (recursos).",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Trámites",
+   "instrumento": "Decreto-Ley N° 1.423 de Simplificación de Trámites Administrativos",
+   "gaceta": "40.549, 26/11/2014",
+   "fuente": "AN",
+   "observacion": "Presunción de buena fe; no exigir documentos que ya posee la Administración. La ordenanza cita la ley de 1999.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Tributos",
+   "instrumento": "Código Orgánico Tributario (Decreto Constituyente)",
+   "gaceta": "Ext. 6.507, 29/01/2020",
+   "fuente": "AN",
+   "observacion": "Art. 3 (legalidad y uso de la UT); arts. 73-74 (exoneraciones).",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Tributos",
+   "instrumento": "Ley Orgánica de Coordinación y Armonización de las Potestades Tributarias de los Estados y Municipios (LOCAPTEM)",
+   "gaceta": "Ext. 6.755, 10/08/2023",
+   "fuente": "G.O.",
+   "observacion": "Unidad de medida para tributos estadales y municipales (tipo de cambio oficial de la moneda de mayor valor publicado por el BCV).",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Profesionales",
+   "instrumento": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines",
+   "gaceta": "25.822, 26/11/1958",
+   "fuente": "AN",
+   "observacion": "Profesional residente, inspectores, ejercicio ilegal, Colegio de Ingenieros de Venezuela.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Expropiación",
+   "instrumento": "Ley de Expropiación por Causa de Utilidad Pública o Social",
+   "gaceta": "37.475, 01/07/2002",
+   "fuente": "AN",
+   "observacion": "Art. 14 (obras en planes urbanísticos), arreglo amigable, ente expropiante.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Expropiación",
+   "instrumento": "Decreto-Ley N° 9.050 sobre justiprecio en expropiaciones de emergencia",
+   "gaceta": "39.945, 15/06/2012",
+   "fuente": "AN",
+   "observacion": "Aplicable a expropiaciones con fines de poblamiento y habitabilidad.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Jurisdicción",
+   "instrumento": "Ley Orgánica de la Jurisdicción Contencioso Administrativa (LOJCA)",
+   "gaceta": "39.451, 22/06/2010",
+   "fuente": "Conocida",
+   "observacion": "Competencia en demandas de expropiación y recursos contra actos municipales. Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Ambiente",
+   "instrumento": "Ley Orgánica del Ambiente",
+   "gaceta": "Ext. 5.833, 22/12/2006",
+   "fuente": "AN",
+   "observacion": "Control previo ambiental; deber de denuncia.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Ambiente",
+   "instrumento": "Ley Penal del Ambiente",
+   "gaceta": "39.913, 02/05/2012",
+   "fuente": "AN",
+   "observacion": "Delitos ambientales (deforestación, vertidos).",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Ambiente",
+   "instrumento": "Ley de Aguas",
+   "gaceta": "38.595, 02/01/2007",
+   "fuente": "AN",
+   "observacion": "Zonas protectoras de cuerpos de agua (quebradas).",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Ambiente",
+   "instrumento": "Ley de Calidad de las Aguas y del Aire",
+   "gaceta": "Ext. 6.207, 28/12/2015",
+   "fuente": "AN",
+   "observacion": "Calidad de efluentes y emisiones.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Ambiente",
+   "instrumento": "Ley de Bosques",
+   "gaceta": "40.222, 06/08/2013",
+   "fuente": "G.O.",
+   "observacion": "Sustituye a la Ley Forestal de Suelos y Aguas que cita el proyecto. Verificar si hubo reforma posterior.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Ambiente",
+   "instrumento": "Decreto N° 883 – Normas para la clasificación y el control de la calidad de los cuerpos de agua y vertidos",
+   "gaceta": "Ext. 5.021, 18/12/1995",
+   "fuente": "Verificar",
+   "observacion": "Plantas de tratamiento y vertidos.",
+   "verificado": ""
+  },
+  {
+   "materia": "Ambiente",
+   "instrumento": "Decreto N° 638 – Normas sobre calidad del aire y control de la contaminación atmosférica",
+   "gaceta": "Ext. 4.899, 19/05/1995",
+   "fuente": "Verificar",
+   "observacion": "Emisiones vehiculares.",
+   "verificado": ""
+  },
+  {
+   "materia": "Basura",
+   "instrumento": "Ley de Gestión Integral de la Basura",
+   "gaceta": "Ext. 6.017, 30/12/2010",
+   "fuente": "AN",
+   "observacion": "Escombros y residuos en la vía pública.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Vialidad",
+   "instrumento": "Ley de Transporte Terrestre",
+   "gaceta": "38.985, 01/08/2008",
+   "fuente": "AN",
+   "observacion": "Sustituye a la Ley de Tránsito Terrestre que cita el proyecto. Competencias en rutas interurbanas, remolque y retención.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Riesgos",
+   "instrumento": "Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos",
+   "gaceta": "39.095, 09/01/2009",
+   "fuente": "AN",
+   "observacion": "Edificaciones en ruina y medidas de emergencia.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Riesgos",
+   "instrumento": "Ley Orgánica del Servicio de Bomberos y Administración de Emergencias de Carácter Civil",
+   "gaceta": "Ext. 6.207, 28/12/2015",
+   "fuente": "AN",
+   "observacion": "Prevención de incendios en edificaciones.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Decreto-Ley contra el Desalojo y la Desocupación Arbitraria de Viviendas (N° 8.190)",
+   "gaceta": "39.668, 06/05/2011",
+   "fuente": "Conocida",
+   "observacion": "Garantías antes de desocupar viviendas (demolición por ruina). Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Decreto-Ley Orgánica de Emergencia para Terrenos y Vivienda",
+   "gaceta": "39.626, 01/03/2011",
+   "fuente": "AN",
+   "observacion": "Uso del suelo urbano para vivienda.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Reforma de la Ley del Régimen Prestacional de Vivienda y Hábitat (Decreto N° 9.048)",
+   "gaceta": "39.945, 15/06/2012",
+   "fuente": "AN",
+   "observacion": "Vivienda de interés social. En Registro de Leyes 2026 figura reforma en G.O. Ext. 6.805 (01/05/2024); verificar texto vigente.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Ley de Tierras Urbanas",
+   "gaceta": "Ext. 5.933, 21/10/2009",
+   "fuente": "AN",
+   "observacion": "Regularización de la tenencia.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Ley de Propiedad Horizontal (reforma)",
+   "gaceta": "Ext. 3.241, 18/08/1983",
+   "fuente": "AN",
+   "observacion": "Desarrollos de conjunto y condominios.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Ley de Venta de Parcelas (reforma)",
+   "gaceta": "Ext. 3.242, 18/08/1983",
+   "fuente": "AN",
+   "observacion": "Urbanizaciones y parcelamientos para la venta.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Patrimonio",
+   "instrumento": "Ley de Protección y Defensa del Patrimonio Cultural",
+   "gaceta": "Ext. 4.623, 03/09/1993",
+   "fuente": "AN",
+   "observacion": "Fachadas y zonas de valor tradicional (San Diego de Los Altos).",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Accesibilidad",
+   "instrumento": "Ley para las Personas con Discapacidad",
+   "gaceta": "38.598, 05/01/2007",
+   "fuente": "AN",
+   "observacion": "Accesibilidad en edificaciones y espacios públicos. El proyecto no la regula. Ver también Ley Orgánica para la Inclusión, Igualdad y Desarrollo Integral de las Personas con Discapacidad (G.O. Ext. 6.817, 27/06/2024).",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Catastro",
+   "instrumento": "Ley de Geografía, Cartografía y Catastro Nacional",
+   "gaceta": "37.002, 28/07/2000",
+   "fuente": "AN",
+   "observacion": "Catastro municipal.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Registro",
+   "instrumento": "Ley de Registros y del Notariado (reforma)",
+   "gaceta": "Ext. 6.668, 16/12/2021",
+   "fuente": "AN",
+   "observacion": "Protocolización de las cesiones.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Participación",
+   "instrumento": "Ley Orgánica de los Consejos Comunales",
+   "gaceta": "39.335, 28/12/2009",
+   "fuente": "AN",
+   "observacion": "Asambleas de ciudadanos y avales. En Registro de Leyes 2026 figura reforma en G.O. Ext. 6.759 (25/08/2023); verificar texto vigente.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Participación",
+   "instrumento": "Ley Orgánica de las Comunas",
+   "gaceta": "Ext. 6.011, 21/12/2010",
+   "fuente": "AN",
+   "observacion": "En Registro de Leyes 2026 figura reforma en G.O. Ext. 6.872 (30/12/2024); verificar texto vigente.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Participación",
+   "instrumento": "Ley Orgánica del Poder Popular",
+   "gaceta": "Ext. 6.011, 21/12/2010",
+   "fuente": "AN",
+   "observacion": "En Registro de Leyes 2026 figura reforma en G.O. Ext. 6.812 (06/06/2024); verificar texto vigente.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Participación",
+   "instrumento": "Reforma de la Ley Orgánica de Planificación Pública y Popular",
+   "gaceta": "Ext. 6.148, 18/11/2014",
+   "fuente": "AN",
+   "observacion": "",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Participación",
+   "instrumento": "Reforma de la Ley de los Consejos Locales de Planificación Pública",
+   "gaceta": "Ext. 6.184, 03/06/2015",
+   "fuente": "AN",
+   "observacion": "",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Decreto-Ley de Contrataciones Públicas",
+   "gaceta": "Ext. 6.154, 19/11/2014",
+   "fuente": "Conocida",
+   "observacion": "Contratación de inspectores (servicios profesionales). Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Ley Orgánica de la Administración Financiera del Sector Público (LOAFSP)",
+   "gaceta": "Ext. 6.210, 30/12/2015 (reforma parcial)",
+   "fuente": "Conocida",
+   "observacion": "Unidad del tesoro (fondos del SIO). Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Ley Orgánica de la Contraloría General de la República y del Sistema Nacional de Control Fiscal",
+   "gaceta": "Ext. 6.013, 23/12/2010",
+   "fuente": "Conocida",
+   "observacion": "Responsabilidad administrativa de los funcionarios. Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Ley del Estatuto de la Función Pública (LEFP)",
+   "gaceta": "37.522, 06/09/2002",
+   "fuente": "Conocida",
+   "observacion": "Prohibición de contratar personal para funciones propias de cargos de carrera. Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Servicios",
+   "instrumento": "Ley Orgánica del Sistema y Servicio Eléctrico",
+   "gaceta": "39.573, 14/12/2010",
+   "fuente": "Conocida",
+   "observacion": "Competencia nacional (art. 245 del proyecto). Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Normas técnicas",
+   "instrumento": "Normas Sanitarias para Proyecto, Construcción, Reparación y Reforma de Edificaciones",
+   "gaceta": "Ext. 4.044, 08/09/1988",
+   "fuente": "Verificar",
+   "observacion": "Constancia de habitabilidad sanitaria.",
+   "verificado": ""
+  },
+  {
+   "materia": "Normas técnicas",
+   "instrumento": "Normas Sanitarias para Desarrollos Urbanísticos",
+   "gaceta": "Ext. 4.103",
+   "fuente": "Verificar",
+   "observacion": "",
+   "verificado": ""
+  },
+  {
+   "materia": "Normas técnicas",
+   "instrumento": "Normas COVENIN (1756 sismorresistente, 2733 accesibilidad, incendios)",
+   "gaceta": "FONDONORMA / SENCAMER",
+   "fuente": "Verificar",
+   "observacion": "",
+   "verificado": ""
+  },
+  {
+   "materia": "Administración pública",
+   "instrumento": "Ley Orgánica de la Administración Pública (LOAP)",
+   "gaceta": "Ext. 6.147, 17/11/2014",
+   "fuente": "Conocida",
+   "observacion": "Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Ley para la Regularización y Control de los Arrendamientos de Vivienda",
+   "gaceta": "Ext. 6.053, 12/11/2011",
+   "fuente": "Conocida",
+   "observacion": "Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Cultura",
+   "instrumento": "Decreto-Ley Orgánica de Cultura (N° 1.391)",
+   "gaceta": "Ext. 6.154, 19/11/2014",
+   "fuente": "Conocida",
+   "observacion": "Dato de G.O. tomado del Registro de Leyes 2026 (compilación secundaria; verificar en G.O./AN).",
+   "verificado": ""
+  },
+  {
+   "materia": "Fauna doméstica",
+   "instrumento": "Ley para la Protección de la Fauna Doméstica Libre y en Cautiverio",
+   "gaceta": "39.338, 04/01/2010",
+   "fuente": "G.O.",
+   "observacion": "Regula tenencia responsable, uso de correa/bozal, deberes de cuidado y prohibición de abandono.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Penal / Drogas",
+   "instrumento": "Ley Orgánica de Drogas",
+   "gaceta": "39.510, 15/09/2010 (reimp. 39.546, 05/11/2010)",
+   "fuente": "G.O.",
+   "observacion": "Reserva legal nacional en materia de delitos y medidas sobre estupefacientes y psicotrópicos.",
+   "verificado": "2026-11"
+  },
+  {
+   "materia": "Trámites",
+   "instrumento": "Ley Orgánica para la Celeridad y Optimización de Trámites Administrativos",
+   "gaceta": "Ext. 7.018, 08/04/2026",
+   "fuente": "Conocida",
+   "observacion": "Dato tomado del Registro de Leyes 2026; contrastar con Decreto-Ley 1.423 (2014).",
+   "verificado": ""
+  },
+  {
+   "materia": "Trámites",
+   "instrumento": "Ley de Infogobierno",
+   "gaceta": "40.274, 17/10/2013",
+   "fuente": "Conocida",
+   "observacion": "Uso de tecnologías libres e interoperabilidad en órganos y entes públicos.",
+   "verificado": ""
+  },
+  {
+   "materia": "Procedimiento",
+   "instrumento": "Ley de Publicaciones Oficiales",
+   "gaceta": "Ext. 6.688, 25/02/2022",
+   "fuente": "Conocida",
+   "observacion": "Régimen de publicación oficial y eficacia de actos normativos.",
+   "verificado": ""
+  },
+  {
+   "materia": "Jurisdicción",
+   "instrumento": "Ley Orgánica del Tribunal Supremo de Justicia (reforma 2026)",
+   "gaceta": "Ext. 7.025, 22/05/2026",
+   "fuente": "Conocida",
+   "observacion": "Dato tomado del Registro de Leyes 2026; verificar competencias contenciosas y constitucionales.",
+   "verificado": ""
+  },
+  {
+   "materia": "Participación",
+   "instrumento": "Ley Orgánica de Contraloría Social",
+   "gaceta": "Ext. 6.748, 09/06/2023",
+   "fuente": "Conocida",
+   "observacion": "Control social sobre la gestión pública y proyectos comunitarios.",
+   "verificado": ""
+  },
+  {
+   "materia": "Participación",
+   "instrumento": "Ley Orgánica de Justicia de Paz Comunal",
+   "gaceta": "Ext. 6.854, 14/11/2024",
+   "fuente": "Conocida",
+   "observacion": "Competencias de jueces de paz comunal frente a convivencia y conflictos vecinales.",
+   "verificado": ""
+  },
+  {
+   "materia": "Accesibilidad",
+   "instrumento": "Ley Orgánica para la Inclusión, Igualdad y Desarrollo Integral de las Personas con Discapacidad",
+   "gaceta": "Ext. 6.817, 27/06/2024",
+   "fuente": "Conocida",
+   "observacion": "Marco orgánico reciente en accesibilidad e inclusión; contrastar con Ley de 2007.",
+   "verificado": ""
+  },
+  {
+   "materia": "Personal",
+   "instrumento": "Ley Especial para las Trabajadoras y Trabajadores con Discapacidad",
+   "gaceta": "Ext. 6.735, 27/01/2023",
+   "fuente": "Conocida",
+   "observacion": "Cuota y protección laboral de trabajadores con discapacidad.",
+   "verificado": ""
+  },
+  {
+   "materia": "Personal",
+   "instrumento": "Ley Orgánica del Trabajo, los Trabajadores y las Trabajadoras (LOTTT)",
+   "gaceta": "Ext. 6.076, 07/05/2012",
+   "fuente": "Conocida",
+   "observacion": "Aplicable a obreros municipales/estadales y personal contratado.",
+   "verificado": ""
+  },
+  {
+   "materia": "Personal",
+   "instrumento": "Ley Orgánica de Prevención, Condiciones y Medio Ambiente de Trabajo (LOPCYMAT)",
+   "gaceta": "38.236, 26/07/2005",
+   "fuente": "Conocida",
+   "observacion": "Seguridad y salud laboral; Reglamento Parcial Decreto 5.078 (G.O. 38.596, 03/01/2007).",
+   "verificado": ""
+  },
+  {
+   "materia": "Personal",
+   "instrumento": "Ley para el Respeto de los Derechos Humanos en el Ejercicio de la Función Pública",
+   "gaceta": "Ext. 6.658, 28/10/2021",
+   "fuente": "Conocida",
+   "observacion": "Deberes de actuación de funcionarios públicos.",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Ley de Transparencia y Acceso a la Información de Interés Público",
+   "gaceta": "Ext. 6.649, 20/09/2021",
+   "fuente": "Conocida",
+   "observacion": "Obligaciones de publicidad activa y acceso a información pública.",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Ley contra la Corrupción (reforma 2022)",
+   "gaceta": "Ext. 6.699, 02/05/2022",
+   "fuente": "Conocida",
+   "observacion": "Declaración jurada de patrimonio y tipos sancionatorios/penales.",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Ley de Archivos Nacionales",
+   "gaceta": "Ext. 6.714, 26/07/2022",
+   "fuente": "Conocida",
+   "observacion": "Conservación y gestión documental en órganos y entes públicos.",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Decreto-Ley Orgánica de Bienes Públicos",
+   "gaceta": "Ext. 6.155, 19/11/2014",
+   "fuente": "Conocida",
+   "observacion": "Régimen general de bienes públicos, inventario y enajenación (SUDEBIP).",
+   "verificado": ""
+  },
+  {
+   "materia": "Gestión pública",
+   "instrumento": "Reglamento de la Ley de Contrataciones Públicas",
+   "gaceta": "39.181, 19/05/2009",
+   "fuente": "Conocida",
+   "observacion": "Reglamento de desarrollo; verificar vigencia frente a Decreto 1.399/2014 en compilaciones oficiales.",
+   "verificado": ""
+  },
+  {
+   "materia": "Vivienda",
+   "instrumento": "Ley del Régimen Especial de Arrendamiento de Inmuebles Destinados a Vivienda",
+   "gaceta": "Ext. 7.065, 07/08/2026",
+   "fuente": "Conocida",
+   "observacion": "Dato tomado del Registro de Leyes 2026; contrastar con Ley de 2011.",
+   "verificado": ""
+  },
+  {
+   "materia": "Patrimonio",
+   "instrumento": "Ley para la Salvaguardia del Patrimonio Cultural Inmaterial",
+   "gaceta": "Ext. 6.652, 22/09/2021",
+   "fuente": "Conocida",
+   "observacion": "Protección de manifestaciones culturales inmateriales.",
+   "verificado": ""
+  },
+  {
+   "materia": "Economía y emprendimiento",
+   "instrumento": "Ley para el Fomento y Desarrollo de Nuevos Emprendimientos",
+   "gaceta": "Ext. 6.842, 16/09/2024",
+   "fuente": "Conocida",
+   "observacion": "Simplificación, registro y estímulos municipales/nacionales a emprendimientos.",
+   "verificado": ""
+  },
+  {
+   "materia": "Economía y emprendimiento",
+   "instrumento": "Ley Orgánica de las Zonas Económicas Especiales",
+   "gaceta": "Ext. 6.710, 20/07/2022",
+   "fuente": "Conocida",
+   "observacion": "Regímenes especiales e incentivos tributarios coordinados.",
+   "verificado": ""
+  },
+  {
+   "materia": "Servicios funerarios",
+   "instrumento": "Ley para la Regulación y Control de la Prestación del Servicio Funerario y Cementerios",
+   "gaceta": "40.358, 18/02/2014",
+   "fuente": "Conocida",
+   "observacion": "Regula cementerios y servicios funerarios (competencia municipal art. 178 CRBV).",
+   "verificado": ""
+  }
+ ],
+ "sustituciones": [
+  {
+   "cita": "Ley Orgánica para la Planificación y Gestión de la Ordenación del Territorio (LOPGOT, G.O. 38.279, 23/09/2005)",
+   "situacion": "Derogada por la Ley Orgánica Derogatoria (G.O. 38.633, 28/02/2007). Nunca llegó a regir: su vacatio se pospuso varias veces.",
+   "sustituta": "LOOU (1987) y LOOT (1983), ambas vigentes"
+  },
+  {
+   "cita": "Ley de Tránsito Terrestre",
+   "situacion": "Sustituida",
+   "sustituta": "Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008)"
+  },
+  {
+   "cita": "Ley Forestal de Suelos y Aguas (1966)",
+   "situacion": "Sustituida (el portal AN la marca \"Vigencia Parcial\", lo que parece desactualizado)",
+   "sustituta": "Ley de Bosques (G.O. 40.222, 06/08/2013)"
+  },
+  {
+   "cita": "Ley/Decreto de Simplificación de Trámites Administrativos (G.O. 5.393 Ext., 1999)",
+   "situacion": "Sustituida",
+   "sustituta": "Decreto-Ley N° 1.423 (G.O. 40.549, 26/11/2014)"
+  },
+  {
+   "cita": "Ley del Plan de la Patria 2013-2019",
+   "situacion": "Vencida",
+   "sustituta": "\"El Plan de Desarrollo Económico y Social de la Nación vigente\" (verificar denominación)"
+  },
+  {
+   "cita": "Unidad Tributaria (UT) para tributos o multas municipales",
+   "situacion": "COT 2020 y LOCAPTEM",
+   "sustituta": "Tipo de cambio oficial de la moneda de mayor valor publicado por el BCV"
+  },
+  {
+   "cita": "\"Ministerio del Poder Popular para el Ambiente\"",
+   "situacion": "Denominación cambiada",
+   "sustituta": "\"El ministerio con competencia en materia ambiental\""
+  },
+  {
+   "cita": "\"Dirección General Sectorial de Tránsito Terrestre\"",
+   "situacion": "Órgano inexistente",
+   "sustituta": "INTT / \"la autoridad nacional de transporte terrestre\""
+  },
+  {
+   "cita": "\"Colegio de Ingenieros y Arquitectos de Venezuela\"",
+   "situacion": "Nombre incorrecto",
+   "sustituta": "Colegio de Ingenieros de Venezuela (CIV)"
+  },
+  {
+   "cita": "Ley de Tránsito y Transporte Terrestre (citada en el art. 80)",
+   "situacion": "Sustituida",
+   "sustituta": "Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008)"
+  },
+  {
+   "cita": "Ley Orgánica de Planificación Urbanística (citada en el art. 16)",
+   "situacion": "Denominación inexistente en el ordenamiento venezolano",
+   "sustituta": "Ley Orgánica de Ordenación Urbanística (LOOU, G.O. 33.868, 16/12/1987)"
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-11-17",
+   "ordenanza": "Ordenanza sobre Arquitectura, Urbanismo y Construcciones en General (Guaicaipuro)",
+   "cambios": "Carga inicial: 50 leyes, 9 sustituciones."
+  },
+  {
+   "fecha": "2026-11-25",
+   "ordenanza": "Ordenanza sobre Plazas, Plazoletas y Plazuelas (Guaicaipuro)",
+   "cambios": "2 leyes nuevas, 1 mejoradas, 2 sustituciones nuevas"
+  },
+  {
+   "fecha": "2026-11-26",
+   "ordenanza": "Actualización general desde Registro de Leyes y Reglamentos de Venezuela (agosto–noviembre 2026)",
+   "cambios": "21 normas nuevas incorporadas, 11 citas actualizadas desde compilación secundaria (+ catálogo completo de 574 leyes y 30 reglamentos en references/registro-leyes-reglamentos-vzla.md)."
+  }
+ ]
+}

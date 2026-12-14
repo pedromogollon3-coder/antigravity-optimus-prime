@@ -1,0 +1,81 @@
+{
+ "metadatos": {
+  "republica": "REPÚBLICA BOLIVARIANA DE VENEZUELA",
+  "estado": "ESTADO BOLIVARIANO DE MIRANDA",
+  "organo": "CONCEJO MUNICIPAL DEL MUNICIPIO BOLIVARIANO DE GUAICAIPURO",
+  "dependencia": "Comisión Legislativa",
+  "titulo_ordenanza": "Proyecto de Reforma de la Ordenanza sobre Arquitectura, Urbanismo y Construcciones en General del Municipio Bolivariano de Guaicaipuro",
+  "nombre_corto": "Ordenanza de Arquitectura y Urbanismo",
+  "lugar_fecha": "Los Teques, noviembre de 2026",
+  "texto_examinado": "El texto examinado es el archivo Word entregado a la Comisión, que coincide con el publicado en la Gaceta Municipal Extraordinaria N° 103 del 21 de noviembre de 2018. Los fragmentos resaltados en amarillo en ese archivo (arts. {lista_resaltados}) se identifican expresamente."
+ },
+ "observaciones_generales": [
+  {
+   "titulo": "El proyecto se apoya en una ley derogada.",
+   "texto": "La exposición de motivos y los arts. 2, 56, 67, 83 y 126 se fundamentan en la Ley Orgánica para la Planificación y Gestión de la Ordenación del Territorio (LOPGOT, 2005). Según la exposición de motivos, esa ley había derogado la LOOU y la LOOT, generando un \"vacío legal\". Pero la LOPGOT fue derogada a su vez por la Ley Orgánica Derogatoria publicada en la G.O. N° 38.633 del 28/02/2007, de modo que la LOOU y la LOOT siguen vigentes. El supuesto vacío no existe. Todas las remisiones deben reconducirse a la LOOU (en particular, las variables urbanas fundamentales están en sus arts. 86 y 87) y a la LOOT, y la exposición de motivos debe reescribirse."
+  },
+  {
+   "titulo": "Tasas y multas en Unidades Tributarias.",
+   "texto": "Los Títulos XII (tasas) y XXIII (sanciones) expresan los montos en UT. El COT de 2020 restringió el uso de la UT al ámbito nacional, y la LOCAPTEM fijó como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Todas las tasas, multas y umbrales (incluido el de 400 UT del art. 121) deben reexpresarse."
+  },
+  {
+   "titulo": "Leyes citadas que ya no están vigentes.",
+   "texto": "El proyecto cita la Ley de Tránsito Terrestre (sustituida por la Ley de Transporte Terrestre de 2008), la Ley Forestal de Suelos y Aguas (sustituida por la Ley de Bosques de 2013), la Ley de Simplificación de Trámites de 1999 (sustituida por el Decreto-Ley de 2014) y el Plan de la Patria 2013-2019 (vencido). Además, menciona órganos que han cambiado de denominación: el \"Ministerio del Poder Popular para el Ambiente\" y la \"Dirección General Sectorial de Tránsito Terrestre\". Se recomienda usar fórmulas genéricas (\"el ministerio con competencia en materia ambiental\") para no tener que reformar la ordenanza cada vez que cambia el nombre de un órgano."
+  },
+  {
+   "titulo": "Régimen sancionatorio con problemas de legalidad y proporcionalidad.",
+   "texto": "Varias multas no tienen cuantía determinada (arts. 175, 267 y 270). Hay incrementos del 10 % diario sin tope (arts. 266 y 270) y doble sanción por un mismo hecho (art. 269 frente al art. 265). Además, el art. 138 repite, dentro del título de tasas, todo el catálogo de sanciones. Se recomienda un régimen sancionatorio único, con tipos claros, multas con mínimo y máximo, criterios de graduación y un procedimiento común (el del art. 262, generalizado)."
+  },
+  {
+   "titulo": "Atribuciones fuera de la competencia municipal o del órgano.",
+   "texto": "Destacan: el decreto de expropiación atribuido a la Dirección de Desarrollo Urbano, cuando corresponde al Alcalde (art. 163); la competencia judicial fijada por ordenanza (art. 165); las obligaciones impuestas al servicio eléctrico nacional (art. 245); los permisos sobre rutas interurbanas (art. 138); la modificación por la Dirección de trazados aprobados por el Concejo (art. 183); la exoneración de \"cualquier tasa o requisito\" por el Alcalde (art. 280); y la resolución de los casos no previstos compartida con organizaciones privadas (art. 276)."
+  },
+  {
+   "titulo": "Técnica legislativa.",
+   "texto": "Hay al menos 15 remisiones internas erradas (arts. 19, 25, 29, 57, 60, 64, 65, 68, 75, 172, 181 y 217, entre otros). Hay artículos duplicados (204 y 218) y textos pegados por error (arts. 253 y 274). La numeración de títulos es irregular: hay dos \"Título XV\" y no hay Título XVI. La disposición derogatoria (art. 283) indica 1997 como fecha de la ordenanza que deroga, mientras que la exposición de motivos dice 1994. También quedan restos de redacción como \"(Impresa)\" en el art. 150 y \"(Art.286 actual)\" en el art. 275. Se recomienda una revisión integral de estilo antes de la segunda discusión."
+  }
+ ],
+ "lagunas": [
+  {
+   "titulo": "Accesibilidad universal.",
+   "texto": "La Ley para las Personas con Discapacidad (2007) obliga a garantizar la accesibilidad en edificaciones y espacios públicos. El proyecto no exige el cumplimiento de la norma COVENIN de accesibilidad como requisito del proyecto ni de la terminación de obra."
+  },
+  {
+   "titulo": "Gestión de riesgos.",
+   "texto": "Salvo referencias aisladas a Protección Civil, el proyecto no incorpora la evaluación de riesgos geológicos o hidrometeorológicos como requisito, pese a la topografía del municipio y a la Ley de Gestión Integral de Riesgos (2009)."
+  },
+  {
+   "titulo": "Prevención de incendios.",
+   "texto": "No hay remisión al visto bueno del cuerpo de bomberos para edificaciones multifamiliares, comerciales o industriales, conforme a la Ley Orgánica del Servicio de Bomberos (2015)."
+  },
+  {
+   "titulo": "Procedimiento sancionatorio común.",
+   "texto": "El único procedimiento sancionatorio regulado (art. 262) se refiere a la División de Ambiente. Las sanciones urbanísticas (arts. 265-271) carecen de un procedimiento expreso que garantice el derecho a la defensa (art. 49 CRBV)."
+  },
+  {
+   "titulo": "Disposición transitoria.",
+   "texto": "Falta una regla para las solicitudes y obras en curso al momento de entrar en vigencia la ordenanza. El art. 275 las \"suspende\", lo que es contrario a la irretroactividad."
+  },
+  {
+   "titulo": "Zonas de valor patrimonial.",
+   "texto": "La obligación de conservar fachadas (arts. 228-229) debería articularse con la Ley de Protección y Defensa del Patrimonio Cultural y con la ordenanza de la zona de valor tradicional de San Diego de Los Altos que cita el art. 2."
+  }
+ ],
+ "conclusiones": [
+  "De los {total} artículos del proyecto, {A} ({pA} %) son adecuados y {N} ({pN} %) regulan materia propia municipal sin contradicción con la ley nacional. {O} ({pO} %) requieren solo correcciones de forma, {R} ({pR} %) requieren ajustes de fondo y {C} ({pC} %) son contrarios a la Constitución o a la ley nacional.",
+  "El núcleo del proyecto (Títulos III a IX: urbanizaciones, edificaciones, desarrollos de conjunto, procedimientos e inspección) reproduce en lo sustancial el régimen de notificación y de control de variables urbanas fundamentales de la LOOU. Su principal defecto es que remite a la LOPGOT derogada en lugar de a la LOOU.",
+  "Los problemas más graves se concentran en el régimen sancionatorio (Título XXIII), las tasas (Título XII) y la organización del Servicio de Inspección de Obras (Título X).",
+  "Los artículos resaltados en el archivo de trabajo ({lista_resaltados}) requieren ajuste.",
+  "Los artículos calificados \"Contrario a ley nacional\" ({lista_C}) no deberían aprobarse en su redacción actual, porque expondrían los actos dictados con base en ellos a nulidad en sede contencioso-administrativa."
+ ],
+ "recomendaciones": [
+  "Sustituir todas las remisiones a la LOPGOT por la LOOU y la LOOT, y reescribir la exposición de motivos (arts. 2, 56, 67, 83 y 126).",
+  "Reformular o suprimir los artículos calificados \"Contrario a ley nacional\", empezando por los de mayor riesgo de nulidad: 163 (expropiación), 5 (acceso a viviendas), 275 (suspensión de solicitudes), 280 (exoneraciones) y 266-270 (multas indeterminadas y doble sanción).",
+  "Reexpresar tasas y multas en la unidad de medida de la LOCAPTEM, y separar el art. 138 en tres partes: tasas urbanísticas, tasas viales y sanciones.",
+  "Unificar el régimen sancionatorio en el Título XXIII, con un procedimiento común y una escala de multas con mínimo, máximo y criterios de graduación.",
+  "Reorganizar el Servicio de Inspección de Obras como unidad desconcentrada sujeta a la Ordenanza de Presupuesto, a la unidad del tesoro y a la ley de contrataciones públicas. El Jefe Administrativo debe ser un funcionario (art. 124).",
+  "Actualizar las leyes citadas (Transporte Terrestre, Bosques, Simplificación de Trámites) y usar fórmulas genéricas para los órganos nacionales.",
+  "Incorporar las materias omitidas: accesibilidad, gestión de riesgos, prevención de incendios y una disposición transitoria.",
+  "Hacer una revisión integral de técnica legislativa: remisiones internas, numeración de títulos, duplicados y fecha de la ordenanza derogada."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "chrome-devtools-mcp": {
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--categoryExtensions",
+        "--no-usage-statistics",
+        "--no-performance-crux"
+      ],
+      "command": "npx.cmd",
+      "disabled": false
+    },
+    "google-workspace": {
+      "args": [
+        "{{USERPROFILE}}\\.gemini\\extensions\\google-workspace\\dist\\index.js"
+      ],
+      "command": "node"
+    },
+    "notebooklm": {
+      "args": [
+        "-y",
+        "notebooklm-mcp"
+      ],
+      "command": "npx.cmd",
+      "disabled": false
+    },
+    "flow": {
+      "args": [
+        "{{USERPROFILE}}\\flow-mcp\\dist\\index.js"
+      ],
+      "command": "node",
+      "disabled": false
+    }
+  }
+}

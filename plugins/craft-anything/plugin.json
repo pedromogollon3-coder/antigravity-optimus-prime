@@ -1,0 +1,14 @@
+{
+  "name": "craft-anything",
+  "displayName": "Craft Anything",
+  "version": "0.7.0",
+  "description": "ArtCraft's pure-Rust clean-room and deep software inspection workbench integrated as an Antigravity team partner: study websites, apps, games, and shipped binaries with evidence-backed MCP tools, build with Antigravity, and verify parity.",
+  "logo": "assets/logo.png",
+  "homepage": "https://getartcraft.com/apps/craft-anything",
+  "repository": "https://github.com/storytold/craft-anything",
+  "suggestedPrompts": [
+    "Estudia un sitio web con Craft Anything en modo Clean Room y recréalo conmigo verificando paridad en 3 anchos",
+    "Haz triage de un binario, APK o app Electron con Craft Anything y registra hallazgos con evidencia",
+    "Muestra el estado de Craft Anything (modo Clean Room/Deep, motores y proyectos abiertos)"
+  ]
+}

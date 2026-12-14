@@ -1,0 +1,1706 @@
+{
+ "1": {
+  "cal": "R",
+  "norma": "CRBV art. 178; LOPPM (G.O. Ext. 6.015, 28/12/2010) art. 56; Código Civil; Plan de la Nación vigente",
+  "obs": "La base competencial (art. 178 CRBV) es correcta. Hay que cotejar la cita \"art. 88 ord. 12 LOPPM\" con la reforma de 2010. La \"Ley del Plan de la Patria 2013-2019\" ya venció. Las \"Salas de Batalla Social\" no tienen base en ley orgánica del Poder Popular. Verificar la pertinencia de la cita del art. 700 del Código Civil.",
+  "prop": "Sustituir la referencia al Plan 2013-2019 por \"el Plan de Desarrollo Económico y Social de la Nación vigente\". Citar el art. 56 de la LOPPM (competencias propias en ordenación urbanística). Suprimir \"Salas de Batalla Social\" o remitir a \"las instancias del Poder Popular reconocidas por la ley\"."
+ },
+ "2": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); LOOT (G.O. Ext. 3.238, 11/08/1983); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007); Normas Sanitarias para Proyecto, Construcción... de Edificaciones (G.O. Ext. 4.044, 1988); Normas COVENIN",
+  "obs": "Remite a la Ley Orgánica para la Planificación y Gestión de la Ordenación del Territorio (LOPGOT), derogada en 2007. Dice \"Normas CONVENIN\" (debe decir COVENIN). Omite leyes nacionales aplicables: LOOU, LOOT, Ley de Aguas, Ley de Bosques, Ley de Gestión de Riesgos y Ley para las Personas con Discapacidad (accesibilidad).",
+  "prop": "Sustituir \"Ley Orgánica para la Planificación y Gestión de la Ordenación del Territorio\" por \"Ley Orgánica de Ordenación Urbanística y Ley Orgánica para la Ordenación del Territorio\". Corregir \"COVENIN\" y añadir \"las normas técnicas de accesibilidad, de protección contra incendios y sismorresistentes\"."
+ },
+ "3": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010) (atribuciones del Alcalde: potestad reglamentaria y organización)",
+  "obs": "Fija en la ordenanza la estructura interna de la Dirección, lo que resta flexibilidad organizativa al Alcalde. Además, atribuye a la Dirección la finalidad de \"reglamentar\" la acción urbanística, y la potestad reglamentaria corresponde al Alcalde.",
+  "prop": "Sustituir \"reglamentar\" por \"controlar y fiscalizar\". Remitir la estructura interna al reglamento orgánico que dicte el Alcalde."
+ },
+ "4": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (paralización); LOPA (G.O. Ext. 2.818, 01/07/1981) art. 18 (motivación)",
+  "obs": "La paralización por alto riesgo es una medida preventiva admisible. Debe constar en un acto motivado y notificado, y abrir inmediatamente el procedimiento correspondiente.",
+  "prop": "Añadir: \"mediante acto motivado que se notificará al interesado, con apertura del procedimiento administrativo correspondiente\"."
+ },
+ "5": {
+  "cal": "C",
+  "norma": "CRBV art. 47 (inviolabilidad del hogar); art. 49 (debido proceso)",
+  "obs": "Concede a los funcionarios \"libre acceso\" a edificaciones \"en ejecución o no-ejecución\" y a locales comerciales. Respecto de viviendas habitadas, eso choca con la inviolabilidad del hogar doméstico: el allanamiento requiere orden judicial, salvo para impedir un delito.",
+  "prop": "Limitar el acceso a las obras en ejecución y a los locales abiertos al público durante su horario. Para viviendas habitadas, exigir el consentimiento del ocupante o una orden judicial."
+ },
+ "6": {
+  "cal": "O",
+  "norma": "CRBV art. 60; LOPA (G.O. Ext. 2.818, 01/07/1981) art. 3",
+  "obs": "\"Derecho pleno de solicitar al ciudadano cualquier documentación\" es una potestad demasiado amplia.",
+  "prop": "Limitarla a \"la documentación relacionada con la obra objeto de la inspección\"."
+ },
+ "7": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (inspección urbanística)",
+  "obs": "Conforme al deber municipal de inspección.",
+  "prop": ""
+ },
+ "8": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (inspección urbanística)",
+  "obs": "Conforme al deber municipal de inspección.",
+  "prop": ""
+ },
+ "9": {
+  "cal": "R",
+  "norma": "CRBV arts. 49.6 y 156.32 (reserva legal en materia penal)",
+  "obs": "Menciona \"disposiciones administrativas y penales contenidas en esta Ordenanza\". Una ordenanza no puede tipificar delitos ni establecer penas.",
+  "prop": "Suprimir \"y penales\" y escribir: \"sin perjuicio de la responsabilidad penal establecida en las leyes nacionales\"."
+ },
+ "10": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Repite el objeto ya fijado en el art. 1 (técnica legislativa).",
+  "prop": "Fusionar con el art. 1 o suprimir."
+ },
+ "11": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Objeto y deber general de cumplir los trámites. Concuerda con el régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "12": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones y trámites coherentes con las figuras de la LOOU: consulta preliminar, constancia de variables urbanas fundamentales y terminación de obra.",
+  "prop": ""
+ },
+ "13": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones y trámites coherentes con las figuras de la LOOU: consulta preliminar, constancia de variables urbanas fundamentales y terminación de obra.",
+  "prop": ""
+ },
+ "14": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones y trámites coherentes con las figuras de la LOOU: consulta preliminar, constancia de variables urbanas fundamentales y terminación de obra.",
+  "prop": ""
+ },
+ "15": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014); LOPA (G.O. Ext. 2.818, 01/07/1981)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original.",
+  "prop": ""
+ },
+ "16": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones y trámites coherentes con las figuras de la LOOU: consulta preliminar, constancia de variables urbanas fundamentales y terminación de obra.",
+  "prop": ""
+ },
+ "17": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014); LOOT (G.O. Ext. 3.238, 11/08/1983); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original. Exigir planos \"no realizados en Autocad\" es anacrónico. Actualizar la denominación del \"Ministerio del Poder Popular para el Ambiente\" por una fórmula genérica: \"el ministerio con competencia en materia ambiental\".",
+  "prop": "Suprimir la exclusión de planos en Autocad y actualizar la denominación del ministerio."
+ },
+ "18": {
+  "cal": "O",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Bosques (G.O. 40.222, 06/08/2013)",
+  "obs": "Las obras preliminares (deforestación parcial) requieren autorización ambiental nacional, como bien se indica. Actualizar la denominación del \"Ministerio del Poder Popular para el Ambiente\" por una fórmula genérica: \"el ministerio con competencia en materia ambiental\".",
+  "prop": ""
+ },
+ "19": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "La remisión al \"Artículo 54\" es errónea: la constancia de ajuste se regula en el art. 67.",
+  "prop": "Corregir la remisión al art. 67."
+ },
+ "20": {
+  "cal": "R",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014); LOOU (G.O. 33.868, 16/12/1987); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original. El numeral 26 exige una fianza del 10 % del valor de la obra con base en el Decreto Municipal N° 07/1996: una carga no prevista en la LOOU, apoyada en un decreto que hay que verificar. El Estudio de Impacto Ambiental lo exige la autoridad ambiental nacional.",
+  "prop": "Revisar la fianza del numeral 26 (justificación, monto y base legal) y eliminar los recaudos duplicados."
+ },
+ "21": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Dice \"Obra Nueva de Edificación\" donde debe decir \"Obra Nueva de Urbanización\".",
+  "prop": "Corregir."
+ },
+ "22": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Anexos y certificado de terminación de urbanizaciones: conformes con la LOOU.",
+  "prop": ""
+ },
+ "23": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Anexos y certificado de terminación de urbanizaciones: conformes con la LOOU.",
+  "prop": ""
+ },
+ "24": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Anexos y certificado de terminación de urbanizaciones: conformes con la LOOU.",
+  "prop": ""
+ },
+ "25": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "La remisión al \"artículo 29\" parece errónea: la constancia de admisión está en el art. 27.",
+  "prop": "Verificar y corregir la remisión."
+ },
+ "26": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (cesión de áreas y obras); Ley de Registros y del Notariado (G.O. Ext. 6.668, 16/12/2021)",
+  "obs": "Conforme a la obligación legal de ceder al Municipio las áreas y obras de dominio público.",
+  "prop": ""
+ },
+ "27": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (cesión de áreas y obras); Ley de Registros y del Notariado (G.O. Ext. 6.668, 16/12/2021)",
+  "obs": "Conforme a la obligación legal de ceder al Municipio las áreas y obras de dominio público.",
+  "prop": ""
+ },
+ "28": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "El plazo de 6 meses y la recepción tácita son una regulación municipal válida. Conviene precisar quién levanta el acta de recepción tácita.",
+  "prop": ""
+ },
+ "29": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "La remisión al \"Artículo 19\" es errónea: el procedimiento de cesión está en el art. 27.",
+  "prop": "Corregir la remisión al art. 27."
+ },
+ "30": {
+  "cal": "R",
+  "norma": "Ley de Expropiación por Causa de Utilidad Pública o Social (G.O. 37.475, 01/07/2002); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Para una urbanización no cedida propone usar la Ley de Expropiación. La cesión es una obligación legal gratuita del urbanizador y su cumplimiento se exige por la vía administrativa o judicial. La expropiación implica justa indemnización (art. 115 CRBV), lo que la hace inadecuada aquí.",
+  "prop": "Redactar: \"el Municipio exigirá el cumplimiento de la obligación de cesión por las vías administrativas y judiciales correspondientes\"."
+ },
+ "31": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones de modificación urbana coherentes con la LOOU.",
+  "prop": ""
+ },
+ "32": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones de modificación urbana coherentes con la LOOU.",
+  "prop": ""
+ },
+ "33": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones de modificación urbana coherentes con la LOOU.",
+  "prop": ""
+ },
+ "34": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones de modificación urbana coherentes con la LOOU.",
+  "prop": ""
+ },
+ "35": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 46 (prohibición de cambios de zonificación aislados)",
+  "obs": "Integrar parcelas de distinta zonificación equivale a un cambio de zonificación. Solo puede hacerse mediante la reforma del plan o de la ordenanza de zonificación, con su procedimiento y consulta pública, y no por aprobación puntual de la \"Cámara\".",
+  "prop": "Remitir al procedimiento de modificación del Plan de Desarrollo Urbano Local o de la Ordenanza de Zonificación."
+ },
+ "36": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones de modificación urbana coherentes con la LOOU.",
+  "prop": ""
+ },
+ "37": {
+  "cal": "A",
+  "norma": "CRBV art. 70; Ley Orgánica de los Consejos Comunales (G.O. 39.335, 28/12/2009); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "La sustitución de áreas de equipamiento con aval comunitario es coherente con la protección legal de estas áreas.",
+  "prop": ""
+ },
+ "38": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definiciones de modificación urbana coherentes con la LOOU.",
+  "prop": ""
+ },
+ "39": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014); Ley Orgánica de los Consejos Comunales (G.O. 39.335, 28/12/2009)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original. La \"carta de conformidad\" del consejo comunal duplica el acta de asamblea que exige el art. 37.",
+  "prop": "Unificar con el art. 37 (acta de asamblea de ciudadanos)."
+ },
+ "40": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "41": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "42": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original.",
+  "prop": ""
+ },
+ "43": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "44": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original.",
+  "prop": ""
+ },
+ "45": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "46": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original.",
+  "prop": ""
+ },
+ "47": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "48": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "49": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original.",
+  "prop": ""
+ },
+ "50": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "51": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014); Normas Sanitarias para Proyecto, Construcción... de Edificaciones (G.O. Ext. 4.044, 1988)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original. Dice \"Proyecto de Educación\" donde debe decir \"de Edificación\". La constancia de habitabilidad sanitaria la emite la autoridad sanitaria.",
+  "prop": "Corregir \"Educación\" por \"Edificación\"."
+ },
+ "52": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "53": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Trámites de edificación conformes al régimen de notificación de la LOOU.",
+  "prop": ""
+ },
+ "54": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original.",
+  "prop": ""
+ },
+ "55": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Definición de desarrollo de conjunto conforme a la LOOU.",
+  "prop": ""
+ },
+ "56": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Remite a la \"Ley Orgánica que rige la materia de Planificación y Gestión de Ordenación del Territorio\" (LOPGOT), que fue derogada.",
+  "prop": "Sustituir por \"la Ley Orgánica de Ordenación Urbanística y la Ley Orgánica para la Ordenación del Territorio\"."
+ },
+ "57": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "La remisión al \"Artículo 56\" es errónea: la constancia está en el art. 67.",
+  "prop": "Corregir."
+ },
+ "58": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original. Verificar la remisión al \"artículo 18\".",
+  "prop": ""
+ },
+ "59": {
+  "cal": "R",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981); CRBV art. 21 (igualdad)",
+  "obs": "Permite eximir \"de los documentos o requisitos\" de la ordenanza. Los requisitos que exigen las leyes nacionales no pueden dispensarse, y una dispensa discrecional sin criterios afecta la igualdad.",
+  "prop": "Limitar la dispensa a los requisitos que establece la propia ordenanza, con criterios objetivos tasados."
+ },
+ "60": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) art. 50",
+  "obs": "Reproduce el art. 50 de la LOPA (subsanación en 15 días), lo cual es correcto. La remisión al \"Artículo 48\" es errónea.",
+  "prop": "Corregir la remisión."
+ },
+ "61": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); LOPA (G.O. Ext. 2.818, 01/07/1981) art. 5",
+  "obs": "Plazos de respuesta (60 y 15 días hábiles): regulación municipal válida.",
+  "prop": ""
+ },
+ "62": {
+  "cal": "A",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) arts. 91, 94 y 95",
+  "obs": "Recursos de reconsideración y jerárquico conformes con la LOPA. Los plazos de decisión son más breves que los legales, lo que favorece al administrado.",
+  "prop": ""
+ },
+ "63": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "64": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) art. 50",
+  "obs": "Conforme con la LOPA. La remisión al \"Artículo 53 y siguiente\" es errónea.",
+  "prop": "Corregir la remisión."
+ },
+ "65": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Conforme con la LOOU: en edificaciones basta la notificación; en urbanizaciones se requiere la constancia. Corregir la remisión al \"Artículo 53\" (debe ser el 67).",
+  "prop": "Corregir la remisión."
+ },
+ "66": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Designación del inspector municipal conforme a la LOOU.",
+  "prop": ""
+ },
+ "67": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) arts. 86 y 87 (variables urbanas fundamentales); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Remite a los arts. 147 y 148 de la LOPGOT, que está derogada. Las variables urbanas fundamentales están en los arts. 86 (urbanizaciones) y 87 (edificaciones) de la LOOU. Hay que contrastar los plazos (90 y 30 días continuos) con los de la LOOU, porque una ordenanza no puede ampliar los plazos legales.",
+  "prop": "Sustituir la remisión por \"los artículos 86 y 87 de la Ley Orgánica de Ordenación Urbanística\" y ajustar los plazos a esa ley."
+ },
+ "68": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) art. 50; LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "La remisión al \"artículo 49\" es errónea. La paralización automática ante una segunda objeción debe ser motivada.",
+  "prop": "Corregir la remisión y exigir un acto motivado."
+ },
+ "69": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Conformes al régimen de control de variables urbanas fundamentales de la LOOU (incluida la prohibición de objetar materias ajenas a ellas).",
+  "prop": ""
+ },
+ "70": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Conformes al régimen de control de variables urbanas fundamentales de la LOOU (incluida la prohibición de objetar materias ajenas a ellas).",
+  "prop": ""
+ },
+ "71": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Conformes al régimen de control de variables urbanas fundamentales de la LOOU (incluida la prohibición de objetar materias ajenas a ellas).",
+  "prop": ""
+ },
+ "72": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Conformes al régimen de control de variables urbanas fundamentales de la LOOU (incluida la prohibición de objetar materias ajenas a ellas).",
+  "prop": ""
+ },
+ "73": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) arts. 42, 91 y 95",
+  "obs": "Errata \"treinta (15) días\". Mezcla días continuos y hábiles: la LOPA computa por días hábiles salvo disposición en contrario.",
+  "prop": "Unificar: \"quince (15) días hábiles\"."
+ },
+ "74": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Conformes al régimen de control de variables urbanas fundamentales de la LOOU (incluida la prohibición de objetar materias ajenas a ellas).",
+  "prop": ""
+ },
+ "75": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Plazo de 10 días para el certificado: conforme. Remisiones erróneas: \"artículos 16 y 36\" (deben ser 25 y 51) y \"24 y 50\".",
+  "prop": "Corregir las remisiones."
+ },
+ "76": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Profesionales responsables y profesional residente: conforme con la Ley de Ejercicio de la Ingeniería y la LOOU.",
+  "prop": ""
+ },
+ "77": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Profesionales responsables y profesional residente: conforme con la Ley de Ejercicio de la Ingeniería y la LOOU.",
+  "prop": ""
+ },
+ "78": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Profesionales responsables y profesional residente: conforme con la Ley de Ejercicio de la Ingeniería y la LOOU.",
+  "prop": ""
+ },
+ "79": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Profesionales responsables y profesional residente: conforme con la Ley de Ejercicio de la Ingeniería y la LOOU.",
+  "prop": ""
+ },
+ "80": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Profesionales responsables y profesional residente: conforme con la Ley de Ejercicio de la Ingeniería y la LOOU.",
+  "prop": ""
+ },
+ "81": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Profesionales responsables y profesional residente: conforme con la Ley de Ejercicio de la Ingeniería y la LOOU.",
+  "prop": ""
+ },
+ "82": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Profesionales responsables y profesional residente: conforme con la Ley de Ejercicio de la Ingeniería y la LOOU.",
+  "prop": ""
+ },
+ "83": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Remite a los arts. 151 y 152 de la LOPGOT, que está derogada.",
+  "prop": "Sustituir por \"las disposiciones de la Ley Orgánica de Ordenación Urbanística\"."
+ },
+ "84": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (tasa de inspección)",
+  "obs": "Remite correctamente a la LOOU como fundamento de la tasa de inspección (verificar el número de artículo citado).",
+  "prop": ""
+ },
+ "85": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010); LOAFSP (verificar última reforma) (unidad del tesoro); LOAP (servicios desconcentrados)",
+  "obs": "Crea un \"servicio sin personalidad jurídica\" dirigido conjuntamente por el Alcalde y la Dirección, con fondos y cuentas propias (arts. 119-128). Un servicio desconcentrado con gestión financiera propia debe crearse con las formalidades de ley, y sus ingresos (tasas) son ingresos municipales sujetos a la unidad del tesoro.",
+  "prop": "Definirlo como servicio desconcentrado dependiente del Alcalde y sujetar sus ingresos y gastos a la Ordenanza de Presupuesto."
+ },
+ "86": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "87": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "88": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "89": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "90": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "91": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.)",
+  "obs": "El registro de elegibles es útil, pero la contratación de inspectores (servicios profesionales) está sujeta a la ley de contrataciones públicas.",
+  "prop": "Añadir: \"conforme a la normativa nacional de contrataciones públicas\"."
+ },
+ "92": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "93": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "94": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "95": {
+  "cal": "A",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010) (control del Concejo)",
+  "obs": "Rendición de cuentas al Concejo: correcto.",
+  "prop": ""
+ },
+ "96": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "97": {
+  "cal": "R",
+  "norma": "Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.)",
+  "obs": "Somete la contratación a las \"ordenanzas y otras normas municipales\". La contratación pública se rige por la ley nacional.",
+  "prop": "Remitir a la ley nacional de contrataciones públicas."
+ },
+ "98": {
+  "cal": "O",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Errata \"otras obras especialidades\".",
+  "prop": "Corregir."
+ },
+ "99": {
+  "cal": "O",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958); CRBV art. 49",
+  "obs": "La multa al inspector debería tener naturaleza contractual (cláusula penal) y no sancionatoria. La remisión al CIV es correcta.",
+  "prop": "Trasladar la penalidad al contrato."
+ },
+ "100": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "101": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "102": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "103": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "104": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "105": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); LOPA (G.O. Ext. 2.818, 01/07/1981)",
+  "obs": "Conforme. El plazo para decidir la reconsideración (\"quince días\") no indica si son hábiles.",
+  "prop": "Precisar \"días hábiles\"."
+ },
+ "106": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (tasa de inspección)",
+  "obs": "La tasa de inspección y su pago fraccionado tienen fundamento en la LOOU.",
+  "prop": ""
+ },
+ "107": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (tasa de inspección)",
+  "obs": "La tasa de inspección y su pago fraccionado tienen fundamento en la LOOU.",
+  "prop": ""
+ },
+ "108": {
+  "cal": "O",
+  "norma": "Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.); LOAFSP (verificar última reforma)",
+  "obs": "Fijar los honorarios mínimos según una resolución gremial del CIV compromete el presupuesto. Debe prevalecer el tabulador municipal con disponibilidad presupuestaria.",
+  "prop": ""
+ },
+ "109": {
+  "cal": "A",
+  "norma": "Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.)",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "110": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "111": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "112": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "113": {
+  "cal": "A",
+  "norma": "CRBV art. 140",
+  "obs": "Responsabilidad patrimonial del Municipio: conforme.",
+  "prop": ""
+ },
+ "114": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Inspección de obras conforme a la LOOU (que cita correctamente en sus arts. 86 y 87).",
+  "prop": ""
+ },
+ "115": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 46",
+  "obs": "Reproduce correctamente la nulidad absoluta de los cambios de zonificación aislados.",
+  "prop": ""
+ },
+ "116": {
+  "cal": "A",
+  "norma": "LOCGRSNCF (verificar última reforma); Ley del Estatuto de la Función Pública (G.O. 37.522, 06/09/2002)",
+  "obs": "Conforme. Errata: \"funcionamiento\" por \"funcionario\".",
+  "prop": "Corregir la errata."
+ },
+ "117": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Ejercicio ilegal y remisión al CIV: conforme con la ley especial.",
+  "prop": ""
+ },
+ "118": {
+  "cal": "A",
+  "norma": "Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Ejercicio ilegal y remisión al CIV: conforme con la ley especial.",
+  "prop": ""
+ },
+ "119": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010); LOAFSP (verificar última reforma); Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.); LOCGRSNCF (verificar última reforma)",
+  "obs": "Dirección bicéfala (\"Alcalde y Dirección, directores en conjunto\"), administración \"autónoma\" de recursos, umbrales en UT y contabilidad propia. Choca con la unidad del tesoro, la ley de contrataciones y el sistema de control fiscal.",
+  "prop": "Simplificar: el SIO como unidad de la Dirección de Desarrollo Urbano, con ejecución presupuestaria ordinaria y umbrales de contratación según la ley nacional."
+ },
+ "120": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010); LOAFSP (verificar última reforma); Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.); LOCGRSNCF (verificar última reforma)",
+  "obs": "Dirección bicéfala (\"Alcalde y Dirección, directores en conjunto\"), administración \"autónoma\" de recursos, umbrales en UT y contabilidad propia. Choca con la unidad del tesoro, la ley de contrataciones y el sistema de control fiscal.",
+  "prop": "Simplificar: el SIO como unidad de la Dirección de Desarrollo Urbano, con ejecución presupuestaria ordinaria y umbrales de contratación según la ley nacional."
+ },
+ "121": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010); LOAFSP (verificar última reforma); Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.); LOCGRSNCF (verificar última reforma)",
+  "obs": "Dirección bicéfala (\"Alcalde y Dirección, directores en conjunto\"), administración \"autónoma\" de recursos, umbrales en UT y contabilidad propia. Choca con la unidad del tesoro, la ley de contrataciones y el sistema de control fiscal.",
+  "prop": "Simplificar: el SIO como unidad de la Dirección de Desarrollo Urbano, con ejecución presupuestaria ordinaria y umbrales de contratación según la ley nacional."
+ },
+ "122": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010); LOAFSP (verificar última reforma); Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.); LOCGRSNCF (verificar última reforma)",
+  "obs": "Dirección bicéfala (\"Alcalde y Dirección, directores en conjunto\"), administración \"autónoma\" de recursos, umbrales en UT y contabilidad propia. Choca con la unidad del tesoro, la ley de contrataciones y el sistema de control fiscal.",
+  "prop": "Simplificar: el SIO como unidad de la Dirección de Desarrollo Urbano, con ejecución presupuestaria ordinaria y umbrales de contratación según la ley nacional."
+ },
+ "123": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010); LOAFSP (verificar última reforma); Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.); LOCGRSNCF (verificar última reforma)",
+  "obs": "Dirección bicéfala (\"Alcalde y Dirección, directores en conjunto\"), administración \"autónoma\" de recursos, umbrales en UT y contabilidad propia. Choca con la unidad del tesoro, la ley de contrataciones y el sistema de control fiscal.",
+  "prop": "Simplificar: el SIO como unidad de la Dirección de Desarrollo Urbano, con ejecución presupuestaria ordinaria y umbrales de contratación según la ley nacional."
+ },
+ "124": {
+  "cal": "C",
+  "norma": "Ley del Estatuto de la Función Pública (G.O. 37.522, 06/09/2002) (prohibición de contratar personal para funciones de cargos de carrera)",
+  "obs": "Vincula al Jefe Administrativo mediante un \"contrato de servicios profesionales\" para funciones permanentes de administración de fondos públicos. Esto es contrario a la LEFP.",
+  "prop": "El Jefe Administrativo debe ser un funcionario de la Alcaldía."
+ },
+ "125": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010); LOAFSP (verificar última reforma); Decreto-Ley de Contrataciones Públicas (2014, verificar G.O.); LOCGRSNCF (verificar última reforma)",
+  "obs": "Dirección bicéfala (\"Alcalde y Dirección, directores en conjunto\"), administración \"autónoma\" de recursos, umbrales en UT y contabilidad propia. Choca con la unidad del tesoro, la ley de contrataciones y el sistema de control fiscal.",
+  "prop": "Simplificar: el SIO como unidad de la Dirección de Desarrollo Urbano, con ejecución presupuestaria ordinaria y umbrales de contratación según la ley nacional."
+ },
+ "126": {
+  "cal": "R",
+  "norma": "LOAFSP (verificar última reforma) (unidad del tesoro); LOPPM (G.O. Ext. 6.015, 28/12/2010); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Fondos propios depositados en cuentas del servicio. El art. 126 remite además a la LOPGOT (derogada).",
+  "prop": "Los ingresos por la tasa entran al Tesoro Municipal. Suprimir la remisión a la LOPGOT."
+ },
+ "127": {
+  "cal": "R",
+  "norma": "LOAFSP (verificar última reforma) (unidad del tesoro); LOPPM (G.O. Ext. 6.015, 28/12/2010); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Fondos propios depositados en cuentas del servicio. El art. 126 remite además a la LOPGOT (derogada).",
+  "prop": "Los ingresos por la tasa entran al Tesoro Municipal. Suprimir la remisión a la LOPGOT."
+ },
+ "128": {
+  "cal": "R",
+  "norma": "LOAFSP (verificar última reforma) (unidad del tesoro); LOPPM (G.O. Ext. 6.015, 28/12/2010); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Fondos propios depositados en cuentas del servicio. El art. 126 remite además a la LOPGOT (derogada).",
+  "prop": "Los ingresos por la tasa entran al Tesoro Municipal. Suprimir la remisión a la LOPGOT."
+ },
+ "129": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) art. 59; Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Exige el documento de propiedad para obtener copias. El interesado tiene derecho de acceso al expediente (LOPA art. 59). Remite a otra ordenanza de tasas, lo que puede duplicar el art. 136.",
+  "prop": "Armonizar con el art. 136 y con el derecho de acceso."
+ },
+ "130": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "\"Permiso Clase C\" es una categoría que la ordenanza no define y que no existe en la LOOU, cuyo régimen es de notificación.",
+  "prop": "Definir la categoría o reconducirla a la \"refacción\" del art. 52."
+ },
+ "131": {
+  "cal": "R",
+  "norma": "Ley Orgánica de los Consejos Comunales (G.O. 39.335, 28/12/2009); Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014); LOPPM (G.O. Ext. 6.015, 28/12/2010) (bienes de dominio público y ejidos)",
+  "obs": "(Resaltado en el Word.) Exige cartas aval de la comuna y del consejo comunal como requisito. La ley no da a estas instancias potestad de autorizar, y el requisito puede ser una barrera de acceso. Exigir registro mercantil a un kiosquero es desproporcionado. El uso del espacio público se instrumenta por concesión o permiso del Alcalde: la Sindicatura no \"otorga\" contratos de arrendamiento.",
+  "prop": "Convertir el aval en una \"opinión consultiva\" no vinculante. Suprimir el registro mercantil para personas naturales. Sustituir \"contrato de arrendamiento otorgado por la Sindicatura\" por \"permiso o concesión de uso del espacio público otorgado por el Alcalde\"."
+ },
+ "132": {
+  "cal": "O",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Bosques (G.O. 40.222, 06/08/2013); Decreto-Ley de Simplificación de Trámites Administrativos (G.O. 40.549, 26/11/2014)",
+  "obs": "Lista de recaudos. Revisar a la luz del Decreto-Ley de Simplificación de Trámites: no exigir documentos que ya están en poder de la Administración municipal (solvencias municipales, constancias que emite la propia Dirección) ni copias certificadas cuando basta la simple con vista del original. Actualizar la denominación del \"Ministerio del Poder Popular para el Ambiente\" por una fórmula genérica: \"el ministerio con competencia en materia ambiental\".",
+  "prop": ""
+ },
+ "133": {
+  "cal": "R",
+  "norma": "CRBV art. 140 (responsabilidad patrimonial del Estado)",
+  "obs": "Exige una \"carta notariada exonerando a la División de Ingeniería de toda responsabilidad\". La responsabilidad patrimonial de la Administración es de rango constitucional y no se renuncia por declaración del particular.",
+  "prop": "Suprimir la carta de exoneración y sustituirla por una declaración jurada del propietario sobre el estado del inmueble."
+ },
+ "134": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "135": {
+  "cal": "A",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010)",
+  "obs": "El pago previo de la tasa como condición del servicio es conforme.",
+  "prop": ""
+ },
+ "136": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "137": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "138": {
+  "cal": "C",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008); CRBV arts. 50 y 316",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse. Además: (a) mezcla en un solo artículo tablas duplicadas, tasas de vialidad y transporte y el régimen de sanciones de los arts. 248-261; (b) cobra tasas como porcentaje del \"valor de la obra\", que es una base imponible propia de un impuesto y no de una tasa (la tasa debe guardar relación con el costo del servicio); (c) establece permisos y tasas de \"entrada al Municipio\" para rutas suburbanas e interurbanas, cuya regulación no es municipal (Ley de Transporte Terrestre) y que afectan el libre tránsito.",
+  "prop": "Dividir el artículo en tasas de urbanismo, tasas de vialidad y sanciones (estas van al Título XXIII). Fijar tasas por servicio con importe determinado. Suprimir las tasas sobre rutas interurbanas."
+ },
+ "139": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "140": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "141": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "142": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "143": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "144": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "145": {
+  "cal": "O",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020); LOPPM (G.O. Ext. 6.015, 28/12/2010)",
+  "obs": "Repite la exención del art. 138. La redacción es defectuosa (\"que los únicos organismos...\").",
+  "prop": "Redactar la exención de forma general (entes prestadores de servicios públicos) y en un solo artículo."
+ },
+ "146": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "147": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "148": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "149": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); LOPPM (G.O. Ext. 6.015, 28/12/2010) (tasas)",
+  "obs": "Tasas expresadas en Unidades Tributarias (UT). El COT 2020 reserva la UT a la determinación de tributos nacionales, y la LOCAPTEM fija como unidad de medida de los tributos estadales y municipales el tipo de cambio oficial de la moneda de mayor valor publicado por el BCV. Las tasas deben reexpresarse.",
+  "prop": "Reexpresar todas las tasas en la unidad de medida que fija la LOCAPTEM (\"tipo de cambio oficial de la moneda de mayor valor publicado por el BCV\")."
+ },
+ "150": {
+  "cal": "R",
+  "norma": "Ley de Aguas (G.O. 38.595, 02/01/2007) (zonas protectoras de cuerpos de agua); Ley de Bosques (G.O. 40.222, 06/08/2013); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Fija una franja libre \"no menor de 6 m\" junto a las quebradas y permite reducirla. Las zonas protectoras de cuerpos de agua las fija la ley nacional y la ordenanza no puede establecer una franja menor. Hay que verificar el ancho legal aplicable en la Ley de Aguas. Actualizar la denominación del \"Ministerio del Poder Popular para el Ambiente\" por una fórmula genérica: \"el ministerio con competencia en materia ambiental\".",
+  "prop": "Remitir a \"las zonas protectoras establecidas en la Ley de Aguas y demás normativa ambiental\". Suprimir la posibilidad de reducirlas por acto municipal."
+ },
+ "151": {
+  "cal": "R",
+  "norma": "Ley de Aguas (G.O. 38.595, 02/01/2007) (zonas protectoras de cuerpos de agua); Ley de Bosques (G.O. 40.222, 06/08/2013); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Fija una franja libre \"no menor de 6 m\" junto a las quebradas y permite reducirla. Las zonas protectoras de cuerpos de agua las fija la ley nacional y la ordenanza no puede establecer una franja menor. Hay que verificar el ancho legal aplicable en la Ley de Aguas. Actualizar la denominación del \"Ministerio del Poder Popular para el Ambiente\" por una fórmula genérica: \"el ministerio con competencia en materia ambiental\".",
+  "prop": "Remitir a \"las zonas protectoras establecidas en la Ley de Aguas y demás normativa ambiental\". Suprimir la posibilidad de reducirlas por acto municipal."
+ },
+ "152": {
+  "cal": "O",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); normas de equipamiento urbano",
+  "obs": "El estándar mínimo del 10 % de áreas recreativas es coherente con las normas de equipamiento. Las modificaciones deben seguir el procedimiento del plan urbano, y no un informe ministerial con autorización del Concejo.",
+  "prop": ""
+ },
+ "153": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "154": {
+  "cal": "O",
+  "norma": "Ley de Aguas (G.O. 38.595, 02/01/2007); LOPPM (G.O. Ext. 6.015, 28/12/2010)",
+  "obs": "La comisión permanente del Concejo no puede dar \"visto bueno\" a actos administrativos: su función es deliberante y de control.",
+  "prop": "Suprimir la intervención de la comisión del Concejo en el trámite individual."
+ },
+ "155": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "156": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008)",
+  "obs": "Secciones viales y aceras: materia propia municipal, coherente con las normas de vialidad urbana. Verificar la compatibilidad con la Ordenanza de Zonificación.",
+  "prop": ""
+ },
+ "157": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008)",
+  "obs": "Secciones viales y aceras: materia propia municipal, coherente con las normas de vialidad urbana. Verificar la compatibilidad con la Ordenanza de Zonificación.",
+  "prop": ""
+ },
+ "158": {
+  "cal": "R",
+  "norma": "Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008)",
+  "obs": "Remite a la \"Ley de Tránsito Terrestre\", que está derogada.",
+  "prop": "Sustituir por \"Ley de Transporte Terrestre\"."
+ },
+ "159": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008)",
+  "obs": "Secciones viales y aceras: materia propia municipal, coherente con las normas de vialidad urbana. Verificar la compatibilidad con la Ordenanza de Zonificación.",
+  "prop": ""
+ },
+ "160": {
+  "cal": "O",
+  "norma": "Ley de Aguas (G.O. 38.595, 02/01/2007); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Actualizar la denominación del \"Ministerio del Poder Popular para el Ambiente\" por una fórmula genérica: \"el ministerio con competencia en materia ambiental\".",
+  "prop": ""
+ },
+ "161": {
+  "cal": "O",
+  "norma": "Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008) (derecho de vía)",
+  "obs": "El retiro de 15 m en carreteras puede chocar con el derecho de vía de vías nacionales o estadales, que fija la autoridad competente.",
+  "prop": "Añadir: \"sin perjuicio del derecho de vía establecido por la autoridad nacional o estadal competente\"."
+ },
+ "162": {
+  "cal": "A",
+  "norma": "Ley de Expropiación por Causa de Utilidad Pública o Social (G.O. 37.475, 01/07/2002) art. 14",
+  "obs": "Las obras previstas en planes urbanísticos no requieren declaratoria previa de utilidad pública: conforme.",
+  "prop": ""
+ },
+ "163": {
+  "cal": "C",
+  "norma": "Ley de Expropiación por Causa de Utilidad Pública o Social (G.O. 37.475, 01/07/2002) (el decreto de expropiación corresponde a la máxima autoridad ejecutiva: el Alcalde)",
+  "obs": "Atribuye a la Dirección de Desarrollo Urbano dictar las \"resoluciones de expropiación\". El decreto expropiatorio municipal corresponde al Alcalde. Es un vicio de incompetencia manifiesta (LOPA art. 19.4).",
+  "prop": "Redactar: \"El Alcalde dictará el decreto de expropiación, previo informe técnico de la Dirección de Desarrollo Urbano\"."
+ },
+ "164": {
+  "cal": "A",
+  "norma": "Ley de Expropiación por Causa de Utilidad Pública o Social (G.O. 37.475, 01/07/2002)",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "165": {
+  "cal": "R",
+  "norma": "Ley de Expropiación por Causa de Utilidad Pública o Social (G.O. 37.475, 01/07/2002); Ley Orgánica de la Jurisdicción Contencioso Administrativa (G.O. 39.451, 22/06/2010)",
+  "obs": "Reproduce el arreglo amigable de la ley (conforme). Pero atribuye el juicio expropiatorio al Juez de Primera Instancia Civil con apelación ante la SPA-TSJ. La LOJCA (2010) atribuye las demandas de expropiación a la jurisdicción contencioso-administrativa. Además, una ordenanza no puede fijar competencias judiciales.",
+  "prop": "Suprimir la regulación de la competencia judicial y remitir al procedimiento judicial de la Ley de Expropiación y la LOJCA."
+ },
+ "166": {
+  "cal": "A",
+  "norma": "Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Denuncia e inspección de edificaciones en riesgo: conforme.",
+  "prop": ""
+ },
+ "167": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "La Administración no \"ordena\" una inspección judicial: la solicita al tribunal. La demolición requiere un acto motivado y la audiencia del interesado.",
+  "prop": "Redactar: \"solicitará ante el tribunal competente una inspección judicial\"."
+ },
+ "168": {
+  "cal": "A",
+  "norma": "Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Denuncia e inspección de edificaciones en riesgo: conforme.",
+  "prop": ""
+ },
+ "169": {
+  "cal": "A",
+  "norma": "Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Denuncia e inspección de edificaciones en riesgo: conforme.",
+  "prop": ""
+ },
+ "170": {
+  "cal": "A",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) art. 80 (ejecución subsidiaria)",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "171": {
+  "cal": "O",
+  "norma": "CRBV",
+  "obs": "La responsabilidad civil y penal la determinan las leyes y los tribunales: la ordenanza solo puede advertirla.",
+  "prop": "Redactar: \"sin perjuicio de la responsabilidad civil y penal a que hubiere lugar\"."
+ },
+ "172": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981)",
+  "obs": "La remisión al \"artículo 66\" es errónea.",
+  "prop": "Corregir."
+ },
+ "173": {
+  "cal": "A",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) arts. 73-76",
+  "obs": "Notificación por cartel ante la imposibilidad de notificar personalmente: conforme.",
+  "prop": ""
+ },
+ "174": {
+  "cal": "A",
+  "norma": "Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Denuncia e inspección de edificaciones en riesgo: conforme.",
+  "prop": ""
+ },
+ "175": {
+  "cal": "C",
+  "norma": "CRBV art. 49.6 (legalidad sancionatoria)",
+  "obs": "Una multa \"que será calculada por la Dirección\" no está predeterminada en su cuantía, lo que vulnera el principio de legalidad de las sanciones.",
+  "prop": "Fijar la multa (mínimo y máximo, con criterios de graduación) en la propia ordenanza."
+ },
+ "176": {
+  "cal": "A",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981)",
+  "obs": "Conforme (aquí correctamente \"solicitar\").",
+  "prop": ""
+ },
+ "177": {
+  "cal": "A",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) arts. 94-95",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "178": {
+  "cal": "R",
+  "norma": "CRBV arts. 49 y 82; Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009); Decreto-Ley contra el Desalojo y la Desocupación Arbitraria de Viviendas (Decreto N° 8.190, 2011, verificar G.O.)",
+  "obs": "La demolición de viviendas ocupadas con un plazo de 7 días, o de inmediato, sin procedimiento, choca con el debido proceso y con el decreto-ley contra el desalojo arbitrario, que exige procedimiento previo y protección de los ocupantes. Ante un riesgo inminente procede una medida de emergencia, pero con desalojo preventivo y garantía de alojamiento. El \"aval\" de una comisión del Concejo no puede condicionar un acto ejecutivo.",
+  "prop": "Distinguir la emergencia (desalojo preventivo con apoyo de Protección Civil) de la demolición, que exige procedimiento y garantías. Remitir al decreto-ley contra el desalojo arbitrario."
+ },
+ "179": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "La caducidad por paralización de un año es una regulación municipal válida. Errata: \"taza\" por \"tasa\".",
+  "prop": "Corregir la errata."
+ },
+ "180": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981); CRBV art. 49",
+  "obs": "La paralización \"preventiva\" mientras se investiga requiere un acto motivado, proporcionalidad y apertura del procedimiento.",
+  "prop": "Añadir los requisitos de motivación y la duración máxima."
+ },
+ "181": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981)",
+  "obs": "Misma impropiedad que el art. 167 (\"ordenar\" una inspección judicial). La remisión al \"artículo Nº 6\" es errónea.",
+  "prop": "Corregir."
+ },
+ "182": {
+  "cal": "A",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); LOOT (G.O. Ext. 3.238, 11/08/1983)",
+  "obs": "Los trazados del plan, aprobados por el Concejo, son coherentes con la LOOU.",
+  "prop": ""
+ },
+ "183": {
+  "cal": "C",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (modificación de planes urbanos); principio de paralelismo de las formas",
+  "obs": "Permite que la Dirección de Desarrollo Urbano modifique trazados aprobados por el Concejo. Un órgano inferior no puede modificar un acto del Concejo: la modificación exige el mismo procedimiento que la aprobación.",
+  "prop": "Redactar: \"solo podrán modificarse por el Concejo Municipal siguiendo el procedimiento de aprobación del plan\"."
+ },
+ "184": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Parámetros viales: materia propia municipal.",
+  "prop": ""
+ },
+ "185": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Parámetros viales: materia propia municipal.",
+  "prop": ""
+ },
+ "186": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Parámetros viales: materia propia municipal.",
+  "prop": ""
+ },
+ "187": {
+  "cal": "A",
+  "norma": "Ley de Expropiación por Causa de Utilidad Pública o Social (G.O. 37.475, 01/07/2002) art. 14",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "188": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Parámetros viales: materia propia municipal.",
+  "prop": ""
+ },
+ "189": {
+  "cal": "O",
+  "norma": "Ley de Expropiación por Causa de Utilidad Pública o Social (G.O. 37.475, 01/07/2002)",
+  "obs": "Conforme. Citar el nombre completo de la ley: \"...Utilidad Pública o Social\".",
+  "prop": ""
+ },
+ "190": {
+  "cal": "R",
+  "norma": "CRBV art. 21; LOPA (G.O. Ext. 2.818, 01/07/1981); Ley del Régimen Prestacional de Vivienda y Hábitat",
+  "obs": "Faculta a la Dirección para \"reducir los requisitos\" de las urbanizaciones de interés social sin criterios, con discrecionalidad plena.",
+  "prop": "Enumerar los requisitos dispensables y la definición de interés social conforme a la normativa nacional de vivienda."
+ },
+ "191": {
+  "cal": "A",
+  "norma": "LOOT (G.O. Ext. 3.238, 11/08/1983); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Procedimiento en áreas no urbanas coordinado con la autoridad ambiental: conforme.",
+  "prop": ""
+ },
+ "192": {
+  "cal": "A",
+  "norma": "LOOT (G.O. Ext. 3.238, 11/08/1983); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Procedimiento en áreas no urbanas coordinado con la autoridad ambiental: conforme.",
+  "prop": ""
+ },
+ "193": {
+  "cal": "O",
+  "norma": "LOOT (G.O. Ext. 3.238, 11/08/1983); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "La \"Dirección Ambiental Estadal\" es una dependencia del ministerio nacional con competencia ambiental, no un órgano del estado. Conviene precisarlo.",
+  "prop": ""
+ },
+ "194": {
+  "cal": "A",
+  "norma": "LOOT (G.O. Ext. 3.238, 11/08/1983); Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006)",
+  "obs": "Procedimiento en áreas no urbanas coordinado con la autoridad ambiental: conforme.",
+  "prop": ""
+ },
+ "195": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "196": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "197": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "198": {
+  "cal": "O",
+  "norma": "Normas COVENIN (protección contra incendios)",
+  "obs": "Conforme. El numeral 11 (\"toda la planta baja que sea rentable\") es confuso.",
+  "prop": "Revisar la redacción del numeral 11."
+ },
+ "199": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 46",
+  "obs": "La tolerancia del 5 % y la modificación de retiros por acto de la Dirección alteran variables urbanas fundamentales en casos individuales. Eso equivale a un cambio de zonificación aislado, que es nulo de nulidad absoluta (LOOU art. 46 y art. 115 de esta misma ordenanza).",
+  "prop": "Suprimir o limitar a supuestos tasados que ya prevea la Ordenanza de Zonificación."
+ },
+ "200": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "201": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "202": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 46",
+  "obs": "La tolerancia del 5 % y la modificación de retiros por acto de la Dirección alteran variables urbanas fundamentales en casos individuales. Eso equivale a un cambio de zonificación aislado, que es nulo de nulidad absoluta (LOOU art. 46 y art. 115 de esta misma ordenanza).",
+  "prop": "Suprimir o limitar a supuestos tasados que ya prevea la Ordenanza de Zonificación."
+ },
+ "203": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "204": {
+  "cal": "O",
+  "norma": "Ordenanza de Zonificación",
+  "obs": "Duplica el art. 218.",
+  "prop": "Suprimir el duplicado."
+ },
+ "205": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "206": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "207": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "208": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "209": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "210": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "211": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "212": {
+  "cal": "O",
+  "norma": "Técnica legislativa",
+  "obs": "Los parágrafos 1° y 2° no guardan relación con las rampas industriales.",
+  "prop": "Reubicar los parágrafos."
+ },
+ "213": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "214": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "215": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "216": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "217": {
+  "cal": "O",
+  "norma": "Técnica legislativa",
+  "obs": "Remite al \"artículo 90 referente a los balcones\", que no trata de balcones (son los arts. 222-223). Cifra ilegible \"(/03) metros\".",
+  "prop": "Corregir."
+ },
+ "218": {
+  "cal": "O",
+  "norma": "Técnica legislativa",
+  "obs": "Duplica el art. 204.",
+  "prop": "Suprimir el duplicado."
+ },
+ "219": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "220": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "221": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "222": {
+  "cal": "O",
+  "norma": "Ordenanza de Zonificación",
+  "obs": "\"Tamaño de 6 MTS\" es impreciso (¿longitud? ¿saliente?).",
+  "prop": "Precisar la dimensión regulada."
+ },
+ "223": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "224": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "225": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) art. 87 (variables urbanas fundamentales); Ordenanza de Zonificación",
+  "obs": "Parámetros arquitectónicos: materia propia municipal. Deben ser coherentes con la Ordenanza de Zonificación y con las variables urbanas fundamentales.",
+  "prop": ""
+ },
+ "226": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "227": {
+  "cal": "A",
+  "norma": "Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010)",
+  "obs": "Escombros en la vía pública: conforme.",
+  "prop": ""
+ },
+ "228": {
+  "cal": "O",
+  "norma": "CRBV art. 115; Ley de Protección y Defensa del Patrimonio Cultural",
+  "obs": "La obligación de \"mantener la fachada original\" restringe la propiedad. Solo se justifica en inmuebles o zonas de valor patrimonial declarado.",
+  "prop": "Limitarla a las zonas de valor tradicional o a los bienes declarados."
+ },
+ "229": {
+  "cal": "O",
+  "norma": "Técnica legislativa",
+  "obs": "Remite a una \"Ordenanza de Ordenación Urbanística del Municipio\" que no consta en el art. 2.",
+  "prop": "Verificar la denominación."
+ },
+ "230": {
+  "cal": "A",
+  "norma": "Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009); LOPA (G.O. Ext. 2.818, 01/07/1981) art. 80",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "231": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "232": {
+  "cal": "R",
+  "norma": "Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008); Ley Orgánica del Servicio de Policía (verificar)",
+  "obs": "Cita la \"Dirección General Sectorial de Tránsito Terrestre\", que ya no existe (hoy es el INTT). El remolque y la retención de vehículos se rigen por la ley de transporte terrestre. Texto duplicado (\"de contrario a el vehículo será remolcado...\").",
+  "prop": "Actualizar al INTT y a la Ley de Transporte Terrestre. Depurar el texto."
+ },
+ "233": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "234": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "235": {
+  "cal": "O",
+  "norma": "Técnica legislativa",
+  "obs": "\"Título ilegal\" contradice al art. 254 (\"título legal\").",
+  "prop": "Redactar: \"por cualquier título\"."
+ },
+ "236": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "237": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "238": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "239": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "240": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "241": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley de Gestión Integral de la Basura (G.O. Ext. 6.017, 30/12/2010); Ley de Gestión Integral de Riesgos Socionaturales y Tecnológicos (G.O. 39.095, 09/01/2009)",
+  "obs": "Deberes de mantenimiento, limpieza y ornato: competencia municipal conforme.",
+  "prop": ""
+ },
+ "242": {
+  "cal": "R",
+  "norma": "Ley de Bosques (G.O. 40.222, 06/08/2013); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Remite a la Ley Forestal de Suelos y Aguas, sustituida por la Ley de Bosques (2013), y a un decreto de 1991 cuya vigencia hay que verificar.",
+  "prop": "Remitir a la Ley de Bosques y su normativa."
+ },
+ "243": {
+  "cal": "O",
+  "norma": "Decreto N° 883 (G.O. Ext. 5.021, 18/12/1995); Ley de Aguas (G.O. 38.595, 02/01/2007)",
+  "obs": "Conforme en lo sustantivo. Fecha inconsistente del Decreto 883 (ver arts. 260-261). Verificar si existe el \"Instituto Autónomo Municipal de Servicios Públicos\" (hoy Serviguaicaipuro S.A.).",
+  "prop": "Unificar la cita del Decreto 883 y la denominación del ente."
+ },
+ "244": {
+  "cal": "R",
+  "norma": "Decreto N° 883 (G.O. Ext. 5.021, 18/12/1995); Ley de Aguas (G.O. 38.595, 02/01/2007) (competencia nacional en calidad de aguas)",
+  "obs": "Fija parámetros técnicos de cloración (1,5-2,5 ppm). La calidad de los efluentes la regula la normativa técnica nacional: el municipio puede fiscalizar, pero no fijar estándares propios distintos.",
+  "prop": "Remitir a \"los parámetros establecidos en la normativa técnica nacional\"."
+ },
+ "245": {
+  "cal": "C",
+  "norma": "CRBV art. 156.29; Ley Orgánica del Sistema y Servicio Eléctrico (2010, verificar G.O.)",
+  "obs": "Impone obligaciones a las empresas de servicio eléctrico. El servicio eléctrico es de competencia nacional y la ordenanza no puede obligar a su prestador.",
+  "prop": "Suprimir o convertir en una solicitud de coordinación con el prestador nacional."
+ },
+ "246": {
+  "cal": "A",
+  "norma": "Decreto N° 883 (G.O. Ext. 5.021, 18/12/1995)",
+  "obs": "Conforme.",
+  "prop": ""
+ },
+ "247": {
+  "cal": "A",
+  "norma": "Ley Orgánica del Ambiente (G.O. Ext. 5.833, 22/12/2006); Ley Penal del Ambiente (G.O. 39.913, 02/05/2012)",
+  "obs": "Deber de denuncia: conforme.",
+  "prop": ""
+ },
+ "248": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); CRBV art. 49.6",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM.",
+  "prop": "Reexpresar la multa."
+ },
+ "249": {
+  "cal": "R",
+  "norma": "CRBV art. 49.6; COT (G.O. Ext. 6.507, 29/01/2020); LOCAPTEM (2023, verificar G.O.)",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM. Prever la \"demolición\" como sanción por modificar una fachada sin permiso es desproporcionado si la obra cumple las variables urbanas.",
+  "prop": "Reservar la demolición a los casos de incumplimiento de las variables urbanas fundamentales."
+ },
+ "250": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); CRBV art. 49.6",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM.",
+  "prop": "Reexpresar la multa."
+ },
+ "251": {
+  "cal": "R",
+  "norma": "Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008); CRBV art. 115",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM. Retener el vehículo hasta el pago de la multa es una medida que regula la ley de transporte terrestre.",
+  "prop": "Remitir a las medidas previstas en la Ley de Transporte Terrestre."
+ },
+ "252": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); CRBV art. 49.6",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM.",
+  "prop": "Reexpresar la multa."
+ },
+ "253": {
+  "cal": "O",
+  "norma": "Técnica legislativa",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM. Contiene un texto ajeno pegado (\"Con diez (10) unidades tributarias..., cuando tenga la fachada deteriorada\").",
+  "prop": "Suprimir el texto sobrante."
+ },
+ "254": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); CRBV art. 49.6",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM.",
+  "prop": "Reexpresar la multa."
+ },
+ "255": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); CRBV art. 49.6",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM.",
+  "prop": "Reexpresar la multa."
+ },
+ "256": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); CRBV art. 49.6",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM.",
+  "prop": "Reexpresar la multa."
+ },
+ "257": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3; LOCAPTEM (2023, verificar G.O.); CRBV art. 49.6",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM.",
+  "prop": "Reexpresar la multa."
+ },
+ "258": {
+  "cal": "R",
+  "norma": "Ley de Bosques (G.O. 40.222, 06/08/2013); Ley Orgánica Derogatoria de la LOPGOT (G.O. 38.633, 28/02/2007)",
+  "obs": "Remite a la Ley Forestal de Suelos y Aguas, ya sustituida. Las sanciones por deforestación las imponen la ley nacional y la autoridad ambiental.",
+  "prop": "Remitir a la Ley de Bosques y a la Ley Penal del Ambiente."
+ },
+ "259": {
+  "cal": "O",
+  "norma": "Decreto N° 638 (G.O. Ext. 4.899, 19/05/1995); Ley de Transporte Terrestre (G.O. 38.985, 01/08/2008)",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM. El control de emisiones vehiculares es una competencia concurrente: verificar el alcance de la habilitación municipal del Decreto 638.",
+  "prop": ""
+ },
+ "260": {
+  "cal": "O",
+  "norma": "Decreto N° 883 (G.O. Ext. 5.021, 18/12/1995)",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM. Citas inconsistentes del Decreto 883 (fechas 1985/1995/1965). El correcto es el del 11/10/1995, publicado en la G.O. Ext. 5.021 del 18/12/1995.",
+  "prop": "Unificar la cita."
+ },
+ "261": {
+  "cal": "O",
+  "norma": "Decreto N° 883 (G.O. Ext. 5.021, 18/12/1995)",
+  "obs": "Multa expresada en UT. Aunque el art. 3 del COT y la LOCAPTEM se refieren a tributos, el criterio de no usar la UT en el ámbito municipal se ha extendido a las sanciones. Conviene reexpresarla en la unidad de la LOCAPTEM. Citas inconsistentes del Decreto 883 (fechas 1985/1995/1965). El correcto es el del 11/10/1995, publicado en la G.O. Ext. 5.021 del 18/12/1995.",
+  "prop": "Unificar la cita."
+ },
+ "262": {
+  "cal": "O",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) art. 48; CRBV art. 49",
+  "obs": "El procedimiento sancionatorio (auto de apertura, 10 días para alegatos, decisión) respeta el debido proceso. Pero solo se refiere a la \"División de Ambiente\". Texto duplicado.",
+  "prop": "Generalizarlo como procedimiento sancionatorio único de la ordenanza."
+ },
+ "263": {
+  "cal": "A",
+  "norma": "LOPA (G.O. Ext. 2.818, 01/07/1981) arts. 94-95",
+  "obs": "Conforme. Texto duplicado (\"Recurso de Reconsideración y el Recurso de Reconsideración\").",
+  "prop": "Depurar."
+ },
+ "264": {
+  "cal": "A",
+  "norma": "CRBV art. 49.6",
+  "obs": "Catálogo de sanciones: conforme.",
+  "prop": ""
+ },
+ "265": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987) (régimen sancionatorio y demolición); CRBV art. 49.6; COT (G.O. Ext. 6.507, 29/01/2020); LOCAPTEM (2023, verificar G.O.)",
+  "obs": "(Resaltado en el Word.) La graduación es correcta: si la obra cumple las variables urbanas, paralización más multa; si no las cumple, demolición. Pero la multa \"entre 10 hasta 100 UT\" no tiene criterios de graduación y está en UT. Hay que contrastarla con las sanciones que fija la propia LOOU para esta misma infracción. Errata \"7nueva\".",
+  "prop": "Fijar los criterios de graduación (superficie, uso, reincidencia), reexpresar la unidad y armonizar con las sanciones de la LOOU."
+ },
+ "266": {
+  "cal": "C",
+  "norma": "CRBV art. 49.6; LOPA (G.O. Ext. 2.818, 01/07/1981) art. 12 (proporcionalidad)",
+  "obs": "Multa del doble del valor de la obra más un incremento del 10 % diario sin límite. Es desproporcionada y de cuantía indeterminada. Texto incompleto (\"en un lapso sin que se haya restituido\").",
+  "prop": "Fijar una multa con tope y una multa coercitiva periódica con límite máximo."
+ },
+ "267": {
+  "cal": "C",
+  "norma": "CRBV art. 49.6",
+  "obs": "Una multa \"calculada por el ente Urbanístico de acuerdo al daño causado\" no está predeterminada. Además, la tala y la deforestación tienen régimen nacional (Ley de Bosques y Ley Penal del Ambiente).",
+  "prop": "Fijar la cuantía o remitir a la ley nacional."
+ },
+ "268": {
+  "cal": "A",
+  "norma": "Ley Penal del Ambiente (G.O. 39.913, 02/05/2012); Ley de Bosques (G.O. 40.222, 06/08/2013)",
+  "obs": "La remisión de los casos graves a la autoridad ambiental es correcta.",
+  "prop": ""
+ },
+ "269": {
+  "cal": "C",
+  "norma": "CRBV art. 49.7 (non bis in idem)",
+  "obs": "Sanciona la misma conducta del art. 265 (iniciar la obra sin autorización) con una multa distinta: el doble del costo de la obra. Hay doble sanción por un mismo hecho.",
+  "prop": "Suprimir y dejar solo el art. 265."
+ },
+ "270": {
+  "cal": "C",
+  "norma": "CRBV art. 49.6; LOPA (G.O. Ext. 2.818, 01/07/1981)",
+  "obs": "Un incremento del 10 % diario sobre una \"sanción establecida\" que no se identifica. No hay certeza sobre la sanción.",
+  "prop": "Tipificar la obstrucción de la inspección con una multa determinada."
+ },
+ "271": {
+  "cal": "R",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987); LOPA (G.O. Ext. 2.818, 01/07/1981) art. 12",
+  "obs": "(Resaltado en el Word.) Ordena la demolición de cualquier modificación de los planos aprobados, aunque cumpla las variables urbanas. Contradice la graduación del art. 265 y la proporcionalidad.",
+  "prop": "Redactar: \"deberá tramitar el anexo al proyecto y, si las modificaciones no se ajustan a las variables urbanas fundamentales, se ordenará su demolición a su costo\"."
+ },
+ "272": {
+  "cal": "O",
+  "norma": "Ley de Aguas (G.O. 38.595, 02/01/2007); LOPPM (G.O. Ext. 6.015, 28/12/2010)",
+  "obs": "La remisión a otros entes según su competencia es correcta. Actualizar la \"Dirección de Sanidad Estadal\".",
+  "prop": ""
+ },
+ "273": {
+  "cal": "R",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) art. 3 (legalidad tributaria)",
+  "obs": "Remite a una \"tasa tributaria\" sin fijar su importe.",
+  "prop": "Fijar la tasa en el Título XII."
+ },
+ "274": {
+  "cal": "O",
+  "norma": "Técnica legislativa",
+  "obs": "Texto incompleto (\"restablecimiento de las urbanas y rurales\").",
+  "prop": "Completar la redacción."
+ },
+ "275": {
+  "cal": "C",
+  "norma": "CRBV arts. 24 (irretroactividad) y 51 (derecho a oportuna respuesta)",
+  "obs": "Declara \"suspendidas\" todas las solicitudes en trámite. Afecta derechos de los solicitantes y aplica la nueva norma retroactivamente. Contiene la nota \"(Art.286 actual)\", resto de la redacción.",
+  "prop": "Sustituir por una disposición transitoria: las solicitudes en curso se tramitan conforme a la norma vigente al momento de su presentación."
+ },
+ "276": {
+  "cal": "C",
+  "norma": "CRBV art. 137; LOAP (la competencia es irrenunciable)",
+  "obs": "Atribuye la resolución de los casos no previstos a las autoridades \"en conjunto con las organizaciones o sociedades\". La competencia administrativa no se comparte con particulares.",
+  "prop": "Redactar: \"Los casos no previstos serán resueltos por el Alcalde, oída la Dirección de Desarrollo Urbano\"."
+ },
+ "277": {
+  "cal": "R",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010) (separación de funciones Alcalde/Concejo); LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Atribuye al Concejo decidir permisos individuales de industrias. El otorgamiento de actos individuales es una función ejecutiva, y la LOOU establece un régimen de notificación y no de permiso discrecional.",
+  "prop": "La Dirección decide con base en las variables urbanas y la conformidad de uso, y el Concejo ejerce el control."
+ },
+ "278": {
+  "cal": "N",
+  "norma": "LOOU (G.O. 33.868, 16/12/1987)",
+  "obs": "Materia propia municipal.",
+  "prop": ""
+ },
+ "279": {
+  "cal": "O",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020); LOPPM (G.O. Ext. 6.015, 28/12/2010)",
+  "obs": "Habla de \"tasas por impuesto de construcción\", una figura confusa: el impuesto sobre construcción no está entre los tributos municipales del art. 179 de la CRBV. La exención de los entes públicos es válida si se establece en la ordenanza.",
+  "prop": "Redactar: \"Están exentas de las tasas previstas en esta Ordenanza...\"."
+ },
+ "280": {
+  "cal": "C",
+  "norma": "COT (G.O. Ext. 6.507, 29/01/2020) arts. 73-74 (exoneraciones); CRBV art. 317",
+  "obs": "Permite al Alcalde exonerar \"cualquier tasa o requisito\" sin supuestos, condiciones ni plazo. Las exoneraciones deben autorizarse con los supuestos y condiciones que fije la norma y por tiempo limitado. Además, los requisitos legales no son exonerables.",
+  "prop": "Enumerar los supuestos de exoneración y sus condiciones, con un plazo máximo, y suprimir \"o requisito\"."
+ },
+ "281": {
+  "cal": "O",
+  "norma": "CRBV arts. 62 y 70; Ley Orgánica del Poder Popular (G.O. Ext. 6.011, 21/12/2010); Ley de los Consejos Locales de Planificación Pública (G.O. Ext. 6.184, 03/06/2015); Ley Orgánica de los Consejos Comunales (G.O. 39.335, 28/12/2009)",
+  "obs": "Una instancia consultiva de participación es válida. Redacción defectuosa (\"órgano de consulta permanente ordenanza\"; atribución 4 incompleta).",
+  "prop": "Depurar la redacción."
+ },
+ "282": {
+  "cal": "O",
+  "norma": "Ley Orgánica del Poder Popular (G.O. Ext. 6.011, 21/12/2010); Ley de los Consejos Locales de Planificación Pública (G.O. Ext. 6.184, 03/06/2015); Ley de Ejercicio de la Ingeniería, la Arquitectura y Profesiones Afines (G.O. 25.822, 26/11/1958)",
+  "obs": "Composición válida. \"Colegio de Ingenieros y Arquitectos de Venezuela\" no existe: es el Colegio de Ingenieros de Venezuela. Conviene que los concejales participen con voz, para preservar su función de control. La \"Secretaría ejecutiva\" no está definida.",
+  "prop": "Corregir la denominación y definir la secretaría."
+ },
+ "283": {
+  "cal": "R",
+  "norma": "Técnica legislativa (seguridad jurídica)",
+  "obs": "Deroga la ordenanza de \"25 de julio de 1997\", pero la exposición de motivos dice 1994. El error puede dejar vigente la ordenanza anterior.",
+  "prop": "Verificar la fecha de la Gaceta Municipal N° 21 y corregir."
+ },
+ "284": {
+  "cal": "A",
+  "norma": "LOPPM (G.O. Ext. 6.015, 28/12/2010)",
+  "obs": "Vigencia desde la publicación: conforme.",
+  "prop": ""
+ }
+}

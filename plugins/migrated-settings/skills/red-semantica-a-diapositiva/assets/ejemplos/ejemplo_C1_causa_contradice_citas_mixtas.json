@@ -1,0 +1,166 @@
+{
+  "red_semantica": "C1 - Quiebre del Orden Gerencial",
+  "nodos": [
+    {
+      "id": "C1",
+      "label": "C1 · Quiebre del Orden Gerencial",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "1A",
+      "label": "1A · Modelo comunicacional pr...",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "1B",
+      "label": "1B · Ruptura estructural ante la disrupción",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "1C",
+      "label": "1C · Inercia y sus límites",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "cita_01",
+      "label": "Droga anestesiante",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_02",
+      "label": "Barco se hunde",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_03",
+      "label": "Parálisis organizacional",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_04",
+      "label": "«inercia es refugio...»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_05",
+      "label": "«no había respuestas»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_06",
+      "label": "«colapso logístico»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_07",
+      "label": "«se vino al suelo»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_08",
+      "label": "«orden vertical»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_09",
+      "label": "«mando y control»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_10",
+      "label": "«acción estratégica»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "1A",
+      "destino": "C1",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "1B",
+      "destino": "C1",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "1C",
+      "destino": "C1",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "1B",
+      "destino": "1C",
+      "tipo": "contradice"
+    },
+    {
+      "origen": "1A",
+      "destino": "1B",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "cita_01",
+      "destino": "1C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_02",
+      "destino": "1C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_03",
+      "destino": "1C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_04",
+      "destino": "1C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_05",
+      "destino": "1B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_06",
+      "destino": "1B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_07",
+      "destino": "1B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_08",
+      "destino": "1A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_09",
+      "destino": "1A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_10",
+      "destino": "1A",
+      "tipo": "es una propiedad de"
+    }
+  ]
+}

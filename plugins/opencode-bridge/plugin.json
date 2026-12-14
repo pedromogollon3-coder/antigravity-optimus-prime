@@ -1,0 +1,11 @@
+{
+  "name": "opencode-bridge",
+  "displayName": "OpenCode Bridge",
+  "version": "1.0.0",
+  "description": "Call OpenCode from Antigravity via an MCP server and delegation skill to run tasks, list models, and manage sessions.",
+  "suggestedPrompts": [
+    "List available models in OpenCode",
+    "Ask OpenCode to review or refactor a file using DeepSeek or Qwen",
+    "Run an isolated OpenCode task in a git worktree"
+  ]
+}

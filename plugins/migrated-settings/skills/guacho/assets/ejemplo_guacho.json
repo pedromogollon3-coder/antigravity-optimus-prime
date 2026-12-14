@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "institucion": "Ministerio del Poder Popular para la Atención de las Aguas",
+    "dependencia": "Despacho del Ministro",
+    "titulo": "Plan de Abastecimiento de Agua Potable · Región Capital",
+    "subtitulo": "Reunión de seguimiento con gobernaciones y alcaldías",
+    "fecha": "18/11/2026",
+    "hora": "9:00 a. m.",
+    "lugar": "Sala de reuniones, piso 12",
+    "participantes": ["Ministro", "Viceministra de Gestión Hídrica", "Gobernación de Miranda", "Alcaldía de Guaicaipuro", "Hidrocapital"],
+    "clasificacion": "USO INTERNO",
+    "fuente": "Informe de gestión III trimestre 2026 (DG Planificación, 46 págs.)",
+    "corte": "Datos al 30/09/2026",
+    "elaborado_por": "Oficina de Seguimiento",
+    "tema": "azul",
+    "orientacion": "vertical"
+  },
+  "paginas": [
+    {
+      "bloques": [
+        {"tipo": "mensaje", "texto": "El plan avanza al **78 %** de la meta anual: 412 mil familias más reciben agua por tubería, pero **Los Teques sigue en rojo** por la falla del bombeo Tuy III.", "ref": "p. 4"},
+        {"tipo": "kpis", "titulo": "Cifras clave", "items": [
+          {"valor": "412 mil", "etiqueta": "familias incorporadas al servicio", "icono": "personas", "variacion": "+18 % vs. 2025", "tendencia": "sube", "ref": "p. 6"},
+          {"valor": "3.840 L/s", "etiqueta": "caudal recuperado", "icono": "agua", "variacion": "+620 L/s", "tendencia": "sube", "ref": "p. 9"},
+          {"valor": "126 km", "etiqueta": "de tubería sustituida", "icono": "obra", "variacion": "meta: 160 km", "tendencia": "igual", "ref": "p. 12"},
+          {"valor": "Bs. 1,9 mil M", "etiqueta": "inversión ejecutada", "icono": "dinero", "variacion": "71 % del presupuesto", "tendencia": "igual", "estado": "amarillo", "ref": "p. 31"}
+        ]},
+        {"tipo": "barras", "ancho": 7, "titulo": "Familias atendidas por estado (miles)", "formato": "entero", "destacar": "Miranda", "datos": [
+          {"etiqueta": "Distrito Capital", "valor": 168, "ref": "p. 7"},
+          {"etiqueta": "Miranda", "valor": 142, "ref": "p. 7"},
+          {"etiqueta": "La Guaira", "valor": 61, "ref": "p. 7"},
+          {"etiqueta": "Aragua (eje este)", "valor": 41, "ref": "p. 7"}
+        ]},
+        {"tipo": "medidor", "ancho": 5, "titulo": "Cumplimiento de metas", "items": [
+          {"valor": 78, "etiqueta": "Meta física", "ref": "p. 4"},
+          {"valor": 71, "etiqueta": "Ejecución financiera", "ref": "p. 31"}
+        ]},
+        {"tipo": "tendencia", "ancho": 6, "titulo": "Caudal suministrado (L/s)", "formato": "entero", "etiquetas": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep"],
+         "series": [{"nombre": "Caudal", "valores": [3220, 3250, 3310, 3290, 3420, 3560, 3610, 3750, 3840], "ref": "p. 9, cuadro 3"}]},
+        {"tipo": "dona", "ancho": 6, "titulo": "Inversión por componente", "formato": "compacto_corto", "prefijo": "Bs. ",
+         "centro": {"valor": "1,9 mil M", "etiqueta": "Bs. ejecutados"}, "datos": [
+          {"etiqueta": "Sustitución de tuberías", "valor": 820000000, "ref": "p. 32"},
+          {"etiqueta": "Estaciones de bombeo", "valor": 610000000, "ref": "p. 32"},
+          {"etiqueta": "Plantas potabilizadoras", "valor": 330000000, "ref": "p. 32"},
+          {"etiqueta": "Gestión comunal", "valor": 140000000, "ref": "p. 32"}
+        ]},
+        {"tipo": "semaforo", "ancho": 7, "titulo": "Obras prioritarias", "items": [
+          {"nombre": "Acueducto Tuy IV (fase 2)", "estado": "verde", "avance": 92, "nota": "Entrega en diciembre", "ref": "p. 15"},
+          {"nombre": "Bombeo Tuy III", "estado": "rojo", "avance": 35, "nota": "Motor 2 sin repuesto", "ref": "p. 17"},
+          {"nombre": "Planta La Mariposa", "estado": "amarillo", "avance": 64, "nota": "Retraso de insumos químicos", "ref": "p. 18"},
+          {"nombre": "Red Catia–23 de Enero", "estado": "verde", "avance": 88, "nota": "", "ref": "p. 20"}
+        ]},
+        {"tipo": "alertas", "ancho": 5, "items": [
+          {"texto": "Los Teques recibe agua 2 días por semana desde agosto.", "nivel": "alto", "accion": "Pedir fecha firme del repuesto del motor 2", "ref": "p. 17"},
+          {"texto": "Deuda con contratistas de Bs. 210 millones.", "nivel": "medio", "accion": "Priorizar pago antes del cierre", "ref": "p. 34"}
+        ]},
+        {"tipo": "puntos", "ancho": 6, "titulo": "Mensajes para la intervención", "items": [
+          "Reconocer el trabajo de **Miranda**: segundo estado en familias atendidas.",
+          "Anunciar la entrega del **Tuy IV** para diciembre.",
+          "Comprometer a Hidrocapital con una fecha para **Los Teques**."
+        ]},
+        {"tipo": "preguntas", "ancho": 6, "items": [
+          {"p": "¿Cuándo se normaliza Los Teques?", "r": "Al instalar el motor 2 del Tuy III; el repuesto está en aduana (p. 17)."},
+          {"p": "¿Por qué la ejecución financiera va detrás de la física?", "r": "Pagos a contratistas pendientes por Bs. 210 millones (p. 34)."}
+        ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "red_semantica": "C6 - Transformación Existencial del Sujeto Organizacional",
+  "nodos": [
+    {
+      "id": "C6",
+      "label": "C6 · Transformación existencial del sujeto organizacional",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "6A",
+      "label": "6A · Desestructuración del Yo previo",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "6B",
+      "label": "6B · Angustia como oportunidad ont...",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "6C",
+      "label": "6C · Resistencia y resiliencia del sujeto operario",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "cita_01",
+      "label": "«Sabotaje constructivo»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_02",
+      "label": "«Pies amarrados»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_03",
+      "label": "«Doble registro»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_04",
+      "label": "«Libertad radical de dejar atras»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_05",
+      "label": "«Dejar de ser administrador»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_06",
+      "label": "«Apertura comunicativa»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_07",
+      "label": "«Colapso del marco de referencia»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_08",
+      "label": "«Vacio que te recorre el cuerpo»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_09",
+      "label": "«Planes que ya no valen nada»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "6A",
+      "destino": "C6",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "6B",
+      "destino": "C6",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "6C",
+      "destino": "C6",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "6B",
+      "destino": "6C",
+      "tipo": "contradice"
+    },
+    {
+      "origen": "6A",
+      "destino": "6B",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "cita_01",
+      "destino": "6C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_02",
+      "destino": "6C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_03",
+      "destino": "6C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_04",
+      "destino": "6B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_05",
+      "destino": "6B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_06",
+      "destino": "6B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_07",
+      "destino": "6A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_08",
+      "destino": "6A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_09",
+      "destino": "6A",
+      "tipo": "es una propiedad de"
+    }
+  ]
+}

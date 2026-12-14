@@ -1,0 +1,465 @@
+{
+ "1": {
+  "transicion": "fade",
+  "velocidad": "slow",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 3, "efecto": "zoom", "ms": 700},
+      {"id": 5, "efecto": "zoom", "ms": 800, "retardo": 200}
+     ],
+     [
+      {"id": 7, "efecto": "subir", "ms": 700}
+     ],
+     [
+      {"id": 9, "efecto": "desvanecer", "ms": 500}
+     ],
+     [
+      {"id": 10, "efecto": "barrido-derecha", "ms": 700}
+     ],
+     [
+      {"id": 14, "efecto": "desvanecer", "ms": 500}
+     ],
+     [
+      {"id": 5, "efecto": "latido", "ms": 500}
+     ]
+    ]
+   }
+  ]
+ },
+ "2": {
+  "transicion": "push-u",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 4, "efecto": "zoom", "ms": 500}
+     ],
+     [
+      {"id": 9, "efecto": "barrido-derecha", "ms": 500}
+     ],
+     [
+      {"id": 10, "efecto": "zoom", "ms": 500}
+     ],
+     [
+      {"id": 15, "efecto": "barrido-derecha", "ms": 500}
+     ],
+     [
+      {"id": 16, "efecto": "zoom", "ms": 600}
+     ],
+     [
+      {"id": 16, "efecto": "latido", "ms": 400}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 21, "efecto": "desvanecer", "ms": 500}
+     ],
+     [
+      {"id": 23, "efecto": "subir", "ms": 600}
+     ],
+     [
+      {"id": 23, "efecto": "latido", "ms": 400}
+     ]
+    ]
+   }
+  ]
+ },
+ "3": {
+  "transicion": "wipe-r",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 4, "efecto": "barrido-arriba", "ms": 450}
+     ],
+     [
+      {"id": 9, "efecto": "barrido-arriba", "ms": 450}
+     ],
+     [
+      {"id": 14, "efecto": "barrido-arriba", "ms": 450}
+     ],
+     [
+      {"id": 19, "efecto": "barrido-arriba", "ms": 450}
+     ],
+     [
+      {"id": 24, "efecto": "barrido-arriba", "ms": 450}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 29, "efecto": "desvanecer", "ms": 500}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 30, "efecto": "zoom", "ms": 600}
+     ],
+     [
+      {"id": 30, "efecto": "latido", "ms": 400},
+      {"id": 24, "efecto": "latido", "ms": 400}
+     ]
+    ]
+   }
+  ]
+ },
+ "4": {
+  "transicion": "split",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ],
+     [
+      {"id": 4, "efecto": "desvanecer", "ms": 400},
+      {"id": 5, "efecto": "desvanecer", "ms": 400, "retardo": 100}
+     ],
+     [
+      {"id": 42, "efecto": "barrido-derecha", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 6, "efecto": "barrido-arriba", "ms": 700}
+     ],
+     [
+      {"id": 12, "efecto": "barrido-arriba", "ms": 600}
+     ],
+     [
+      {"id": 18, "efecto": "barrido-arriba", "ms": 600}
+     ],
+     [
+      {"id": 24, "efecto": "barrido-arriba", "ms": 600}
+     ],
+     [
+      {"id": 30, "efecto": "barrido-arriba", "ms": 600}
+     ],
+     [
+      {"id": 36, "efecto": "barrido-arriba", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 43, "efecto": "zoom", "ms": 600}
+     ],
+     [
+      {"id": 43, "efecto": "latido", "ms": 450}
+     ]
+    ]
+   }
+  ]
+ },
+ "5": {
+  "transicion": "cover-l",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ],
+     [
+      {"id": 12, "efecto": "barrido-derecha", "ms": 600}
+     ],
+     [
+      {"id": 13, "efecto": "desvanecer", "ms": 400},
+      {"id": 14, "efecto": "desvanecer", "ms": 400}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 7, "efecto": "barrido-arriba", "ms": 900}
+     ],
+     [
+      {"id": 5, "efecto": "subir", "ms": 500}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 11, "efecto": "barrido-arriba", "ms": 1400}
+     ],
+     [
+      {"id": 9, "efecto": "subir", "ms": 500}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 15, "efecto": "zoom", "ms": 600}
+     ],
+     [
+      {"id": 15, "efecto": "latido", "ms": 450}
+     ]
+    ]
+   }
+  ]
+ },
+ "6": {
+  "transicion": "push-l",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 4, "efecto": "desde-izquierda", "ms": 700}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 16, "efecto": "desde-derecha", "ms": 700}
+     ],
+     [
+      {"id": 16, "efecto": "latido", "ms": 400}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 29, "efecto": "barrido-derecha", "ms": 800}
+     ]
+    ]
+   }
+  ]
+ },
+ "7": {
+  "transicion": "wipe-d",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 4, "efecto": "zoom", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 10, "efecto": "barrido-derecha", "ms": 500}
+     ],
+     [
+      {"id": 10, "efecto": "vaiven", "ms": 600},
+      {"id": 11, "efecto": "zoom", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 17, "efecto": "barrido-derecha", "ms": 500}
+     ],
+     [
+      {"id": 17, "efecto": "vaiven", "ms": 600},
+      {"id": 18, "efecto": "zoom", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 24, "efecto": "desvanecer", "ms": 500}
+     ],
+     [
+      {"id": 24, "efecto": "latido", "ms": 450}
+     ]
+    ]
+   }
+  ]
+ },
+ "8": {
+  "transicion": "cover-u",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 4, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 9, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 14, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 20, "efecto": "zoom", "ms": 600}
+     ]
+    ]
+   }
+  ]
+ },
+ "9": {
+  "transicion": "push-u",
+  "velocidad": "med",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 2, "efecto": "desvanecer", "ms": 400}
+     ],
+     [
+      {"id": 3, "efecto": "desde-izquierda", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 4, "efecto": "desde-derecha", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 10, "efecto": "desde-derecha", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 16, "efecto": "desde-derecha", "ms": 600}
+     ]
+    ]
+   },
+   {
+    "grupos": [
+     [
+      {"id": 22, "efecto": "desde-derecha", "ms": 600}
+     ]
+    ]
+   }
+  ]
+ },
+ "10": {
+  "transicion": "fade-negro",
+  "velocidad": "slow",
+  "pasos": [
+   {
+    "auto": true,
+    "grupos": [
+     [
+      {"id": 4, "efecto": "desvanecer", "ms": 600}
+     ],
+     [
+      {"id": 6, "efecto": "subir", "ms": 700}
+     ],
+     [
+      {"id": 6, "efecto": "latido", "ms": 450}
+     ],
+     [
+      {"id": 8, "efecto": "zoom", "ms": 800}
+     ],
+     [
+      {"id": 10, "efecto": "desvanecer", "ms": 500},
+      {"id": 12, "efecto": "desvanecer", "ms": 500, "retardo": 200}
+     ],
+     [
+      {"id": 14, "efecto": "desvanecer", "ms": 500}
+     ]
+    ]
+   }
+  ]
+ }
+}

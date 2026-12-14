@@ -1,0 +1,286 @@
+[
+[
+"1.2.1",
+"INVERSIONES FINANCIERAS A LARGO"
+],
+[
+"1.2.1.01",
+"Inversiones Financieras en Acciones y Participaciones de Capital a Largo Plazo"
+],
+[
+"1.2.1.01.01",
+"Inversiones en acciones y participaciones de capital a largo plazo al sector privado"
+],
+[
+"1.2.1.01.02",
+"Inversiones en acciones y participaciones de capital a largo plazo al sector público"
+],
+[
+"1.2.1.01.03",
+"Inversiones en acciones y participaciones de capital a largo plazo al sector externo"
+],
+[
+"1.2.1.02",
+"Inversiones Financieras en Títulos y Valores a Largo Plazo"
+],
+[
+"1.2.1.02.01",
+"Inversiones en títulos y valores privados a largo plazo"
+],
+[
+"1.2.1.02.02",
+"Inversiones en títulos y valores públicos a largo plazo"
+],
+[
+"1.2.1.02.03",
+"Inversiones en títulos y valores externos a largo plazo"
+],
+[
+"1.2.1.03",
+"Préstamos por Cobrar a Largo Plazo"
+],
+[
+"1.2.1.03.01",
+"Préstamos por cobrar a largo plazo al sector privado"
+],
+[
+"1.2.1.03.02",
+"Préstamos por cobrar a largo plazo al sector público"
+],
+[
+"1.2.3",
+"PROPIEDAD, PLANTA Y EQUIPO"
+],
+[
+"1.2.3.01",
+"Bienes de Uso"
+],
+[
+"1.2.3.01.01",
+"Edificios e Instalaciones"
+],
+[
+"",
+"Adquisición de Edificios e Instalaciones"
+],
+[
+"",
+"Conservación, Ampliaciones y Mejoras"
+],
+[
+"1.2.3.01.02",
+"Maquinaria y demás Equipos de Construcción, Campo, Industria y Taller"
+],
+[
+"1.2.3.01.03",
+"Equipos de transporte, tracción y elevación"
+],
+[
+"1.2.3.01.04",
+"Equipos de comunicaciones y señalamiento"
+],
+[
+"1.2.3.01.05",
+"Equipos médicos quirúrgicos, dentales y veterinarios"
+],
+[
+"1.2.3.01.06",
+"Equipos científicos, religiosos de enseñanza y recreación"
+],
+[
+"1.2.3.01.08",
+"Máquinas muebles y demás equipos de oficina y de alojamiento"
+],
+[
+"1.2.3.01.09",
+"Semovientes"
+],
+[
+"1.2.3.01.99",
+"Otros bienes de uso"
+],
+[
+"1.2.3.02",
+"Tierras y Terrenos"
+],
+[
+"1.2.3.05",
+"Construcciones en Proceso (Incluye"
+],
+[
+"1.2.3.05.01",
+"Construcciones en Proceso de Bienes del Dominio Privado"
+],
+[
+"1.2.3.05.02",
+"Construcciones en Proceso de Bienes del Dominio Público"
+],
+[
+"1.2.4",
+"ACTIVO INTANGIBLE"
+],
+[
+"1.2.4.01",
+"Marcas de Fabrica y Patentes de Invención"
+],
+[
+"1.2.4.02",
+"Derechos de Autor"
+],
+[
+"1.2.4.03",
+"Gastos de Organización"
+],
+[
+"1.2.4.04",
+"Paquetes y Programas de Computación"
+],
+[
+"1.2.4.05",
+"Estudios y Proyectos"
+],
+[
+"1.2.4.99",
+"Otros Activos Intangibles"
+],
+[
+"",
+"Gastos Capitalizables (Propias de la"
+],
+[
+"4.01.00.00.00",
+"Gastos de Personal"
+],
+[
+"",
+"Imputación en Activo Fijo Tangible"
+],
+[
+"2.1.2.0.1.1.07.01.1",
+"Sueldos, salarios y otras retribuciones"
+],
+[
+"2.1.2.0.1.1.07.01.2",
+"Beneficios y complementos de sueldos y salarios"
+],
+[
+"2.1.2.0.1.1.07.01.3",
+"Aportes patronales"
+],
+[
+"2.1.2.0.1.1.07.01.4",
+"Prestaciones sociales y otras indemnizaciones"
+],
+[
+"2.1.2.0.1.1.07.01.5",
+"Asistencia socioeconómica"
+],
+[
+"",
+"Imputación en Activo Fijo Intangible"
+],
+[
+"2.1.2.0.1.1.07.01.1",
+"Sueldos, salarios y otras retribuciones"
+],
+[
+"2.1.2.0.1.1.07.01.2",
+"Beneficios y complementos de sueldos y salarios"
+],
+[
+"2.1.2.0.1.1.07.01.3",
+"Aportes patronales"
+],
+[
+"2.1.2.0.1.1.07.01.4",
+"Prestaciones sociales y otras indemnizaciones"
+],
+[
+"2.1.2.0.1.1.07.01.5",
+"Asistencia socioeconómica"
+],
+[
+"4.02.00.00.00",
+"Materiales, Suministros y Mercancías"
+],
+[
+"",
+"Imputación en Activo Fijo Tangible"
+],
+[
+"2.1.2.0.1.1.07.02.1",
+"Bienes de consumo"
+],
+[
+"",
+"Imputación en Activo Fijo Intangible"
+],
+[
+"2.1.2.0.1.1.07.02.1",
+"Bienes de consumo"
+],
+[
+"4.03.00.00.00",
+"Servicios no Personales"
+],
+[
+"",
+"Imputación en Activo Fijo Tangible"
+],
+[
+"2.1.2.0.1.1.07.02.2",
+"Servicios no personales"
+],
+[
+"2.1.2.0.1.1.07.03.0",
+"Impuestos indirectos"
+],
+[
+"2.1.2.0.1.1.07.05.0",
+"Alquiler de tierras y terrenos"
+],
+[
+"",
+"Imputación en Activo Fijo Intangible"
+],
+[
+"2.1.2.0.1.1.07.02.2",
+"Servicios no personales"
+],
+[
+"2.1.2.0.1.1.07.03.0",
+"Impuestos indirectos"
+],
+[
+"2.1.2.0.1.1.07.05.0",
+"Alquiler de tierras y terrenos"
+],
+[
+"4.08.00.00.00",
+"Otros Gastos"
+],
+[
+"",
+"Imputación en Activo Fijo Tangible"
+],
+[
+"2.1.2.0.1.1.07.04.1",
+"Intereses capitalizables internos"
+],
+[
+"2.1.2.0.1.1.07.04.2",
+"Intereses capitalizables externos"
+],
+[
+"",
+"Imputación en Activo Fijo Intangible"
+],
+[
+"2.1.2.0.1.1.07.04.1",
+"Intereses capitalizables internos"
+],
+[
+"2.1.2.0.1.1.07.04.2",
+"Intereses capitalizables externos"
+]
+]

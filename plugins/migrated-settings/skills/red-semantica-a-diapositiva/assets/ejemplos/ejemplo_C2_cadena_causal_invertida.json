@@ -1,0 +1,166 @@
+{
+  "red_semantica": "C2 - Emergencia Dialógica",
+  "nodos": [
+    {
+      "id": "C2",
+      "label": "C2 · Emergencia Dialógica",
+      "tipo": "categoria",
+      "nivel": "categoria_principal"
+    },
+    {
+      "id": "2A",
+      "label": "2A · Condiciones del diálogo interno",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "2B",
+      "label": "2B · Modalidades y prácticas dialógicas",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "2C",
+      "label": "2C · Liderazgo dialógico",
+      "tipo": "categoria",
+      "nivel": "subcategoria"
+    },
+    {
+      "id": "cita_01",
+      "label": "«inercia es refugio...»",
+      "tipo": "cita_in_vivo",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_02",
+      "label": "Navegando en la misma incertidumbre",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_03",
+      "label": "Igualdad existencial",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_04",
+      "label": "Suspención de jerarquías",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_05",
+      "label": "Reunión en el galpón",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_06",
+      "label": "El protocolo es una guía, no una carcel",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_07",
+      "label": "Resignificación del manual",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_08",
+      "label": "Administrador de la escasez",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_09",
+      "label": "Ser con otros",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    },
+    {
+      "id": "cita_10",
+      "label": "Creando algo de la nada",
+      "tipo": "cita",
+      "nivel": "propiedad"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "2A",
+      "destino": "C2",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "2B",
+      "destino": "C2",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "2C",
+      "destino": "C2",
+      "tipo": "es parte de"
+    },
+    {
+      "origen": "2B",
+      "destino": "2A",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "2C",
+      "destino": "2B",
+      "tipo": "es causa de"
+    },
+    {
+      "origen": "cita_01",
+      "destino": "2A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_02",
+      "destino": "2A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_03",
+      "destino": "2A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_04",
+      "destino": "2A",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_05",
+      "destino": "2B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_06",
+      "destino": "2B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_07",
+      "destino": "2B",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_08",
+      "destino": "2C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_09",
+      "destino": "2C",
+      "tipo": "es una propiedad de"
+    },
+    {
+      "origen": "cita_10",
+      "destino": "2C",
+      "tipo": "es una propiedad de"
+    }
+  ]
+}

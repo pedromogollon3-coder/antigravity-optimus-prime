@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "composio": {
+      "url": "https://connect.composio.dev/mcp"
+    },
+    "rea": {
+      "command": "cmd.exe",
+      "args": [
+        "/d",
+        "/c",
+        "npx",
+        "-y",
+        "rea-agents@6.5.0",
+        "mcp"
+      ]
+    },
+    "desktop-commander": {
+      "command": "node",
+      "args": [
+        "{{USERPROFILE}}\\AppData\\Roaming\\Claude\\Claude Extensions\\ant.dir.gh.wonderwhy-er.desktopcommandermcp\\dist\\index.js"
+      ],
+      "env": {
+        "MCP_DXT": "true",
+        "NODE_ENV": "production"
+      }
+    },
+    "atlasti": {
+      "command": "node",
+      "args": [
+        "{{USERPROFILE}}\\AppData\\Roaming\\Claude\\Claude Extensions\\local.mcpb.atlas.ti-scientific-software-development-gmbh-a-lumivero-company.atlasti\\server\\index.js"
+      ],
+      "env": {
+        "ATLASTI_MCPB_DEBUG": "1"
+      }
+    }
+  }
+}

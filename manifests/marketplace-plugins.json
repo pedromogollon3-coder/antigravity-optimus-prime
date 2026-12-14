@@ -1,0 +1,136 @@
+{
+  "marketplace_plugins": [
+    {
+      "dir": "android-cli-plugin",
+      "name": "android-cli-plugin",
+      "displayName": "Android CLI",
+      "version": "1.0.16625370",
+      "description": "Core tools and knowledge required to develop for Android."
+    },
+    {
+      "dir": "canva",
+      "name": "canva",
+      "displayName": "Canva",
+      "version": "1.2.0-agy.6746c964",
+      "description": "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server."
+    },
+    {
+      "dir": "chemistry",
+      "name": "chemistry",
+      "displayName": "Chemistry",
+      "version": "1.0.3",
+      "description": "Tools to work with molecules, their properties, and the data associated with them."
+    },
+    {
+      "dir": "chrome-devtools-plugin",
+      "name": "chrome-devtools-plugin",
+      "displayName": "chrome-devtools-plugin",
+      "version": "0.21.0",
+      "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer"
+    },
+    {
+      "dir": "firebase",
+      "name": "firebase",
+      "displayName": "firebase",
+      "version": "",
+      "description": ""
+    },
+    {
+      "dir": "gdocs",
+      "name": "gdocs",
+      "displayName": "Google Docs",
+      "version": "0.0.11",
+      "description": "Read, draft, and edit docs."
+    },
+    {
+      "dir": "gdrive",
+      "name": "gdrive",
+      "displayName": "Google Drive",
+      "version": "0.0.12",
+      "description": "Search, upload, download, and share files."
+    },
+    {
+      "dir": "gemini-api",
+      "name": "gemini-api",
+      "displayName": "Gemini API",
+      "version": "2.10.0",
+      "description": "Build applications and shell workflows with the Gemini Interactions API, Decisions API, Live API, Genie 4 interactive worlds, and Gemini API CLI, including text, image, video, speech, and music generation, managed agents, and real-time multimodal streaming."
+    },
+    {
+      "dir": "genomics",
+      "name": "genomics",
+      "displayName": "Genomics",
+      "version": "1.0.2",
+      "description": "AlphaGenome and major genetics databases to analyze DNA variants, gene regulation, and links between genes and disease."
+    },
+    {
+      "dir": "gmail",
+      "name": "gmail",
+      "displayName": "Gmail",
+      "version": "0.0.8",
+      "description": "Search, read, draft, and send emails in Gmail."
+    },
+    {
+      "dir": "google-antigravity-sdk",
+      "name": "google-antigravity-sdk",
+      "displayName": "Google Antigravity SDK",
+      "version": "0.0.9",
+      "description": "Using the Google Antigravity Python SDK to build AI agents"
+    },
+    {
+      "dir": "gsheets",
+      "name": "gsheets",
+      "displayName": "Google Sheets",
+      "version": "0.0.9",
+      "description": "Read, write, and format spreadsheets."
+    },
+    {
+      "dir": "gslides",
+      "name": "gslides",
+      "displayName": "Google Slides",
+      "version": "0.0.9",
+      "description": "Read, edit, and export presentations."
+    },
+    {
+      "dir": "modern-web-guidance-plugin",
+      "name": "modern-web-guidance-plugin",
+      "displayName": "modern-web-guidance-plugin",
+      "version": "1.0.4",
+      "description": "Curated collection of agent skills for modern web development."
+    },
+    {
+      "dir": "science",
+      "name": "science",
+      "displayName": "science",
+      "version": "",
+      "description": ""
+    },
+    {
+      "dir": "science-overview",
+      "name": "science-overview",
+      "displayName": "Science Overview",
+      "version": "1.0.2",
+      "description": "Antigravity for science highlights, and an overview of the main science plugins."
+    },
+    {
+      "dir": "scientific-literature",
+      "name": "scientific-literature",
+      "displayName": "Scientific Literature",
+      "version": "1.1.0",
+      "description": "Search, synthesize, and review scientific literature, clinical trials, and preprints."
+    },
+    {
+      "dir": "structural-biology",
+      "name": "structural-biology",
+      "displayName": "Structural Biology",
+      "version": "1.0.0",
+      "description": "AlphaFold, 3D visualization tools, and protein databases to explore protein structures, sequences, pathways, and drug interactions."
+    }
+  ],
+  "custom_plugins_included": [
+    "craft-anything",
+    "hermes-bridge",
+    "opencode-bridge",
+    "migrated-settings"
+  ]
+}

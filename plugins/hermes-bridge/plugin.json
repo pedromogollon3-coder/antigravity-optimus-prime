@@ -1,0 +1,11 @@
+{
+  "name": "hermes-bridge",
+  "displayName": "Hermes Bridge",
+  "version": "1.0.0",
+  "description": "Call Hermes Agent from Antigravity via an MCP server and delegation skill to run tasks, inspect models, and manage sessions.",
+  "suggestedPrompts": [
+    "Check Hermes Agent status and available models",
+    "Ask Hermes to review a task using qwen4-max or DeepSeek",
+    "List recent Hermes sessions across CLI and Telegram"
+  ]
+}

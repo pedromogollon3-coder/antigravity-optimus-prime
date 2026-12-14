@@ -1,0 +1,20 @@
+{
+  "preferencias_globales": {
+    "idioma_interfaz_usuario": "es",
+    "idioma_prompts_flow": "en",
+    "aprobar_stills_antes_de_animar": true,
+    "borradores_flow_en_360p": true,
+    "verificar_qa_antes_de_entregar": true
+  },
+  "estilos": {},
+  "aprendizajes": [
+    {
+      "fecha": "2026-12-13",
+      "nota": "En Windows, usar yt-dlp con --no-check-certificates si aparece error SSL local."
+    },
+    {
+      "fecha": "2026-12-13",
+      "nota": "Para Google Flow MCP, abrir Chrome limpio mediante Abrir-Flow-Login.cmd (--disable-extensions --disable-sync en puerto 9333)."
+    }
+  ]
+}

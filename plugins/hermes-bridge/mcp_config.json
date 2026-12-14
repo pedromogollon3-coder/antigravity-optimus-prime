@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hermes-bridge": {
+      "command": "{{PYTHON_EXE}}",
+      "args": [
+        "{{USERPROFILE}}\\.gemini\\config\\plugins\\hermes-bridge\\scripts\\hermes_mcp.py"
+      ]
+    }
+  }
+}
